@@ -553,11 +553,103 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
          { href: "/tools/carton-calculator", label: "Export Carton & CBM Calculator", desc: "Run your own quantity, carton count and container recommendation." },
          { href: "/custom-trucker-hats", label: "Custom Trucker Hats", desc: "Mesh-back 5-panel programmes and how their lower crown packs denser." },
          { href: "/wholesale-snapbacks", label: "Wholesale Snapbacks", desc: "Structured 6-panel caps — the carton reference used in this loading plan." },
-         { href: "/guide/importing-custom-hats-from-china", label: "Importing Custom Hats from China", desc: "Incoterms, HS 6505.00 classification and clearance documentation." }
-       ]
-     }
-   },
-  es: {
+        { href: "/guide/importing-custom-hats-from-china", label: "Importing Custom Hats from China", desc: "Incoterms, HS 6505.00 classification and clearance documentation." }
+        ]
+      },
+      "acid-wash-caps-zero-needle-marks-sourcing-case": {
+        slug: "acid-wash-caps-zero-needle-marks-sourcing-case",
+        category: "Factory Sourcing",
+        readTime: "10 min read",
+        published: "2026-11-30",
+        updated: "2026-11-30",
+        heroBadge: "Sourcing Case Study · Wash Handling & Embroidery Control",
+        title: "Zero Needle Marks on 500 Acid-Wash Caps: A Sourcing Case",
+        subtitle:
+          "Acid washing strips 4–6% of the fabric weight and 12–15% of the tear strength out of 108×56 cotton twill — and every embroidery parameter approved on greige twill then fails on the washed hand. Here is the needle, tension and inspection standard we wrote into a 500-piece vintage dad hat order, and the in-line failure that forced it.",
+        metaDesc:
+          "Case study: killing needle marks on 500 acid-washed cotton twill caps — ball-point needle, stitch density, tension and four-node inspection.",
+        takeawaysTitle: "What This Case Proves",
+        takeaways: [
+          "Acid wash removes 4–6% of fabric weight and 12–15% of tear strength on 108×56 cotton twill, so an embroidery program signed off on greige twill must be re-specced, not repeated.",
+          "Needle marks are mechanical, not cosmetic: a sharp 80/12 point cuts wash-relaxed yarns, while a coated 75/11 ball point displaces them at the same stitch count and the same logo size.",
+          "On this 500-piece run, in-line inspection at the 30% mark found a 6.0% needle-mark rate (9 caps in 150); after re-speccing needle, tension and head speed, the 100% pre-shipment light-table pass closed at 0.4%.",
+          "We hold wash-handling parameters in a controlled QC document attached to the purchase order, then verify them at four inspection nodes — verbal assurances from a wash house are worth nothing at the loading dock.",
+          "Budget USD 0.18–0.26 per cap for the extra needle changes, water-soluble topping and 550 spm head speed that zero-needle-mark embroidery on washed twill requires."
+        ],
+        tableTitle: "Needle-Mark Control Matrix: Greige vs Acid-Washed Cotton Twill",
+        tableHead: ["Process Parameter", "Greige Twill Baseline", "Acid-Wash Twill Setting", "Why It Changes"],
+        tableRows: [
+          ["Fabric Weight", "356 g/m² (10.5 oz/yd²), 108 × 56 greige", "334–342 g/m² after wash (−4 to −6%)", "Cellulase abrades surface fibre; weigh 5 swatches per dye lot"],
+          ["Thread Count per Inch", "108 warp × 56 weft", "113–116 warp × 58–60 weft", "Weave closes as it shrinks — penetration density rises"],
+          ["Needle Type", "DB×K5 80/12 sharp point", "DB×K5 75/11 ball point, Ti/Teflon coated", "Ball point separates yarns instead of cutting them"],
+          ["Stitch Density (satin)", "0.40 mm spacing", "0.45 mm spacing (+12%)", "Fewer penetrations per centimetre of column"],
+          ["Upper Thread Tension", "45–55 g", "28–35 g", "Lower tension = less fibre pull-back at needle entry"],
+          ["Underlay", "2-layer edge walk", "1.5 mm single zigzag", "Stabilises the column without doubling holes"],
+          ["Backing / Topping", "40 g cut-away backing", "25 g tear-away + 0.05 mm water-soluble film", "Cut-away stiffens a crown that must stay soft"],
+          ["Head Speed", "750 spm", "550–600 spm", "Lower needle temperature, no friction glazing"],
+          ["Needle Change Interval", "Every 8 h", "Every 4 h or 60,000 stitches", "Blunt points cut fibre even at correct geometry"],
+          ["Needle-Hole Reject Ceiling", "0.3%", "0.5% on washed lots", "Measured on 100% light-table inspection at 1,000 lux"],
+          ["Unit Cost Impact", "Baseline", "+USD 0.18–0.26 per cap", "Needle changes, topping, slower heads, extra wash trial"]
+        ],
+        sections: [
+          {
+            heading: "1. What an Acid Wash Actually Does to 108×56 Cotton Twill",
+            paragraphs: [
+              "The base cloth in this order was a 100% cotton 2/1 twill at 108 ends × 56 picks per inch, 356 g/m² (10.5 oz/yd²) greige — the standard vintage dad hat body. The wash recipe ran pumice stones with a cellulase enzyme at controlled pH, followed by neutralisation and a softener bath. Three colourways (charcoal, sand, faded black) were garment-dyed first, then washed, which is why lot-to-lot colour drift is a normal part of the process rather than a defect.",
+              "What comes back from the wash house is a different fabric. Weight falls to 334–342 g/m², a 4–6% loss, because the enzyme hydrolyses surface cellulose and the pumice abrades it away. Thread count per inch rises to roughly 113–116 × 58–60 as the weave contracts. Elmendorf tear strength drops 12–15%, from about 3.6 kgf to 3.0–3.1 kgf on the warp. Residual pH must land between 5.5 and 7.0 or the fabric keeps attacking its own dye.",
+              "None of that matters to a buyer until the logo goes on. A wash-relaxed twill is softer, lighter and more open at the yarn surface, and an embroidery head programmed for greige cloth now punches through fibre bundles that have already lost their body. That is the mechanism behind almost every needle-mark claim we see: the machine did what it was told, on a substrate nobody re-measured."
+            ]
+          },
+          {
+            heading: "2. Four Physical Causes of Needle Marks, and the Setting That Fixes Each",
+            paragraphs: [
+              "First, point geometry. A sharp 80/12 needle cuts through the warp and weft; on greige twill the cut closes, on washed twill it opens into a visible hole ring. A 75/11 ball point pushes yarns aside and lets them spring back. The same logo, the same stitch file, a different hole rate — this single change removed most of the defects on this order.",
+              "Second, needle heat. At 750 stitches per minute the needle surface climbs until it glazes the cotton, leaving a polished sheen ring around the column that no amount of steaming removes. Dropping the heads to 550–600 spm costs roughly 18% of throughput and buys the finish. Titanium or Teflon coating on the needle reduces friction and pushes the heat threshold further out.",
+              "Third, thread tension. Greige twill tolerates 45–55 g upper tension; washed twill does not, because the fibre has already been relaxed and the stitch pulls it back into the hole on the return stroke. At 28–35 g the column still lays flat, skip stitches disappear, and the entry point stops cratering. Fourth, underlay and topping: a two-layer edge walk doubles penetration on the thinnest fabric in the line. A 1.5 mm single zigzag underlay with a 0.05 mm water-soluble film on top stabilises the column without adding holes, and the film washes out completely.",
+              "One more cause sits outside the settings sheet: blunt needles. A point that has run 80,000 stitches is no longer a ball point, it is a punch. We specify a change every four hours or 60,000 stitches on washed lots — twice the frequency of a greige program — and we ask to see the change log at the in-line inspection, not at the end of the run."
+            ]
+          },
+          {
+            heading: "3. The Pre-Production Standard We Lock Before a Single Cap Is Cut",
+            paragraphs: [
+              "The sampling stage on this order took nine working days and was not a formality. Three days went to wash trials: three enzyme/pumice recipes on the same greige roll, each returned as a 30 × 30 cm swatch with weight, thread count, tear strength and residual pH recorded. Four days went to embroidery trials on the approved wash swatch, testing the 75/11 ball point at two densities and two tension settings. Two days went to the approval board and fit check.",
+              "The board itself is a physical document: a washed swatch, an embroidered swatch photographed under a 20× loupe at the needle entry point, a tear-strength report, and a signed rejection ceiling. That ceiling — 0.5% needle-hole rejects on washed lots — is the number the whole order is measured against, and it is written into the purchase order as a controlled QC annex rather than agreed in an email.",
+              "The annex specifies the needle part number, stitch density, tension in grams, head speed, backing and topping, needle change interval and the light-table inspection method. The vetted partner factory embroiders to that annex, and our in-house QC team verifies it at pre-production. Equipment is verified at the audit stage, not assumed: multi-head Barudan and Tajima machines are the standard we check for at partner factories, together with needle inventory and change logs. We do not own the machines; we own the specification and the sign-off."
+            ]
+          },
+          {
+            heading: "4. Intercepting the Bad Batch: Four Nodes and a Light Table",
+            paragraphs: [
+              "The order still failed once, which is the part worth reading. Pre-production ran 30 caps clean. At the in-line node, 30% through the run, we pulled 150 caps and found 9 with needle marks in the charcoal colourway — a 6.0% defect rate against a 0.5% ceiling. Root cause took a morning: the line had reverted to sharp 80/12 needles after a weekend changeover, the water-soluble topping had been skipped on the second shift, and heads were running at 750 spm to recover schedule.",
+              "Corrective action was mechanical and immediate: needle stock quarantined and replaced, topping re-issued with a per-shift sign-off, heads capped at 550 spm, and the next 100 caps inspected at 100%. That block came back with zero needle marks, which is what confirmed the diagnosis. The 9 defective caps were scrapped rather than reworked — a needle-cut hole in washed twill does not close, and a re-embroidered panel reads as a repair under retail lighting.",
+              "At pre-shipment we ran AQL 2.5 plus a 100% light-table pass at 1,000 lux across all 500 caps: 2 rejects at 0.4%, both replaced from stock. Five caps per lot went to a tear test and had to hold at least 3.0 kgf, and three caps per colourway went through three domestic wash cycles before the cartons were sealed. Documentation travelled with the shipment: OEKO-TEX Standard 100 for shell fabric and sweatband, ISO 105-E04 perspiration colourfastness on the garment-dyed lots, a REACH SVHC declaration for the EU-bound portion, and the SGS or BV factory audit report on file for the buyer's compliance team.",
+              "The commercial result: USD 0.18–0.26 extra per cap, about 1.5 days added to the timeline, and no rework claim. The alternative — shipping a 6% defect rate into a 500-piece launch — costs a retailer roughly four times that in markdowns and returns, before the chargeback conversation starts."
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "Can you embroider a logo on acid-washed caps without needle marks?",
+            a: "Yes, with a re-specced program rather than a greige-twill program. We run a coated 75/11 ball-point needle at 0.45 mm satin spacing, 28–35 g upper tension, 550–600 spm head speed, a 1.5 mm single zigzag underlay and water-soluble topping, with needle changes every 4 hours or 60,000 stitches. On the 500-piece case above that combination closed at a 0.4% needle-hole rate against a 0.5% ceiling, verified by 100% light-table inspection."
+          },
+          {
+            q: "Does acid wash shrink the cap, and should I size the pattern up?",
+            a: "It shrinks, and the pattern has to account for it. On 108×56 cotton twill we measure 3.2–4.8% warp shrinkage and 2.4–3.6% weft shrinkage after the wash, so panels are cut oversized by roughly 4% before washing. Crown circumference still has to land at 58.0 cm ±0.5 on the finished cap, measured after wash and steam, not on the greige cut pieces."
+          },
+          {
+            q: "How much does zero-needle-mark embroidery add to the unit cost?",
+            a: "On washed cotton twill, budget USD 0.18–0.26 per cap. That covers doubled needle consumption, water-soluble topping and tear-away backing, and the throughput loss from running heads at 550 spm instead of 750. On a 500-piece order the total premium lands around USD 90–130, which is less than the cost of sorting and replacing a 6% defect block after the fact."
+          }
+        ],
+        interlinks: [
+          { href: "/custom-dad-hats-manufacturer", label: "Custom Dad Hats", desc: "Unstructured 6-panel cotton twill programmes with garment-dye and acid-wash options." },
+          { href: "/materials", label: "Headwear Fabric & Trim Library", desc: "Twill weights, thread counts and wash-handling behaviour by base cloth." },
+          { href: "/custom-5-panel-caps-manufacturer", label: "Custom 5-Panel Caps", desc: "Alternative panel geometry for washed and garment-dyed streetwear runs." },
+          { href: "/blog/hat-sample-approval-guide", label: "Hat Sample Approval Protocol", desc: "The pre-production sign-off sequence that this wash standard was attached to." }
+        ]
+      }
+    },
+   es: {
     "hat-sample-approval-guide": {
       slug: "hat-sample-approval-guide",
       category: "Sampling",
@@ -1081,8 +1173,100 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
          { href: "/tools/carton-calculator", label: "Calculadora de Embalaje y CBM", desc: "Calcula tu cantidad, número de cajas y contenedor recomendado." },
          { href: "/custom-trucker-hats", label: "Gorras Trucker Personalizadas", desc: "Programas de 5 paneles con malla y cómo su corona baja embala más denso." },
          { href: "/wholesale-snapbacks", label: "Snapbacks al Por Mayor", desc: "Gorras estructuradas de 6 paneles: la referencia de caja de este plan." },
-         { href: "/guide/importing-custom-hats-from-china", label: "Importar Gorras desde China", desc: "Incoterms, clasificación HS 6505.00 y documentación de despacho." }
-       ]
-     }
-   }
- };
+          { href: "/guide/importing-custom-hats-from-china", label: "Importar Gorras desde China", desc: "Incoterms, clasificación HS 6505.00 y documentación de despacho." }
+        ]
+      },
+      "acid-wash-caps-zero-needle-marks-sourcing-case": {
+        slug: "acid-wash-caps-zero-needle-marks-sourcing-case",
+        category: "Factory Sourcing",
+        readTime: "10 min de lectura",
+        published: "2026-11-30",
+        updated: "2026-11-30",
+        heroBadge: "Caso de Sourcing · Control de Lavado y Bordado",
+        title: "Cero Marcas de Aguja en 500 Gorras Acid Wash: Caso Real",
+        subtitle:
+          "El lavado ácido elimina entre el 4% y el 6% del peso del tejido y entre el 12% y el 15% de su resistencia al desgarro en sarga de algodón 108×56, y todos los parámetros de bordado aprobados en tejido crudo fallan después. Este es el estándar de aguja, tensión e inspección que fijamos en un pedido de 500 gorras vintage, y el fallo en línea que lo hizo obligatorio.",
+        metaDesc:
+          "Caso real: eliminar marcas de aguja en 500 gorras de sarga lavada. Aguja de punta bola, densidad, tensión e inspección en cuatro nodos.",
+        takeawaysTitle: "Lo Que Demuestra Este Caso",
+        takeaways: [
+          "El lavado ácido quita un 4–6% del peso y un 12–15% de la resistencia al desgarro en sarga 108×56: un programa de bordado aprobado en tejido crudo debe re-especificarse, no repetirse.",
+          "Las marcas de aguja son mecánicas, no cosméticas: una punta afilada 80/12 corta los hilos ya relajados por el lavado, mientras una punta bola 75/11 recubierta los desplaza con el mismo número de puntadas.",
+          "En este pedido de 500 unidades, la inspección en línea al 30% detectó un 6,0% de marcas de aguja (9 gorras de 150); tras re-especificar aguja, tensión y velocidad, el control al 100% en mesa de luz cerró en 0,4%.",
+          "Fijamos los parámetros de lavado en un documento de calidad controlado anexo a la orden de compra y los verificamos en cuatro nodos de inspección: la palabra de un taller de lavado no vale nada en el muelle de carga.",
+          "Presupuesta 0,18–0,26 USD por gorra para cubrir los cambios extra de aguja, la película hidrosoluble y las cabezas a 550 ppm que exige un bordado sin marcas sobre tejido lavado."
+        ],
+        tableTitle: "Matriz de Control de Marcas de Aguja: Sarga Cruda vs Sarga Lavada",
+        tableHead: ["Parámetro de Proceso", "Base en Sarga Cruda", "Ajuste en Sarga Lavada", "Por Qué Cambia"],
+        tableRows: [
+          ["Peso del Tejido", "356 g/m² (10,5 oz/yd²), crudo 108 × 56", "334–342 g/m² tras lavado (−4 a −6%)", "La celulasa erosiona la fibra superficial; pesar 5 muestras por partida"],
+          ["Hilos por Pulgada", "108 urdimbre × 56 trama", "113–116 urdimbre × 58–60 trama", "El tejido se cierra al encoger: sube la densidad de penetración"],
+          ["Tipo de Aguja", "DB×K5 80/12 punta afilada", "DB×K5 75/11 punta bola, recubierta Ti/Teflón", "La punta bola separa los hilos en lugar de cortarlos"],
+          ["Densidad de Puntada (satén)", "Paso de 0,40 mm", "Paso de 0,45 mm (+12%)", "Menos penetraciones por centímetro de columna"],
+          ["Tensión del Hilo Superior", "45–55 g", "28–35 g", "Menos tensión = menos arrastre de fibra en la entrada"],
+          ["Entretela Inferior", "Doble recorrido de borde", "Zigzag simple de 1,5 mm", "Estabiliza la columna sin duplicar perforaciones"],
+          ["Refuerzo / Película", "Refuerzo cortado de 40 g", "Desgarrable de 25 g + película hidrosoluble 0,05 mm", "El cortado rigidiza una corona que debe quedar suave"],
+          ["Velocidad de Cabezal", "750 ppm", "550–600 ppm", "Menor temperatura de aguja, sin brillo por fricción"],
+          ["Intervalo de Cambio de Aguja", "Cada 8 h", "Cada 4 h o 60.000 puntadas", "Una punta desafilada corta fibra incluso con geometría correcta"],
+          ["Techo de Rechazo por Agujero", "0,3%", "0,5% en partidas lavadas", "Medido en inspección 100% en mesa de luz a 1.000 lux"],
+          ["Impacto en Coste Unitario", "Base", "+0,18–0,26 USD por gorra", "Cambios de aguja, película, cabezas lentas, ensayo extra de lavado"]
+        ],
+        sections: [
+          {
+            heading: "1. Qué Le Hace Realmente el Lavado Ácido a una Sarga 108×56",
+            paragraphs: [
+              "El tejido base de este pedido era una sarga 2/1 de algodón 100% con 108 hilos de urdimbre × 56 de trama por pulgada, 356 g/m² (10,5 oz/yd²) en crudo: el cuerpo estándar de una gorra dad vintage. El proceso de lavado combinó piedra pómez con enzima celulasa en pH controlado, seguido de neutralización y baño de suavizante. Los tres colores (carbón, arena y negro desgastado) se tiñeron primero en prenda y luego se lavaron, motivo por el cual la variación de tono entre partidas es parte normal del proceso y no un defecto.",
+              "Lo que vuelve del taller de lavado es otro tejido. El peso cae a 334–342 g/m², una pérdida del 4–6%, porque la enzima hidroliza la celulosa superficial y la piedra pómez la erosiona. Los hilos por pulgada suben a unos 113–116 × 58–60 al contraerse la estructura. La resistencia al desgarro Elmendorf cae un 12–15%, de unos 3,6 kgf a 3,0–3,1 kgf en urdimbre. El pH residual debe quedar entre 5,5 y 7,0, o el tejido sigue atacando su propio colorante.",
+              "Nada de esto le importa a un comprador hasta que se borda el logo. Una sarga relajada por lavado es más suave, más ligera y más abierta en la superficie del hilo, y un cabezal programado para tejido crudo atraviesa haces de fibra que ya perdieron su cuerpo. Ese es el mecanismo detrás de casi todas las reclamaciones por marcas de aguja que vemos: la máquina hizo lo que se le pidió, sobre un sustrato que nadie volvió a medir."
+            ]
+          },
+          {
+            heading: "2. Cuatro Causas Físicas de las Marcas de Aguja y el Ajuste Que Corrige Cada Una",
+            paragraphs: [
+              "Primero, la geometría de la punta. Una aguja afilada 80/12 corta urdimbre y trama; en sarga cruda el corte se cierra, en sarga lavada se abre en un anillo visible. Una punta bola 75/11 aparta los hilos y los deja volver a su sitio. El mismo logo, el mismo archivo de puntadas, otra tasa de agujeros: este solo cambio eliminó la mayor parte de los defectos de este pedido.",
+              "Segundo, el calor de la aguja. A 750 puntadas por minuto la superficie de la aguja sube hasta vitrificar el algodón y deja un anillo de brillo alrededor de la columna que ningún vapor elimina. Bajar los cabezales a 550–600 ppm cuesta cerca del 18% de productividad y compra el acabado. El recubrimiento de titanio o teflón reduce la fricción y aleja el umbral térmico.",
+              "Tercero, la tensión del hilo. La sarga cruda tolera 45–55 g de tensión superior; la lavada no, porque la fibra ya está relajada y la puntada la arrastra de vuelta al agujero en el recorrido de retorno. A 28–35 g la columna sigue plana, desaparecen los saltos de puntada y el punto de entrada deja de hundirse. Cuarto, entretela inferior y película: un doble recorrido de borde duplica la perforación en el tejido más fino de la línea. Un zigzag simple de 1,5 mm con película hidrosoluble de 0,05 mm encima estabiliza la columna sin añadir agujeros, y la película se disuelve por completo.",
+              "Hay una causa más que no está en la hoja de parámetros: la aguja desafilada. Una punta que lleva 80.000 puntadas ya no es una punta bola, es un punzón. Especificamos cambio cada cuatro horas o 60.000 puntadas en partidas lavadas, el doble de frecuencia que en un programa de tejido crudo, y pedimos ver el registro de cambios en la inspección en línea, no al final de la corrida."
+            ]
+          },
+          {
+            heading: "3. El Estándar de Pre-Producción Que Fijamos Antes de Cortar una Gorra",
+            paragraphs: [
+              "La etapa de muestreo de este pedido tomó nueve días hábiles y no fue un trámite. Tres días se fueron en ensayos de lavado: tres recetas de enzima y piedra pómez sobre el mismo rollo crudo, cada una devuelta como muestra de 30 × 30 cm con peso, hilos por pulgada, resistencia al desgarro y pH residual registrados. Cuatro días en ensayos de bordado sobre la muestra lavada aprobada, probando la punta bola 75/11 con dos densidades y dos tensiones. Dos días en el panel de aprobación y la prueba de talla.",
+              "El panel es un documento físico: una muestra lavada, una muestra bordada fotografiada con lupa 20× en el punto de entrada de la aguja, un informe de resistencia al desgarro y un techo de rechazo firmado. Ese techo —0,5% de rechazos por agujero en partidas lavadas— es el número contra el que se mide todo el pedido, y va escrito en la orden de compra como anexo de calidad controlado, no acordado por correo.",
+              "El anexo especifica la referencia de aguja, la densidad de puntada, la tensión en gramos, la velocidad de cabezal, el refuerzo y la película, el intervalo de cambio de aguja y el método de inspección en mesa de luz. La fábrica colaboradora homologada borda según ese anexo y nuestro equipo de calidad interno lo verifica en pre-producción. El equipamiento se verifica en la auditoría, no se da por supuesto: las multicabezal Barudan y Tajima son el estándar que comprobamos en las fábricas colaboradoras, junto con el inventario de agujas y los registros de cambio. No somos dueños de las máquinas: somos dueños de la especificación y del visto bueno."
+            ]
+          },
+          {
+            heading: "4. Interceptar la Partida Mala: Cuatro Nodos y una Mesa de Luz",
+            paragraphs: [
+              "El pedido falló una vez igualmente, y esa es la parte que vale la pena leer. La pre-producción corrió 30 gorras limpias. En el nodo en línea, al 30% de la corrida, sacamos 150 gorras y encontramos 9 con marcas de aguja en el color carbón: 6,0% de defectos frente a un techo de 0,5%. La causa raíz se resolvió en una mañana: la línea había vuelto a agujas afiladas 80/12 tras un cambio de turno del fin de semana, la película hidrosoluble se había omitido en el segundo turno y los cabezales corrían a 750 ppm para recuperar programa.",
+              "La acción correctiva fue mecánica e inmediata: stock de agujas en cuarentena y reemplazado, película reemitida con firma por turno, cabezales limitados a 550 ppm y las siguientes 100 gorras inspeccionadas al 100%. Ese bloque volvió con cero marcas de aguja, lo que confirmó el diagnóstico. Las 9 gorras defectuosas se descartaron en lugar de reprocesarse: un agujero cortado en sarga lavada no se cierra, y un panel rebordado se lee como reparación bajo la iluminación de tienda.",
+              "En pre-embarque corrimos AQL 2,5 más una inspección 100% en mesa de luz a 1.000 lux sobre las 500 gorras: 2 rechazos, 0,4%, ambos repuestos desde stock. Cinco gorras por partida fueron a ensayo de desgarro y debían sostener al menos 3,0 kgf, y tres gorras por color pasaron tres ciclos de lavado doméstico antes de sellar las cajas. La documentación viajó con el embarque: OEKO-TEX Standard 100 para tejido exterior y banda de sudor, solidez del color al sudor ISO 105-E04 en las partidas teñidas en prenda, declaración REACH SVHC para la porción destinada a la UE y el informe de auditoría de fábrica SGS o BV en archivo para el equipo de compliance del comprador.",
+              "El resultado comercial: 0,18–0,26 USD extra por gorra, unos 1,5 días añadidos al calendario y ninguna reclamación por reproceso. La alternativa —enviar un 6% de defectos a un lanzamiento de 500 unidades— le cuesta a un minorista cerca de cuatro veces eso en rebajas y devoluciones, antes de que empiece la conversación sobre contracargos."
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "¿Se puede bordar un logo en gorras lavadas a la ácida sin marcas de aguja?",
+            a: "Sí, con un programa re-especificado y no con uno de sarga cruda. Trabajamos con aguja de punta bola 75/11 recubierta, paso de satén de 0,45 mm, tensión superior de 28–35 g, cabezales a 550–600 ppm, zigzag simple de 1,5 mm como entretela y película hidrosoluble, con cambio de aguja cada 4 horas o 60.000 puntadas. En el caso de 500 unidades ese conjunto cerró en 0,4% de agujeros frente a un techo de 0,5%, verificado con inspección 100% en mesa de luz."
+          },
+          {
+            q: "¿El lavado ácido encoge la gorra? ¿Debo subir la talla del patrón?",
+            a: "Encoge, y el patrón tiene que contemplarlo. En sarga de algodón 108×56 medimos un encogimiento de 3,2–4,8% en urdimbre y de 2,4–3,6% en trama tras el lavado, así que los paneles se cortan un 4% más grandes antes de lavar. La circunferencia de corona debe quedar en 58,0 cm ±0,5 en la gorra terminada, medida después del lavado y del vapor, no sobre las piezas crudas cortadas."
+          },
+          {
+            q: "¿Cuánto añade al coste unitario un bordado sin marcas de aguja?",
+            a: "En sarga de algodón lavada, presupuesta 0,18–0,26 USD por gorra. Cubre el doble consumo de agujas, la película hidrosoluble y el refuerzo desgarrable, y la pérdida de productividad de correr cabezales a 550 ppm en lugar de 750. En un pedido de 500 unidades la prima total ronda los 90–130 USD, menos que el coste de clasificar y reponer un bloque con 6% de defectos a posteriori."
+          }
+        ],
+        interlinks: [
+          { href: "/custom-dad-hats-manufacturer", label: "Gorras Dad Personalizadas", desc: "Programas de 6 paneles sin estructura en sarga de algodón, con teñido en prenda y lavado ácido." },
+          { href: "/materials", label: "Biblioteca de Tejidos y Avíos", desc: "Gramajes de sarga, densidad de hilos y comportamiento frente al lavado por tejido base." },
+          { href: "/custom-5-panel-caps-manufacturer", label: "Gorras de 5 Paneles", desc: "Geometría alternativa de paneles para series lavadas y teñidas en prenda." },
+          { href: "/blog/hat-sample-approval-guide", label: "Protocolo de Aprobación de Muestras", desc: "La secuencia de visto bueno a la que se anexó este estándar de lavado." }
+        ]
+      }
+    }
+  };
