@@ -37,6 +37,7 @@
 ## B2B Technical Decision & Material Comparison Guides
 
 - [Headwear Sourcing & Manufacturing Blog](https://bdjunyang.com/en/blog): Technical articles, sampling approval protocols, customs clearance guides, and factory floor inspection standards.
+- [Custom Hat Sweatbands: Cotton Twill vs Terry vs CoolMax](https://bdjunyang.com/en/blog/custom-hat-sweatband-materials-cotton-terry-coolmax): Sweatband construction matrix — wicking height (DIN 53924), drying time (AATCC 199), Martindale abrasion, 2 mm vs 3 mm foam and how band thickness removes ~6 mm of internal circumference per millimetre.
 - [Zero Needle Marks on 500 Acid-Wash Caps: A Sourcing Case](https://bdjunyang.com/en/blog/acid-wash-caps-zero-needle-marks-sourcing-case): Acid wash removes 4–6% of fabric weight and 12–15% of tear strength from 108×56 cotton twill; needle geometry, tension, stitch density, head speed and four-node inspection standards for washed caps.
 - [Custom Hat Master Carton Specs: 20GP vs 40HQ Loading](https://bdjunyang.com/en/blog/hat-master-carton-specs-20gp-40hq-freight): Master carton 600×450×400 mm, 100 caps, 12 kg gross, 0.108 CBM; tier-by-tier 20GP vs 40HQ container loading math and per-cap ocean freight impact.
 - [Puff Foam vs Silicone Heat Transfer on Trucker Hats](https://bdjunyang.com/en/blog/puff-foam-vs-silicone-heat-transfer-trucker-hats): 3D puff embroidery vs raised silicone transfer, stroke limits, foam crown compression, and factory cost benchmarks.

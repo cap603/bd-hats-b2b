@@ -647,6 +647,99 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
           { href: "/custom-5-panel-caps-manufacturer", label: "Custom 5-Panel Caps", desc: "Alternative panel geometry for washed and garment-dyed streetwear runs." },
           { href: "/blog/hat-sample-approval-guide", label: "Hat Sample Approval Protocol", desc: "The pre-production sign-off sequence that this wash standard was attached to." }
         ]
+      },
+      "custom-hat-sweatband-materials-cotton-terry-coolmax": {
+        slug: "custom-hat-sweatband-materials-cotton-terry-coolmax",
+        category: "Factory Sourcing",
+        readTime: "9 min read",
+        published: "2026-12-02",
+        updated: "2026-12-02",
+        heroBadge: "B2B Technical Guide · Interior Trim Engineering",
+        title: "Custom Hat Sweatbands: Cotton vs Terry vs CoolMax",
+        subtitle:
+          "The band is the only component that touches skin for every hour of wear, and it is usually the last line signed off on a tech pack. Here are the absorbency, wicking, drying and abrasion figures behind cotton twill, terry cloth and CoolMax — plus the 2 mm versus 3 mm foam decision that quietly changes your 58 cm fit.",
+        metaDesc:
+          "Cotton twill, terry cloth or CoolMax sweatbands compared: wicking height, drying time, abrasion cycles, 2 mm vs 3 mm foam, pH limits and per-cap cost.",
+        takeawaysTitle: "What the Spec Sheet Must Decide",
+        takeaways: [
+          "The sweatband is the only trim in contact with skin for the whole wear cycle, so pH (4.0–7.5 aqueous extract, ISO 3071) and perspiration colourfastness (ISO 105-E04, grade 4 minimum) decide whether the cap is comfortable in month three, not the stitch line you can photograph.",
+          "Wicking is not absorbency. CoolMax moves moisture 90–120 mm along the band in 30 minutes under DIN 53924 and dries in 25–35 minutes; cotton terry absorbs more but holds it, drying in 80–100 minutes and staying damp against the forehead.",
+          "Cotton twill at 210–240 g/m² remains the right default for retail streetwear and dad hats: 32 mm cut width, 2 mm PU foam, flat-felled seam, and 20,000–30,000 Martindale cycles before surface breakdown.",
+          "Foam thickness is a fit variable, not a comfort upgrade: every extra 1 mm of band takes roughly 6 mm off the internal circumference (2πr), which is how an approved 58.0 cm block starts arriving tight after the band spec is changed.",
+          "FOB impact per cap is USD +0.06–0.10 for terry, +0.12–0.18 for CoolMax and +0.08–0.12 for a silver-ion finish — under 3% of a USD 6 landed cap, which is why the band should be specified on function, never on the cheapest quote."
+        ],
+        tableTitle: "Sweatband Construction Matrix: Cotton Twill vs Terry vs CoolMax",
+        tableHead: ["Parameter", "Cotton Twill Band", "Cotton Terry Band", "CoolMax Wicking Band"],
+        tableRows: [
+          ["Base Construction", "100% cotton 2/1 twill, 210–240 g/m², 32 mm cut width", "Cotton terry loop pile, 320–400 g/m², 30 mm", "100% polyester CoolMax jersey, 150–190 g/m², 30 mm"],
+          ["Wicking Height, 30 min (DIN 53924)", "15–25 mm", "20–35 mm", "90–120 mm"],
+          ["Vertical Drying Time (AATCC 199)", "55–70 min", "80–100 min", "25–35 min"],
+          ["Martindale Abrasion (EN ISO 12947-2)", "20,000–30,000 cycles", "12,000–18,000 cycles before pile mats", "35,000–45,000 cycles"],
+          ["Foam Padding", "2 mm PU standard; 3 mm only on structured crowns", "2 mm required or the pile collapses", "2 mm open-cell, or unlined on ultralight builds"],
+          ["pH, Aqueous Extract (ISO 3071)", "4.0–7.5 skin-contact window", "4.0–7.5", "4.0–7.5"],
+          ["Perspiration Fastness (ISO 105-E04)", "Grade 4–5", "Grade 4", "Grade 4–5"],
+          ["Seam & Stitch Density", "Flat-felled seam, 8–10 stitches per cm", "3-thread overlock, 10–12 stitches per cm", "Bonded or flatlock seam, 12 stitches per cm"],
+          ["Best Fit", "Retail streetwear, dad hats, snapbacks, corporate", "Gym, promo and heavyweight winter caps", "Golf, running, DWR nylon performance programmes"],
+          ["Unit Cost Delta, FOB", "Baseline, included in quoted price", "+USD 0.06–0.10 per cap", "+USD 0.12–0.18 per cap"]
+        ],
+        sections: [
+          {
+            heading: "1. The Component Buyers Specify Last and Customers Feel First",
+            paragraphs: [
+              "A cap is worn for two to eight hours at a stretch, and in hot weather the scalp delivers a steady flow of sweat at roughly 0.5% salt concentration plus sebum. Every gram of that liquid has to go somewhere. If the band absorbs it and holds it, the shell wicks the residue outward, the salt oxidises the dye, and the forehead-side of the band turns yellow-grey in a way that no re-order survives. If the band moves it, the moisture evaporates from the band surface and the wearer forgets the cap is there.",
+              "This is precisely the component that gets signed off with the fewest questions. It is invisible in a product photo, it does not affect the silhouette, and it carries no logo in most programmes — so it defaults to whatever the factory quoted as standard, which is usually a 2 mm foam-backed cotton twill in the shell colour or in grey. That default is fine. It is also the reason a brand discovers, after the first 3,000 units ship, that its five-panel programme smells like a gym bag by August.",
+              "On a tech pack, the band deserves five explicit lines: base fabric and weight, cut height, foam thickness and type, seam construction, and the two compliance parameters nobody photographs — pH and perspiration colourfastness. Everything in this article is about choosing those five lines with data rather than with the word premium."
+            ]
+          },
+          {
+            heading: "2. Absorbency, Wicking and Drying Are Three Different Tests",
+            paragraphs: [
+              "Cotton works by absorption. Its hydroxyl groups bond water molecules directly, giving a moisture regain around 8.5% at standard conditions, and the fibre actually gains about 10% tensile strength when wet — which is why a soaked cotton band does not tear, it just stays soaked. Twill at 210–240 g/m² is dense and flat, so it takes liquid slowly and releases it slowly: 55–70 minutes to dry vertically in a conditioned lab, longer in a packed carton in a humid warehouse.",
+              "Terry cloth solves the speed problem by surface area. Loop pile at 320–400 g/m² presents several times the contact area of flat twill, so it grabs sweat instantly and feels dry for the first twenty minutes of a workout. The trade-off is on the other side of the cycle: the same loops hold the liquid, drying runs 80–100 minutes, and under abrasion the pile mats and pills at 12,000–18,000 Martindale cycles — roughly half the life of flat twill. Terry is the right answer for a gym or promotional cap worn for ninety minutes, and the wrong answer for a cap worn all day in Miami.",
+              "CoolMax belongs to a different mechanism. The fibre is a profiled polyester with capillary channels along its length; it is hydrophobic, so it does not bond water at all, and instead moves liquid by capillary action toward the outer surface where the available area is larger and evaporation is faster. Wicking height reaches 90–120 mm in 30 minutes against 15–35 mm for the cotton options, and vertical drying finishes in 25–35 minutes. The engineering caveat is that polyester is oleophilic: it does not hold water, but it does hold body oils, and without a hydrophilic or silver-ion finish a CoolMax band can retain odour longer than a cotton one. Specify the finish, do not assume it.",
+              "Measure the three properties separately, because suppliers quote them interchangeably. Wicking height is DIN 53924 (a strip suspended in water, rise measured in millimetres over time). Drying time is AATCC 199 or an equivalent vertical test. Moisture management, which grades one-way transport and spreading speed, is AATCC 195. A supplier who answers a wicking question with an absorbency number has not tested either."
+            ]
+          },
+          {
+            heading: "3. Two Millimetres of Foam, One Centimetre of Fit",
+            paragraphs: [
+              "The foam inside the band has three jobs: cushion the seam against the forehead, hold the band flat when the cap is pulled on, and stop the shell seam allowance from printing a ridge into skin. Two millimetres of PU foam does all three on a standard six-panel crown. Three millimetres is a genuine upgrade on structured snapbacks and heavy wool blends, where the band has to bridge a thicker shell seam — and it is a fit change, whether or not anyone re-cuts the pattern.",
+              "The arithmetic is simple and routinely ignored. The band is a closed loop, so internal circumference is 2πr; adding 1 mm of foam all the way around reduces the usable internal circumference by about 6.3 mm before compression. On a 58.0 cm block, a 2 mm to 3 mm change plus the extra seam allowance eats roughly 8–10 mm — most of the ±0.5 cm tolerance the size chart promises. The cap still measures 58.0 cm on the outside, and it arrives feeling one size small. The fix is either to keep the band at 2 mm or to re-cut the block with the foam thickness in the spec, which is the cheaper of the two only if it is caught at sampling.",
+              "Height matters as much as thickness. A 32 mm band on an adult crown covers the forehead contact zone without intruding into the embroidery field; drop to 28 mm and the shell seam sits against skin; go past 35 mm and the band starts competing with the visor hinge on low-crown five-panels. Seat the band 3–5 mm below the shell seam, put the join at centre back, and use a flat-felled seam with 8–10 stitches per cm so the overlap does not thicken into a lump at the most sensitive point.",
+              "Two physical checks settle the band in pre-production, and both are cheap. First, laminate peel: pull the foam from the band at 180 degrees and it should hold 2.5–4 N/cm, or the foam separates after ten wash cycles and the cap develops a bubble at the forehead. Second, three domestic washes at 40°C: shrinkage must stay at or under 3%, the band must not bleed into a white shell, and the seam must not pucker. A band that passes both is a band you can re-order blind."
+            ]
+          },
+          {
+            heading: "4. What We Verify at the Factory Before the Band Is Approved",
+            paragraphs: [
+              "Band fabric is a skin-contact material, so the document set matters more than the hand feel. We ask for four things before a partner factory's band is approved: an OEKO-TEX Standard 100 certificate whose scope actually names the band or trim article and the correct product class, a REACH SVHC declaration under 0.1% w/w per substance dated within twelve months, an ISO 105-E04 perspiration colourfastness report on the actual dye lot, and an ISO 3071 pH result inside the 4.0–7.5 skin-contact window. A certificate that covers shell fabric but not interior trim is not coverage — check the article list, then check the certificate number in the issuing body's directory rather than on the PDF alone.",
+              "Equipment is verified at the audit stage, not taken on trust. On the partner lines we use, band cutting runs on ultrasonic or hot-knife slitters so the edge is sealed and cannot fray into the seam, flat-fell folders are set for the 8–10 stitch density, and band embroidery — when a brand wants its mark inside the cap — runs on multi-head Barudan or Tajima machines, the same class of equipment we check for on the crown lines. We do not own those machines. We own the specification, the inspection record and the sign-off.",
+              "The four inspection nodes are where the spec either holds or fails. At pre-production, we approve the lab dip, run the peel test and wash the first three caps. At the 30% in-line node, we check band alignment to the shell seam, seam position at centre back, stitch density, and dye transfer against a white cotton control. At pre-shipment, AQL 2.5 plus a 100% visual on the band interior, with a staining and odour check on a sample pulled from the middle of each carton. At loading, we confirm the carton count and that the polybag does not press a fold into the band.",
+              "A recent golf programme shows why the third node exists. On 1,200 CoolMax-banded caps over a white DWR nylon shell, the first in-line check found a faint pink migration line on the shell after a 40°C wash test — the band dye was moving under heat and moisture, which no visual inspection of dry goods would ever reveal. The fix was a lower-migration dye class on the band plus a 60°C, 30-minute colourfastness check added to the pre-production protocol. Cost of catching it at 30%: about forty caps and two days. Cost of catching it at retail: the whole colourway.",
+              "Practically, a band change adds two working days to a sampling schedule when the lab work runs in parallel, and MOQ stays at 200 pieces per colourway because band fabric is cut from roll, not dyed to order. That is the whole commercial argument for specifying it properly: the difference between the cheapest band and the right band is under USD 0.18 a cap."
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "Which sweatband is best for golf or running caps?",
+            a: "CoolMax jersey at 150–190 g/m² with a 2 mm open-cell foam backing. It wicks 90–120 mm in 30 minutes under DIN 53924 and dries in 25–35 minutes, so the band is not still damp at the ninth hole. Add a hydrophilic or silver-ion finish: polyester does not hold water but it does hold body oils, and an unfinished CoolMax band can retain odour longer than cotton. Pair it with a DWR nylon shell and laser-perforated panels for the full performance build."
+          },
+          {
+            q: "Does a thicker sweatband change the fit of a 58 cm cap?",
+            a: "Yes, and predictably. The band is a closed loop, so every extra 1 mm of foam removes about 6.3 mm of internal circumference; moving from 2 mm to 3 mm plus seam allowance costs roughly 8–10 mm, which is most of the ±0.5 cm tolerance on a size chart. Either keep the band at 2 mm or re-cut the block with the foam thickness written into the pattern spec. Measure the finished internal circumference, not the outer crown."
+          },
+          {
+            q: "Can we add our logo to the sweatband, and what is the minimum order?",
+            a: "Yes — a woven label sewn into the band seam, or a one to two colour print directly on the band. Typical add is USD 0.04–0.08 per cap with a 200-piece minimum per colourway, because band fabric is cut from stock roll rather than dyed to order. On CoolMax, specify low-migration ink and run a 40°C wash test before bulk: a print that bleeds into a white shell is not recoverable after cutting."
+          }
+        ],
+        interlinks: [
+          { href: "/custom-golf-performance-hats", label: "Custom Golf & Performance Hats", desc: "CoolMax wicking bands, DWR nylon shells and laser-perforated ventilation built into one programme." },
+          { href: "/materials", label: "Headwear Fabric & Trim Library", desc: "Band weights, foam specs and skin-contact compliance limits by component." },
+          { href: "/wholesale-snapbacks", label: "Wholesale Snapbacks", desc: "Structured 6-panel builds where the 2 mm versus 3 mm foam decision actually bites." },
+          { href: "/blog/hat-sample-approval-guide", label: "Hat Sample Approval Protocol", desc: "The pre-production sign-off sequence this band standard is attached to." }
+        ]
       }
     },
    es: {
@@ -1266,6 +1359,99 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
           { href: "/materials", label: "Biblioteca de Tejidos y Avíos", desc: "Gramajes de sarga, densidad de hilos y comportamiento frente al lavado por tejido base." },
           { href: "/custom-5-panel-caps-manufacturer", label: "Gorras de 5 Paneles", desc: "Geometría alternativa de paneles para series lavadas y teñidas en prenda." },
           { href: "/blog/hat-sample-approval-guide", label: "Protocolo de Aprobación de Muestras", desc: "La secuencia de visto bueno a la que se anexó este estándar de lavado." }
+        ]
+      },
+      "custom-hat-sweatband-materials-cotton-terry-coolmax": {
+        slug: "custom-hat-sweatband-materials-cotton-terry-coolmax",
+        category: "Factory Sourcing",
+        readTime: "9 min de lectura",
+        published: "2026-12-02",
+        updated: "2026-12-02",
+        heroBadge: "Guía Técnica B2B · Ingeniería de Avíos Interiores",
+        title: "Bandas de Sudor para Gorras: Algodón, Rizo o CoolMax",
+        subtitle:
+          "La banda es el único componente que toca la piel durante todas las horas de uso y suele ser la última línea que se aprueba en un tech pack. Aquí están los datos de absorción, capilaridad, secado y abrasión de sarga de algodón, rizo y CoolMax, más la decisión entre 2 mm y 3 mm de espuma que cambia en silencio tu talla de 58 cm.",
+        metaDesc:
+          "Sarga de algodón, rizo y CoolMax comparados: altura de capilaridad, tiempo de secado, ciclos de abrasión, espuma de 2 mm vs 3 mm, pH y coste por gorra.",
+        takeawaysTitle: "Lo Que Debe Decidir la Ficha Técnica",
+        takeaways: [
+          "La banda de sudor es el único avío en contacto con la piel durante todo el ciclo de uso: el pH (4,0–7,5 en extracto acuoso, ISO 3071) y la solidez al sudor (ISO 105-E04, grado 4 mínimo) deciden si la gorra es cómoda al tercer mes, no la costura que se puede fotografiar.",
+          "Capilaridad no es absorción. CoolMax desplaza la humedad 90–120 mm a lo largo de la banda en 30 minutos según DIN 53924 y seca en 25–35 minutos; el rizo de algodón absorbe más pero la retiene, seca en 80–100 minutos y sigue húmedo contra la frente.",
+          "La sarga de algodón de 210–240 g/m² sigue siendo el estándar correcto para streetwear minorista y gorras dad: 32 mm de ancho de corte, espuma PU de 2 mm, costura plana remallada y 20.000–30.000 ciclos Martindale antes de la rotura superficial.",
+          "El grosor de la espuma es una variable de talla, no una mejora de confort: cada milímetro extra de banda resta unos 6 mm de circunferencia interior (2πr), y así es como un patrón aprobado de 58,0 cm empieza a llegar apretado tras cambiar la especificación de la banda.",
+          "El impacto en FOB por gorra es de +0,06–0,10 USD con rizo, +0,12–0,18 USD con CoolMax y +0,08–0,12 USD con acabado de iones de plata: menos del 3% de una gorra de 6 USD puesta en destino, motivo por el que la banda se especifica por función y nunca por la cotización más barata."
+        ],
+        tableTitle: "Matriz de Construcción de Bandas: Sarga de Algodón vs Rizo vs CoolMax",
+        tableHead: ["Parámetro", "Banda de Sarga de Algodón", "Banda de Rizo de Algodón", "Banda Capilar CoolMax"],
+        tableRows: [
+          ["Construcción Base", "Sarga 2/1 de algodón 100%, 210–240 g/m², 32 mm de corte", "Rizo de algodón en bucle, 320–400 g/m², 30 mm", "Punto CoolMax de poliéster 100%, 150–190 g/m², 30 mm"],
+          ["Altura de Capilaridad, 30 min (DIN 53924)", "15–25 mm", "20–35 mm", "90–120 mm"],
+          ["Tiempo de Secado Vertical (AATCC 199)", "55–70 min", "80–100 min", "25–35 min"],
+          ["Abrasión Martindale (EN ISO 12947-2)", "20.000–30.000 ciclos", "12.000–18.000 ciclos antes de que el bucle se apelmace", "35.000–45.000 ciclos"],
+          ["Espuma Interior", "PU de 2 mm estándar; 3 mm solo en coronas estructuradas", "2 mm obligatorios o el bucle colapsa", "2 mm de celda abierta, o sin forro en montajes ultraligeros"],
+          ["pH, Extracto Acuoso (ISO 3071)", "Ventana de contacto cutáneo 4,0–7,5", "4,0–7,5", "4,0–7,5"],
+          ["Solidez al Sudor (ISO 105-E04)", "Grado 4–5", "Grado 4", "Grado 4–5"],
+          ["Costura y Densidad de Puntada", "Costura plana remallada, 8–10 puntadas por cm", "Overlock de 3 hilos, 10–12 puntadas por cm", "Costura termosoldada o flatlock, 12 puntadas por cm"],
+          ["Mejor Aplicación", "Streetwear minorista, gorras dad, snapbacks, corporativo", "Gimnasio, promocional y gorras de invierno pesadas", "Golf, running y programas técnicos en nylon DWR"],
+          ["Delta de Coste Unitario, FOB", "Base, incluido en el precio cotizado", "+0,06–0,10 USD por gorra", "+0,12–0,18 USD por gorra"]
+        ],
+        sections: [
+          {
+            heading: "1. El Componente Que Se Especifica al Final y el Cliente Siente Primero",
+            paragraphs: [
+              "Una gorra se lleva entre dos y ocho horas seguidas, y con calor el cuero cabelludo entrega un flujo constante de sudor con una concentración salina de aproximadamente el 0,5% más sebo. Cada gramo de ese líquido tiene que ir a algún sitio. Si la banda lo absorbe y lo retiene, la copa empuja el residuo hacia fuera, la sal oxida el colorante y la cara interior de la banda se vuelve amarillo grisácea de una forma que ninguna reposición sobrevive. Si la banda lo transporta, la humedad se evapora desde su superficie y el usuario se olvida de que lleva la gorra puesta.",
+              "Es justamente el componente que se aprueba con menos preguntas. No se ve en la foto de producto, no afecta a la silueta y en la mayoría de programas no lleva logo, así que se queda en lo que la fábrica cotizó como estándar: normalmente una sarga de algodón con espuma de 2 mm en el color de la copa o en gris. Ese estándar está bien. También es la razón por la que una marca descubre, después de enviar las primeras 3.000 unidades, que su programa de cinco paneles huele a bolsa de gimnasio en agosto.",
+              "En un tech pack, la banda merece cinco líneas explícitas: tejido base y gramaje, altura de corte, grosor y tipo de espuma, construcción de costura y los dos parámetros de cumplimiento que nadie fotografía, el pH y la solidez al sudor. Todo lo que sigue trata de elegir esas cinco líneas con datos y no con la palabra premium."
+            ]
+          },
+          {
+            heading: "2. Absorción, Capilaridad y Secado Son Tres Ensayos Distintos",
+            paragraphs: [
+              "El algodón funciona por absorción. Sus grupos hidroxilo se enlazan directamente con las moléculas de agua, con una regain de humedad en torno al 8,5% en condiciones estándar, y la fibra gana cerca de un 10% de resistencia a la tracción cuando está mojada: por eso una banda de algodón empapada no se rompe, simplemente sigue empapada. La sarga de 210–240 g/m² es densa y plana, así que toma líquido despacio y lo libera despacio: 55–70 minutos para secar en vertical en un laboratorio acondicionado, y más dentro de una caja cerrada en un almacén húmedo.",
+              "El rizo resuelve el problema de la velocidad con superficie. El bucle de 320–400 g/m² presenta varias veces el área de contacto de una sarga plana, así que atrapa el sudor al instante y se siente seco durante los primeros veinte minutos de entrenamiento. El intercambio llega en la otra mitad del ciclo: esos mismos bucles retienen el líquido, el secado se va a 80–100 minutos y frente a la abrasión el bucle se apelmacea y forma bolitas a los 12.000–18.000 ciclos Martindale, aproximadamente la mitad de la vida de una sarga plana. El rizo es la respuesta correcta para una gorra de gimnasio o promocional de noventa minutos, y la incorrecta para una gorra de uso diario en Miami.",
+              "CoolMax pertenece a otro mecanismo. La fibra es un poliéster perfilado con canales capilares en su longitud; es hidrófoba, así que no enlaza agua en absoluto, y en su lugar mueve el líquido por capilaridad hacia la superficie exterior, donde el área disponible es mayor y la evaporación más rápida. La altura de capilaridad llega a 90–120 mm en 30 minutos frente a 15–35 mm de las opciones de algodón, y el secado vertical termina en 25–35 minutos. La advertencia de ingeniería es que el poliéster es oleófilo: no retiene agua, pero sí retiene aceites corporales, y sin un acabado hidrófilo o de iones de plata una banda CoolMax puede conservar el olor más tiempo que una de algodón. Especifica el acabado, no lo des por supuesto.",
+              "Mide las tres propiedades por separado, porque los proveedores las citan de forma intercambiable. La altura de capilaridad es DIN 53924 (una tira suspendida en agua, con la subida medida en milímetros a lo largo del tiempo). El tiempo de secado es AATCC 199 o un ensayo vertical equivalente. La gestión de humedad, que gradúa el transporte en un solo sentido y la velocidad de extensión, es AATCC 195. Un proveedor que responde a una pregunta de capilaridad con un dato de absorción no ha ensayado ninguna de las dos."
+            ]
+          },
+          {
+            heading: "3. Dos Milímetros de Espuma, Un Centímetro de Talla",
+            paragraphs: [
+              "La espuma de la banda tiene tres funciones: amortiguar la costura contra la frente, mantener la banda plana cuando se pone la gorra y evitar que el margen de costura de la copa imprima una cresta en la piel. Dos milímetros de espuma PU cumplen las tres en una corona estándar de seis paneles. Tres milímetros son una mejora real en snapbacks estructurados y mezclas de lana pesada, donde la banda tiene que salvar una costura de copa más gruesa, y son un cambio de talla lo haya previsto alguien o no.",
+              "La aritmética es simple y se ignora con rutina. La banda es un bucle cerrado, así que la circunferencia interior es 2πr; añadir 1 mm de espuma en todo el perímetro reduce la circunferencia interior útil unos 6,3 mm antes de compresión. En un patrón de 58,0 cm, pasar de 2 mm a 3 mm más el margen de costura adicional se come unos 8–10 mm, es decir, casi toda la tolerancia de ±0,5 cm que promete la tabla de tallas. La gorra sigue midiendo 58,0 cm por fuera y llega sintiéndose una talla menos. La solución es mantener la banda en 2 mm o re-cortar el patrón con el grosor de espuma escrito en la especificación, que solo es más barato si se detecta en muestreo.",
+              "La altura importa tanto como el grosor. Una banda de 32 mm en una corona adulta cubre la zona de contacto de la frente sin invadir el campo de bordado; bajar a 28 mm deja la costura de la copa contra la piel; pasar de 35 mm hace que la banda compita con la bisagra de la visera en five-panels de corona baja. Asienta la banda 3–5 mm por debajo de la costura de la copa, coloca la unión en el centro de la parte trasera y usa costura plana remallada con 8–10 puntadas por cm para que el solape no se convierta en un bulto en el punto más sensible.",
+              "Dos comprobaciones físicas cierran la banda en pre-producción, y ambas son baratas. Primero, pelado del laminado: tirar de la espuma a 180 grados debe aguantar 2,5–4 N/cm, o la espuma se separa tras diez lavados y la gorra desarrolla una burbuja en la frente. Segundo, tres lavados domésticos a 40°C: el encogimiento debe quedar en el 3% o por debajo, la banda no debe desteñir sobre una copa blanca y la costura no debe fruncirse. Una banda que pasa ambas cosas es una banda que se puede reponer a ciegas."
+            ]
+          },
+          {
+            heading: "4. Lo Que Verificamos en Fábrica Antes de Aprobar la Banda",
+            paragraphs: [
+              "El tejido de la banda es material de contacto cutáneo, así que el juego documental pesa más que el tacto. Pedimos cuatro cosas antes de aprobar la banda de una fábrica colaboradora: un certificado OEKO-TEX Standard 100 cuyo alcance nombre realmente el artículo de banda o avío y la clase de producto correcta, una declaración REACH SVHC por debajo del 0,1% p/p por sustancia con fecha de menos de doce meses, un informe de solidez al sudor ISO 105-E04 sobre la partida de teñido real y un resultado de pH ISO 3071 dentro de la ventana de contacto cutáneo de 4,0–7,5. Un certificado que cubre el tejido exterior pero no el avío interior no es cobertura: revisa la lista de artículos y luego comprueba el número de certificado en el directorio del organismo emisor, no solo en el PDF.",
+              "El equipamiento se verifica en la auditoría, no se da por bueno. En las líneas colaboradoras con las que trabajamos, el corte de banda se hace con cuchilla ultrasónica o término para que el borde quede sellado y no se deshilache hacia la costura, las guías de costura plana están ajustadas a la densidad de 8–10 puntadas y el bordado de banda —cuando una marca quiere su sello dentro de la gorra— corre en máquinas multicabezal Barudan o Tajima, la misma clase de equipo que comprobamos en las líneas de corona. No somos dueños de esas máquinas. Somos dueños de la especificación, del registro de inspección y del visto bueno.",
+              "Los cuatro nodos de inspección son donde la especificación se sostiene o falla. En pre-producción aprobamos la muestra de teñido, corremos el ensayo de pelado y lavamos las tres primeras gorras. En el nodo en línea al 30% revisamos la alineación de la banda con la costura de la copa, la posición de la costura en el centro trasero, la densidad de puntada y la transferencia de color contra un control de algodón blanco. En pre-embarque, AQL 2,5 más una revisión visual al 100% del interior de la banda, con control de manchas y olor sobre una muestra sacada del centro de cada caja. En carga confirmamos el número de cajas y que la bolsa no marque un pliegue en la banda.",
+              "Un programa de golf reciente muestra por qué existe el tercer nodo. En 1.200 gorras con banda CoolMax sobre copa de nylon DWR blanca, la primera inspección en línea encontró una leve línea de migración rosada en la copa tras un ensayo de lavado a 40°C: el colorante de la banda migraba con calor y humedad, algo que ninguna inspección visual en seco habría revelado. La corrección fue una clase de colorante de menor migración en la banda y un ensayo de solidez adicional a 60°C durante 30 minutos en el protocolo de pre-producción. Coste de detectarlo al 30%: unas cuarenta gorras y dos días. Coste de detectarlo en tienda: todo el color.",
+              "En la práctica, un cambio de banda añade dos días hábiles al calendario de muestreo cuando el trabajo de laboratorio corre en paralelo, y el MOQ se mantiene en 200 piezas por color porque el tejido de banda se corta de rollo, no se tiñe por pedido. Ese es todo el argumento comercial para especificarla bien: la diferencia entre la banda más barata y la banda correcta está por debajo de 0,18 USD por gorra."
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "¿Qué banda de sudor conviene para gorras de golf o running?",
+            a: "Punto CoolMax de 150–190 g/m² con respaldo de espuma de celda abierta de 2 mm. Capilariza 90–120 mm en 30 minutos según DIN 53924 y seca en 25–35 minutos, así que la banda no sigue húmeda en el hoyo nueve. Añade un acabado hidrófilo o de iones de plata: el poliéster no retiene agua pero sí aceites corporales, y una banda CoolMax sin acabado puede conservar el olor más que el algodón. Combínala con copa de nylon DWR y paneles perforados para el montaje técnico completo."
+          },
+          {
+            q: "¿Una banda más gruesa cambia la talla de una gorra de 58 cm?",
+            a: "Sí, y de forma predecible. La banda es un bucle cerrado, así que cada milímetro extra de espuma resta unos 6,3 mm de circunferencia interior; pasar de 2 mm a 3 mm más el margen de costura cuesta aproximadamente 8–10 mm, que es casi toda la tolerancia de ±0,5 cm de una tabla de tallas. O mantienes la banda en 2 mm o re-cortas el patrón con el grosor de espuma escrito en la especificación. Mide la circunferencia interior terminada, no la corona exterior."
+          },
+          {
+            q: "¿Podemos añadir nuestro logo a la banda de sudor y cuál es el pedido mínimo?",
+            a: "Sí: una etiqueta tejida cosida en la costura de la banda, o una impresión de uno a dos colores directamente sobre la banda. El añadido típico es de 0,04–0,08 USD por gorra con un mínimo de 200 piezas por color, porque el tejido de banda se corta de rollo en stock y no se tiñe por pedido. En CoolMax, especifica tinta de baja migración y corre un ensayo de lavado a 40°C antes del volumen: una impresión que destiñe sobre una copa blanca no se recupera después del corte."
+          }
+        ],
+        interlinks: [
+          { href: "/custom-golf-performance-hats", label: "Gorras de Golf y Performance", desc: "Bandas capilares CoolMax, copas de nylon DWR y ventilación perforada en un solo programa." },
+          { href: "/materials", label: "Biblioteca de Tejidos y Avíos", desc: "Gramajes de banda, especificaciones de espuma y límites de contacto cutáneo por componente." },
+          { href: "/wholesale-snapbacks", label: "Snapbacks al Por Mayor", desc: "Montajes estructurados de 6 paneles donde la decisión de 2 mm frente a 3 mm sí importa." },
+          { href: "/blog/hat-sample-approval-guide", label: "Protocolo de Aprobación de Muestras", desc: "La secuencia de visto bueno a la que se anexa este estándar de banda." }
         ]
       }
     }

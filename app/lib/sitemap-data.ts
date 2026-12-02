@@ -58,6 +58,8 @@ export const CONTENT_UPDATED: Record<string, string> = {
   "/es/blog/hat-master-carton-specs-20gp-40hq-freight": "2026-11-27",
   "/en/blog/acid-wash-caps-zero-needle-marks-sourcing-case": "2026-11-30",
   "/es/blog/acid-wash-caps-zero-needle-marks-sourcing-case": "2026-11-30",
+  "/en/blog/custom-hat-sweatband-materials-cotton-terry-coolmax": "2026-12-02",
+  "/es/blog/custom-hat-sweatband-materials-cotton-terry-coolmax": "2026-12-02",
 };
 
 const CORE_PAGES: Array<{
@@ -102,6 +104,7 @@ const CORE_PAGES: Array<{
   { path: "/blog/puff-foam-vs-silicone-heat-transfer-trucker-hats", priority: 0.85, freq: "monthly" },
   { path: "/blog/hat-master-carton-specs-20gp-40hq-freight", priority: 0.85, freq: "monthly" },
   { path: "/blog/acid-wash-caps-zero-needle-marks-sourcing-case", priority: 0.85, freq: "monthly" },
+  { path: "/blog/custom-hat-sweatband-materials-cotton-terry-coolmax", priority: 0.85, freq: "monthly" },
   { path: "/resources", priority: 0.9, freq: "weekly" },
   { path: "/resources/hat-sample-approval-guide", priority: 0.85, freq: "monthly" },
   { path: "/resources/vet-hat-manufacturer-checklist", priority: 0.85, freq: "monthly" },
