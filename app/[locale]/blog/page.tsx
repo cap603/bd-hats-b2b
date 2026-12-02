@@ -47,6 +47,18 @@ export default function BlogHubPage() {
         : "Direct factory insights, technical headwear specs, FOB pricing benchmarks, customs clearance guides, and quality control SOPs for global apparel brands.",
     readArticle: lang === "es" ? "Leer artículo completo" : "Read Technical Article",
     publishedBy: lang === "es" ? "Por el Equipo Técnico de Baoding Junyang" : "By Baoding Junyang Engineering Team",
+    filterLabel: lang === "es" ? "Filtrar:" : "Filter:",
+    ctaBadge: lang === "es" ? "Asesoría de Sourcing B2B" : "B2B Sourcing Advisory",
+    ctaHeading:
+      lang === "es"
+        ? "¿Tienes una Duda Técnica Concreta Sobre Gorras?"
+        : "Have a Specific Headwear Engineering Question?",
+    ctaBody:
+      lang === "es"
+        ? "Nuestro equipo de sourcing en Baoding revisa tech packs, calcula rendimientos de tejido y verifica tolerancias de bordado en 2 horas."
+        : "Our Baoding sourcing team reviews tech packs, calculates fabric yields, and verifies embroidery tolerances within 2 hours.",
+    ctaPrimary: lang === "es" ? "Enviar RFQ" : "Submit RFQ",
+    ctaWhatsapp: lang === "es" ? "Hablar con un Especialista" : "Chat with Sourcing Engineer",
   };
 
   const handleWhatsAppClick = (btnName: string, label: string) => {
@@ -170,7 +182,7 @@ export default function BlogHubPage() {
       <section className="py-6 px-4 md:px-8 border-b border-gray-100 bg-gray-50/70">
         <div className="max-w-6xl mx-auto flex flex-wrap items-center gap-2">
           <span className="text-xs font-black uppercase tracking-wider text-gray-500 mr-2 flex items-center gap-1">
-            <Tag size={12} /> Filter:
+            <Tag size={12} /> {meta.filterLabel}
           </span>
           {categories.map((cat) => (
             <button
@@ -262,20 +274,20 @@ export default function BlogHubPage() {
       <section className="py-20 px-4 md:px-8 bg-gray-900 text-white">
         <div className="max-w-4xl mx-auto text-center">
           <span className="bg-yellow-400 text-black text-[11px] font-black uppercase tracking-widest px-3.5 py-1.5 rounded-full inline-block mb-4">
-            B2B Sourcing Advisory
+            {meta.ctaBadge}
           </span>
           <h2 className="text-2xl sm:text-4xl font-black mb-4">
-            Have a Specific Headwear Engineering Question?
+            {meta.ctaHeading}
           </h2>
           <p className="text-gray-300 text-xs sm:text-sm max-w-xl mx-auto leading-relaxed mb-8">
-            Our Baoding-based pattern makers and international trade specialists review tech packs, calculate fabric yields, and verify embroidery tolerances within 2 hours.
+            {meta.ctaBody}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
               href={`/${lang}/#inquiry`}
               className="w-full sm:w-auto bg-yellow-400 hover:bg-yellow-500 text-black font-extrabold py-3.5 px-8 rounded-full text-xs transition"
             >
-              Submit RFQ
+              {meta.ctaPrimary}
             </Link>
             <a
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`}
@@ -285,7 +297,7 @@ export default function BlogHubPage() {
               className="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-8 rounded-full text-xs transition flex items-center justify-center gap-2"
             >
               <MessageCircle size={15} />
-              <span>Chat with Sourcing Engineer</span>
+              <span>{meta.ctaWhatsapp}</span>
             </a>
           </div>
         </div>

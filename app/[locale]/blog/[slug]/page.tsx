@@ -77,6 +77,31 @@ export default function BlogArticlePage({
       ? `¡Hola Baoding Junyang! He leído vuestro artículo de blog "${article.title}" y me gustaría consultar viabilidad de fabricación.`
       : `Hi Baoding Junyang! I just read your blog article "${article.title}" and would like to ask some questions regarding custom cap production.`;
 
+  // Locale-aware UI copy. Article body text comes from resources-data.ts; these
+  // strings are the page chrome around it, which used to be English-only and
+  // leaked onto /es pages.
+  const t = {
+    breadcrumbHome: lang === "es" ? "Inicio" : "Home",
+    breadcrumbBlog: "Blog",
+    takeawaysFallback: lang === "es" ? "Puntos Clave" : "Key Executive Takeaways",
+    faqEyebrow: lang === "es" ? "Preguntas Frecuentes" : "Frequently Asked Questions",
+    faqHeading: lang === "es" ? "Preguntas y Respuestas" : "Q&A on This Topic",
+    relatedHeading:
+      lang === "es"
+        ? "Guías de Sourcing y Herramientas Relacionadas:"
+        : "Related Sourcing Guides & Decision Tools:",
+    ctaHeading:
+      lang === "es"
+        ? "¿Listo para Llevar Estas Especificaciones a Producción?"
+        : "Ready to Put These Specifications into Production?",
+    ctaBody:
+      lang === "es"
+        ? "Envíanos tu arte vectorial o tech pack. Nuestro programa de muestreo entrega muestras físicas de pre-producción en 7 días hábiles, con abono del 100% en pedidos al por mayor."
+        : "Send your vector artwork or tech pack. Our sampling programme delivers physical pre-production samples in 7 business days, with 100% credit on bulk orders.",
+    ctaPrimary: lang === "es" ? "Solicitar Cotización FOB" : "Request FOB Quote",
+    ctaWhatsapp: lang === "es" ? "Línea Directa WhatsApp" : "WhatsApp Direct Line",
+  };
+
   return (
     <main className="min-h-screen bg-white font-sans text-gray-900">
       <script
@@ -141,8 +166,8 @@ export default function BlogArticlePage({
       {/* Breadcrumb */}
       <Breadcrumb
         items={[
-          { label: "Home", href: `/${lang}` },
-          { label: "Blog", href: `/${lang}/blog` },
+          { label: t.breadcrumbHome, href: `/${lang}` },
+          { label: t.breadcrumbBlog, href: `/${lang}/blog` },
           { label: article.title },
         ]}
       />
@@ -177,7 +202,7 @@ export default function BlogArticlePage({
           <div className="bg-yellow-50/60 border border-yellow-200/80 rounded-3xl p-6 sm:p-8 mb-12">
             <h2 className="text-sm font-black text-yellow-900 uppercase tracking-wider mb-4 flex items-center gap-2">
               <ShieldCheck size={18} className="text-yellow-700" />
-              <span>{article.takeawaysTitle || "Key Executive Takeaways"}</span>
+              <span>{article.takeawaysTitle || t.takeawaysFallback}</span>
             </h2>
             <ul className="space-y-3 text-xs sm:text-sm text-gray-800 leading-relaxed">
               {article.takeaways.map((tk, idx) => (
@@ -248,10 +273,10 @@ export default function BlogArticlePage({
           <div className="border-t border-gray-200 pt-12 mb-16">
             <div className="flex items-center gap-2 text-yellow-600 text-xs font-black uppercase tracking-widest mb-3">
               <HelpCircle size={16} />
-              <span>Frequently Asked Questions</span>
+              <span>{t.faqEyebrow}</span>
             </div>
             <h3 className="text-2xl font-black text-gray-950 mb-6">
-              Q&A on This Topic
+              {t.faqHeading}
             </h3>
             <div className="space-y-4">
               {article.faqs.map((faq, idx) => (
@@ -273,7 +298,7 @@ export default function BlogArticlePage({
         {article.interlinks && article.interlinks.length > 0 && (
           <div className="bg-gray-50 rounded-3xl p-6 sm:p-8 border border-gray-200 mb-16">
             <h4 className="text-xs font-black uppercase tracking-wider text-gray-500 mb-4">
-              Related Sourcing Guides & Decision Tools:
+              {t.relatedHeading}
             </h4>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {article.interlinks.map((link, idx) => (
@@ -293,17 +318,17 @@ export default function BlogArticlePage({
         {/* Bottom CTA */}
         <div className="bg-gradient-to-br from-gray-900 via-black to-gray-900 rounded-3xl p-8 text-white text-center">
           <h3 className="text-2xl font-black mb-3">
-            Ready to Put These Specifications into Production?
+            {t.ctaHeading}
           </h3>
           <p className="text-xs sm:text-sm text-gray-300 max-w-lg mx-auto mb-6 leading-relaxed">
-            Send your vector artwork or tech pack. Baoding Junyang’s sample room delivers physical pre-production samples in 7 business days with 100% credit on bulk orders.
+            {t.ctaBody}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <Link
               href={`/${lang}/#inquiry`}
               className="w-full sm:w-auto bg-yellow-400 hover:bg-yellow-500 text-black font-extrabold py-3.5 px-8 rounded-full text-xs transition"
             >
-              Request FOB Quote
+              {t.ctaPrimary}
             </Link>
             <a
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`}
@@ -313,7 +338,7 @@ export default function BlogArticlePage({
               className="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-8 rounded-full text-xs transition flex items-center justify-center gap-2"
             >
               <MessageCircle size={15} />
-              <span>WhatsApp Direct Line</span>
+              <span>{t.ctaWhatsapp}</span>
             </a>
           </div>
         </div>
