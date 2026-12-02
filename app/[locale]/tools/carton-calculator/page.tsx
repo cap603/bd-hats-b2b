@@ -72,9 +72,6 @@ export default function CartonCalculatorPage() {
             <Link href={`/${lang}/pricing`} className="text-xs font-bold uppercase tracking-wider text-slate-600 hover:text-slate-900 transition">
               {isEs ? "Precios y Costes" : "Pricing & MOQ"}
             </Link>
-            <Link href={`/${lang}/custom-hat-tech-pack-template`} className="text-xs font-bold uppercase tracking-wider text-slate-600 hover:text-slate-900 transition">
-              {isEs ? "Plantillas Tech Pack" : "Tech Pack Templates"}
-            </Link>
           </div>
           <div className="flex items-center gap-3">
             <button

@@ -289,7 +289,7 @@ export function ComparisonShell({
                       : "Hi Baoding Junyang! I would like to inquire about specifications and factory quotation (MOQ 200pcs)."
                   )}`}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="nofollow noopener noreferrer"
                   onClick={() =>
                     trackWhatsAppClick({
                       button: "comparison_footer_whatsapp",

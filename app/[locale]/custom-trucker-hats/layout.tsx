@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   return {
     title:
       locale === "es"
-        ? "Gorras Trucker Personalizadas al por Mayor | Malla Transpirable"
+        ? "Gorras Trucker Personalizadas al por Mayor"
         : "Custom Trucker Hats Wholesale | Direct Sourcing",
     description:
       locale === "es"

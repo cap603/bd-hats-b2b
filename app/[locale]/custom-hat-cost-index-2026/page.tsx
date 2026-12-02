@@ -75,12 +75,12 @@ const CONTENT = {
         a: "Our partner network operates high-speed multi-head automated embroidery lines. A 200-piece production run ensures optimal fabric cutting yields from standard textile bolts and amortizes thread setup time without excessive overhead."
       },
       {
-        q: "How much does physical pre-production sampling cost?",
-        a: "Pre-production samples typically cost $50 - $80 USD depending on logo complexity, which includes full digitizing, fabric preparation, and photo/video proofing. Sample fees are 100% credited back toward your bulk invoice once the 500+ unit order is confirmed."
+        q: "How does physical pre-production sampling work?",
+        a: "Pre-production samples include full custom digitizing, fabric sourcing, and detailed photo/video proofing. Sample development terms and courier lead times (5–7 business days) are confirmed per project upon review of your design."
       },
       {
         q: "What payment terms and buyer protections are accepted?",
-        a: "We accept T/T bank transfer (30% deposit upon order confirmation, 70% balance before shipping upon passing photo/video inspection), secure international escrow, and Western Union for rapid sample runs."
+        a: "We accept corporate T/T bank transfer, Alibaba Trade Assurance with order protection, and secure international commercial escrow. Payment milestones are confirmed per sales contract upon order finalization."
       }
     ]
   },
@@ -147,12 +147,12 @@ const CONTENT = {
         a: "Nuestras líneas de confección operan máquinas computarizadas multicabezal de alta precisión. Un lote de 200 piezas optimiza el rendimiento del tejido en rollos estándar y amortiza el tiempo de calibración sin encarecer el producto."
       },
       {
-        q: "¿Cuánto cuesta la muestra física de preproducción?",
-        a: "El desarrollo de una muestra física ronda entre $50 y $80 USD según la complejidad, e incluye digitalización y fotos de aprobación. Este importe se descuenta al 100% de la factura del pedido masivo una vez confirmado."
+        q: "¿Cómo funciona el muestreo físico de preproducción?",
+        a: "Las muestras de preproducción incluyen digitalización completa, preparación de tejidos y verificación detallada por foto/video. Los términos de desarrollo y mensajería (5–7 días hábiles) se confirman según el diseño de cada proyecto."
       },
       {
         q: "¿Cuáles son las condiciones de pago aceptadas?",
-        a: "Aceptamos transferencia bancaria T/T (30% de anticipo y 70% antes del embarque tras aprobación por foto/video), custodia comercial internacional segura y Western Union para muestras rápidas."
+        a: "Aceptamos transferencia bancaria corporativa T/T, Alibaba Trade Assurance con protección integral y custodia comercial internacional. Los plazos y condiciones de pago se confirman por contrato de compraventa."
       }
     ]
   }
@@ -507,8 +507,8 @@ export default function CustomHatCostIndexPage() {
           </h2>
           <p className="text-slate-400 text-base md:text-lg mb-8 leading-relaxed">
             {lang === "es"
-              ? "Envíenos su diseño o tech pack y reciba una cotización formal FOB con desglose detallado en menos de 2 horas."
-              : "Submit your tech pack or artwork for a comprehensive factory quotation with exact BOM breakdowns within 2 hours."}
+              ? "Envíenos su diseño o especificaciones y reciba una cotización formal FOB con desglose detallado en menos de 2 horas."
+              : "Submit your design or artwork for a comprehensive factory quotation with exact BOM breakdowns within 2 hours."}
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <button
@@ -523,7 +523,7 @@ export default function CustomHatCostIndexPage() {
               className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-full text-base transition border border-white/20"
             >
               <Mail size={20} />
-              <span>{lang === "es" ? "Enviar Formulario de Especificaciones" : "Send Tech Pack & Specs"}</span>
+              <span>{lang === "es" ? "Enviar Formulario de Especificaciones" : "Send Design & Specifications"}</span>
             </Link>
           </div>
         </div>

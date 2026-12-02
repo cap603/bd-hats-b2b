@@ -133,9 +133,6 @@ export default function BlogArticlePage({
             <Link href={`/${lang}/custom-hat-cost-index-2026`} className="hover:text-black transition">
               2026 Cost Index
             </Link>
-            <Link href={`/${lang}/custom-hat-tech-pack-template`} className="hover:text-black transition">
-              Tech Pack Guide
-            </Link>
             <NavProductsMenu />
             <Link href={`/${lang}/materials`} className="hover:text-black transition">
               Materials
@@ -152,7 +149,7 @@ export default function BlogArticlePage({
             <a
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               onClick={() => handleWhatsAppClick("header_blog_article_whatsapp", "Blog Article WhatsApp")}
               className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-4 rounded-full text-xs transition flex items-center gap-1.5"
             >
@@ -333,7 +330,7 @@ export default function BlogArticlePage({
             <a
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               onClick={() => handleWhatsAppClick("article_bottom_whatsapp", "Article Bottom WhatsApp")}
               className="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-8 rounded-full text-xs transition flex items-center justify-center gap-2"
             >

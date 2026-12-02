@@ -25,9 +25,17 @@ export async function generateMetadata({
   const canonical = `https://bdjunyang.com/${l}${path}`;
   const languages = getAlternateLanguages(path);
 
+  // Keep title tag under 60 chars for search engine display and Semrush compliance
+  const shortTitle =
+    article.title.includes(":") && article.title.split(":")[0].length >= 20
+      ? article.title.split(":")[0].trim()
+      : article.title.length > 48
+      ? article.title.slice(0, 48).trim().replace(/[,;\-–—]$/, "")
+      : article.title;
+
   return {
     title: {
-      absolute: `${article.title} | BD Hats`,
+      absolute: `${shortTitle} | BD Hats`,
     },
     description: article.metaDesc,
     alternates: { canonical, languages },

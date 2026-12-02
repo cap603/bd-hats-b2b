@@ -520,9 +520,6 @@ export default function TopManufacturersPage() {
             <Link href={`/${lang}/custom-hat-cost-index-2026`} className="hover:text-black transition">
               2026 Cost Index
             </Link>
-            <Link href={`/${lang}/custom-hat-tech-pack-template`} className="hover:text-black transition">
-              Tech Pack Guide
-            </Link>
             <NavProductsMenu />
             <Link href={`/${lang}/materials`} className="hover:text-black transition">
               Materials
@@ -543,7 +540,7 @@ export default function TopManufacturersPage() {
             <a
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               onClick={() => handleWhatsAppClick("header_top_mfg_whatsapp", "Top Mfg Header WhatsApp")}
               className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-4 rounded-full text-xs transition flex items-center gap-1.5"
             >
@@ -583,7 +580,7 @@ export default function TopManufacturersPage() {
             <a
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               onClick={() => handleWhatsAppClick("hero_top_mfg_whatsapp", "Top Mfg Hero WhatsApp")}
               className="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white font-black text-sm md:text-base py-3.5 px-8 rounded-full transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/20"
             >
@@ -785,7 +782,7 @@ export default function TopManufacturersPage() {
               <a
                 href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="nofollow noopener noreferrer"
                 onClick={() => handleWhatsAppClick("bottom_card_whatsapp", "Top Mfg Bottom WhatsApp")}
                 className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-6 rounded-xl text-xs transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/30"
               >
@@ -851,7 +848,6 @@ export default function TopManufacturersPage() {
               <ul className="space-y-2 text-xs">
                 <li><Link href={`/${lang}/top-hat-manufacturers-in-china`} className="hover:text-white text-yellow-400 font-bold">Top China Manufacturers</Link></li>
                 <li><Link href={`/${lang}/custom-hat-cost-index-2026`} className="hover:text-white">2026 Hat Cost Index</Link></li>
-                <li><Link href={`/${lang}/custom-hat-tech-pack-template`} className="hover:text-white">Vector Tech Pack Guide</Link></li>
                 <li><Link href={`/${lang}/compare/merino-wool-vs-acrylic-beanies`} className="hover:text-white">Merino vs Acrylic</Link></li>
                 <li><Link href={`/${lang}/materials`} className="hover:text-white">Materials & Fabrics</Link></li>
               </ul>

@@ -272,7 +272,6 @@
     ],
     "guidesTitle": "B2B Sourcing Guides",
     "guides": [
-      "Vector Tech Pack Guide",
       "2026 Hat Cost Index",
       "Top Hat Manufacturers",
       "5-Panel vs 6-Panel Caps",
@@ -280,16 +279,10 @@
       "Cotton Twill vs Canvas",
       "China vs Vietnam vs Bangladesh"
     ],
-    "freeBadge": "Free AI/PDF",
     "factoryDirect": "Partenaire de Sourcing Direct · OEM/ODM",
     "exporting": "Exporting to US, EU & AU since 2014",
     "backToTop": "Back to Top ↑",
     "assets": {
-      "badge1a": "Free B2B Design Asset",
-      "badge1b": "AI / PDF / EPS Flats",
-      "title1": "Download Free Cap Vector Tech Pack Templates (1:1 Scale)",
-      "desc1": "Production-ready flat sketches for 5-panel, 6-panel, truckers & beanies with factory embroidery scale limits.",
-      "cta1": "Get Vector Templates",
       "badge2a": "Interactive Logistics Tool",
       "badge2b": "60×45×40cm Spec",
       "title2": "Export Carton Count & Freight CBM Calculator",
@@ -304,8 +297,8 @@
       "samplesBulk": "Standard 7-Day Samples · 15-20 Days Bulk"
     },
     "intents": {
-      "techpackTitle": "Download Blank Tech Pack (AI/PDF)",
-      "techpackSub": "Vector 2D flat templates with seam specs",
+      "techpackTitle": "Revue Technique & Fichier (2h)",
+      "techpackSub": "Envoyez votre logo ou esquisse pour étude",
       "mockupTitle": "Free 3D Digital Mockup (24h)",
       "mockupSub": "Send your vector logo, get realistic render"
     }
@@ -371,9 +364,6 @@
     "devToolsBadge": "Outils de Conception pour Marques B2B",
     "devToolsTitle": "Patrons Vectoriels & Faisabilité Technique Immédiate",
     "devToolsSub": "Accélérez le lancement de votre collection grâce à nos dossiers techniques vectoriels et simulation 3D.",
-    "techpackTitle": "Télécharger la Fiche Technique Vierge (AI / PDF)",
-    "techpackDesc": "Patrons vectoriels 2D avec cotes précises de hauteur de calotte, courbure de visière et coutures 5/6 panneaux.",
-    "techpackBtn": "Obtenir les Fiches Vectorielles",
     "mockupTitle": "Simulation 3D & Étude de Faisabilité Gratuite en 2h",
     "mockupDesc": "Téléversez votre logo — notre bureau d'études analyse la densité de points, le support Tatami et vous livre un aperçu 3D sous 2 heures.",
     "mockupBtn": "Demander une Simulation 3D Gratuite"
@@ -391,7 +381,7 @@
     "intentSample": "Bonjour Baoding Junyang ! Je souhaite commander un échantillon physique avant de lancer la production série. Pouvez-vous me transmettre les modalités ?",
     "intentBulk": "Bonjour Baoding Junyang ! Je suis intéressé par une production de série. Pouvez-vous me faire parvenir un devis chiffré ?",
     "intentTest": "Bonjour Baoding Junyang ! J'aimerais passer une commande test. Pouvez-vous me donner les détails ?",
-    "intentTechpack": "Bonjour Baoding Junyang ! Merci de m'envoyer les patrons vectoriels vierges (Tech Pack AI/PDF) et les fiches techniques pour notre équipe de design. Ma marque/société est : ",
+    "intentTechpack": "Bonjour Baoding Junyang ! Je souhaite demander une étude technique et un devis pour notre projet de casquettes. Ma marque/société est : ",
     "intentMockup": "Bonjour Baoding Junyang ! Je souhaite demander une simulation 3D gratuite et une analyse de faisabilité de broderie pour notre logo. Modèle visé : ",
     "submit": "Envoyer la Demande",
     "submitting": "Transmission à l'équipe commerciale...",

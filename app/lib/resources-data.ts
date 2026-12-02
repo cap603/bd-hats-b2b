@@ -48,7 +48,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         "A physical pre-production sample (PPS) takes 7 business days on dedicated sample-room lines.",
         "Check crown symmetry left-to-right, visor curve alignment, and buckram fusing stability after steam finishing.",
         "3D puff embroidery must be verified for needle punch density so EVA foam does not peek through satin stitches.",
-        "Sample fee policy: 1–5 sample caps run at $50–$80 USD; 100% of the sample cost is credited back on orders ≥500 pcs."
+        "Sample prototyping lead times run 5 to 7 business days on dedicated sample lines; prototyping terms are confirmed per design."
       ],
       tableTitle: "Pre-Production Sample (PPS) vs Bulk Production Standards",
       tableHead: ["Quality Parameter", "Pre-Production Sample Spec", "Mass Production Bulk Standard", "Production Tolerance"],
@@ -84,8 +84,8 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       ],
       faqs: [
         {
-          q: "How much does a physical custom hat sample cost?",
-          a: "Physical pre-production samples typically cost $50 to $80 USD depending on embroidery stitch count and custom hardware. This covers custom digitizing, fabric cutting, and assembly. 100% of the sample fee is credited back to your balance invoice once you confirm an order of 500+ pieces."
+          q: "How does the physical custom hat sample process work?",
+          a: "Physical pre-production samples cover custom DST digitizing, fabric preparation, and sample-room assembly. Prototyping lead times run 5 to 7 business days, with sample terms confirmed upon reviewing your design specifications."
         },
         {
           q: "Can I make revisions after receiving the sample?",
@@ -99,7 +99,6 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       interlinks: [
         { href: "/pricing", label: "Custom Hat Pricing & MOQ", desc: "Transparent volume tiers and FOB unit cost breakdowns." },
         { href: "/compare/flat-embroidery-vs-3d-puff", label: "Flat vs 3D Puff Embroidery", desc: "Embroidery density parameters and stroke width limits." },
-        { href: "/custom-hat-tech-pack-template", label: "Free Cap Tech Pack Templates", desc: "Download 1:1 vector flats in AI, PDF, and EPS formats." }
       ]
     },
     "vet-hat-manufacturer-checklist": {
@@ -192,15 +191,15 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         "A 200-piece MOQ balances computer embroidery setup, fabric roll yields, and assembly line balancing.",
         "Suppliers claiming '10 pcs custom OEM' are usually domestic print-on-demand drop-shippers charging $18–$25 per cap.",
         "Split-colorway strategies allow brands to order 200 caps across 2 color combinations using the same embroidery tooling.",
-        "Rapid prototyping sample runs of 1–5 pieces allow physical market validation for $50–$80 USD.",
+        "Rapid prototyping sample runs of 1–5 pieces allow physical market validation prior to bulk cutting.",
         "Volume economics: scaling from 200 to 1,000 units drops per-unit FOB cost by 22% to 28%."
       ],
       tableTitle: "Unit Cost vs Order Quantity Curve (FOB China)",
       tableHead: ["Order Quantity Tier", "Average FOB Unit Cost", "Setup Cost Amortization", "Best Suited For"],
       tableRows: [
-        ["1 – 5 pcs (Prototype Sample)", "$50 – $80 / pc total fee", "Covers custom digitizing & hand cutting", "Physical fit sign-off, lookbook photography, retail pitching"],
+        ["1 – 5 pcs (Prototype Sample)", "Dedicated Sample Fee", "Covers custom digitizing & hand cutting", "Physical fit sign-off, lookbook photography, retail pitching"],
         ["200 pcs (Production Baseline)", "$4.50 – $6.50 / pc", "Baseline machine setup & tooling amortized", "Boutique streetwear drops, corporate events, initial retail rollout"],
-        ["500 pcs (Volume Tier 1)", "$3.80 – $5.50 / pc", "Sample fee 100% refunded; setup fully absorbed", "Core replenishment programs, athletic brand seasonal collections"],
+        ["500 pcs (Volume Tier 1)", "$3.80 – $5.50 / pc", "Setup overhead fully absorbed", "Core replenishment programs, athletic brand seasonal collections"],
         ["1,000 pcs (Volume Tier 2)", "$3.50 – $4.80 / pc", "Bulk textile roll pricing from dyeing mills", "Established retail apparel labels, nationwide distributor accounts"],
         ["5,000+ pcs (Container Scale)", "$3.20 – $4.20 / pc", "Dedicated assembly line allocation", "FCL ocean container distribution, global uniform programs"]
       ],
@@ -334,7 +333,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       takeaways: [
         "Never send 100% upfront wire transfers to unverified personal bank accounts.",
         "Alibaba Trade Assurance holds payment in secure escrow until verified Bill of Lading (B/L) release.",
-        "Standard factory milestone terms: 30% deposit to commence production; 70% balance due upon pre-shipment photo/video sign-off.",
+        "Standard factory milestone terms: initial deposit to commence production; balance due upon pre-shipment photo/video sign-off.",
         "Independent inspection agencies (SGS, Intertek, QIMA) can audit your bulk cartons before final balance payment.",
         "Always demand invoices issued by the registered factory corporate entity, not personal individual accounts."
       ],
@@ -342,7 +341,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       tableHead: ["Payment Instrument", "Security Level", "Buyer Protection Mechanism", "Best Used For"],
       tableRows: [
         ["Alibaba Trade Assurance", "High (Escrow)", "Full refund for quality deviations or shipping delays", "First-time buyers, orders under $20,000 USD, initial test runs"],
-        ["T/T Milestone Wire Transfer (30/70)", "Medium-High", "30% deposit locks production; 70% released post-QC inspection", "Established B2B buyers with vetted manufacturers and repeat orders"],
+        ["T/T Milestone Wire Transfer", "Medium-High", "Deposit locks production; balance released post-QC inspection", "Established B2B buyers with vetted manufacturers and repeat orders"],
         ["Irrevocable Letter of Credit (L/C)", "High (Bank-guaranteed)", "Payment released only against matching shipping documents", "Large container orders exceeding $50,000 USD"],
         ["Western Union / Personal Wire", "Very Low (Zero protection)", "Zero recourse once funds are collected by the recipient", "Never acceptable for legitimate commercial manufacturing"]
       ],
@@ -357,7 +356,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         {
           heading: "2. Standard Manufacturing Milestone Payment Terms",
           paragraphs: [
-            "In legitimate Chinese OEM headwear manufacturing, standard commercial terms are 30% deposit upon digital proof sign-off, with the remaining 70% balance payable after bulk production completion and quality audit.",
+            "In legitimate Chinese OEM headwear manufacturing, standard commercial terms utilize milestone payments: a deposit upon proof sign-off, with the balance payable after bulk production completion and quality audit.",
             "At our Baoding QC & export hub, we document the completion of your order with comprehensive 4K media: macro stitching photos, crown structure videos, and master carton packing lists. You inspect the completed production visually before releasing the final balance."
           ]
         },
@@ -761,7 +760,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         "Una muestra física de pre-producción (PPS) tarda 7 días laborables en líneas dedicadas de muestreo.",
         "Compruebe simetría de copa, curvatura de visera y estabilidad del entretelado buckram tras el planchado con vapor.",
         "El bordado 3D puff debe verificarse para que la espuma EVA no asome entre las puntadas satén.",
-        "Política de muestras: prototipos de 1 a 5 piezas por $50–$80 USD; el 100% se abona en pedidos ≥500 pzs."
+        "El plazo de prototipos de muestra física es de 5 a 7 días hábiles en líneas dedicadas, con condiciones confirmadas según diseño."
       ],
       tableTitle: "Muestra de Pre-Producción vs Estándares de Volumen",
       tableHead: ["Parámetro de Calidad", "Especificación en Muestra", "Estándar en Producción en Masa", "Tolerancia de Producción"],
@@ -797,8 +796,8 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       ],
       faqs: [
         {
-          q: "¿Cuánto cuesta una muestra física personalizada?",
-          a: "Las muestras físicas suelen costar entre $50 y $80 USD según la complejidad del bordado. El 100% del importe se abona en su factura final una vez confirme un pedido de 500 o más piezas."
+          q: "¿Cómo funciona el proceso de muestra física de preproducción?",
+          a: "Las muestras físicas cubren el digitalizado DST personalizado, preparación de tejidos y confección en taller. Los plazos habituales son de 5 a 7 días hábiles, acordándose los términos según las especificaciones del diseño."
         },
         {
           q: "¿Puedo realizar ajustes tras recibir la muestra?",
@@ -812,7 +811,6 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       interlinks: [
         { href: "/pricing", label: "Precios y MOQ de Gorras", desc: "Escalones transparentes por volumen y precios FOB." },
         { href: "/compare/flat-embroidery-vs-3d-puff", label: "Bordado Plano vs 3D Puff", desc: "Límites de trazo y parámetros de densidad." },
-        { href: "/custom-hat-tech-pack-template", label: "Plantillas de Tech Pack", desc: "Descarga de bocetos planos vectoriales 1:1." }
       ]
     },
     "vet-hat-manufacturer-checklist": {
@@ -905,15 +903,15 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         "Un MOQ de 200 piezas equilibra la preparación de máquinas de bordado, el rendimiento de tela y el ensamblaje en cadena.",
         "Los proveedores que anuncian '10 unidades personalizadas' suelen ser empresas de dropshipping con costes de $18–$25 por gorra.",
         "Estrategias de división de color permiten pedir 200 gorras en 2 combinaciones de color compartiendo el mismo bordado.",
-        "Las series de muestra de 1 a 5 piezas permiten validar el mercado físicamente por $50–$80 USD.",
+        "Las series de muestra de 1 a 5 piezas permiten validar el mercado físicamente antes del corte masivo.",
         "Pasar de 200 a 1.000 unidades reduce el coste FOB unitario entre un 22% y un 28%."
       ],
       tableTitle: "Curva de Coste Unitario vs Cantidad (FOB China)",
       tableHead: ["Escalón de Cantidad", "Coste Unitario FOB Medio", "Amortización de Ajuste y Utillaje", "Aplicación Recomendada"],
       tableRows: [
-        ["1 – 5 uds (Muestra Prototipo)", "$50 – $80 / ud tarifa total", "Cubre digitalizado y corte manual", "Validación física, sesiones de fotos y preventa"],
+        ["1 – 5 uds (Muestra Prototipo)", "Tarifa de Prototipado", "Cubre digitalizado y corte manual", "Validación física, sesiones de fotos y preventa"],
         ["200 uds (Línea Base Producción)", "$4.50 – $6.50 / ud", "Costes de puesta a punto amortizados", "Lanzamientos de marcas streetwear y uniformes corporativos"],
-        ["500 uds (Escalón 1)", "$3.80 – $5.50 / ud", "Reintegro del 100% de muestra; ajuste absorbido", "Colecciones principales y reposiciones de temporada"],
+        ["500 uds (Escalón 1)", "$3.80 – $5.50 / ud", "Costes de puesta a punto totalmente absorbidos", "Colecciones principales y reposiciones de temporada"],
         ["1.000 uds (Escalón 2)", "$3.50 – $4.80 / ud", "Precios de tintorería por rollos de tela completos", "Marcas consolidadas y distribuidores mayoristas"],
         ["5.000+ uds (Escala Contenedor)", "$3.20 – $4.20 / ud", "Asignación de línea de confección dedicada", "Carga completa de contenedor FCL y grandes cuentas"]
       ],
@@ -1047,7 +1045,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       takeaways: [
         "Nunca envíe transferencias íntegras por adelantado a cuentas bancarias personales.",
         "Alibaba Trade Assurance custodia los fondos hasta la emisión del conocimiento de embarque (B/L) verificado.",
-        "Condiciones estándar de fábrica: 30% de depósito para iniciar la producción y 70% restante tras validación audiovisual previa al embarque.",
+        "Condiciones estándar de fábrica: depósito inicial para iniciar la producción y saldo restante tras validación audiovisual previa al embarque.",
         "Entidades independientes de inspección (SGS, Intertek, QIMA) pueden auditar las cajas en fábrica antes del abono final.",
         "Exija siempre facturas proforma emitidas a nombre de la razón social de la fábrica registrada."
       ],
@@ -1055,7 +1053,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       tableHead: ["Medio de Pago", "Nivel de Seguridad", "Mecanismo de Protección", "Uso Recomendado"],
       tableRows: [
         ["Alibaba Trade Assurance", "Alto (Custodia)", "Reembolso por desviaciones de calidad o demoras", "Compradores noveles, pedidos inferiores a $20,000 USD y primeras pruebas"],
-        ["Transferencia T/T por Hitos (30/70)", "Medio-Alto", "Depósito del 30% activa la línea; 70% tras inspección", "Compradores habituales con fábricas consolidadas y pedidos repetitivos"],
+        ["Transferencia T/T por Hitos", "Medio-Alto", "Depósito activa la línea; saldo liberado tras inspección", "Compradores habituales con fábricas consolidadas y pedidos repetitivos"],
         ["Carta de Crédito Irrevocable (L/C)", "Alto (Garantía bancaria)", "Fondos liberados solo contra documentos conformes", "Grandes pedidos de contenedor que superen los $50,000 USD"],
         ["Western Union / Cuenta Personal", "Muy Bajo (Sin protección)", "Sin recurso de reclamación tras el cobro de fondos", "Desaconsejado para cualquier operación de fabricación comercial"]
       ],
@@ -1070,7 +1068,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         {
           heading: "2. Condiciones Comerciales por Hitos en Fabricación",
           paragraphs: [
-            "En la fabricación OEM de gorras en China, las condiciones habituales son un 30% de depósito tras la aprobación del diseño digital y el 70% restante al término de la producción y validación de calidad.",
+            "En la fabricación OEM de gorras en China, las condiciones habituales emplean pagos por hitos: un depósito tras la aprobación del diseño digital y el saldo restante al término de la producción y validación de calidad.",
             "En nuestro centro de control de calidad y exportación de Baoding documentamos el acabado de su pedido con material multimedia en 4K: fotografías macro de costuras, vídeos de la estructura de copa y listas de empaque de las cajas. El comprador inspecciona visualmente el lote antes de liberar el saldo."
           ]
         },

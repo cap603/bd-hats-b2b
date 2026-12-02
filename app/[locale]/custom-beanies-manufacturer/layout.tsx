@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
         : "Custom Beanies | Wholesale Knit Hats China",
     description:
       locale === "es"
-        ? "Gorros de punto personalizados, sourcing directo: cuff, con pompón, jacquard y parches. Lana y acrílico. MOQ 200uds, $3.50-$7.00 FOB, muestras rápidas en 7 días."
-        : "Custom knit beanies, direct sourcing: cuffed, pom-pom, jacquard & patch styles. Wool & acrylic blends, MOQ 200pcs, $3.50-$7.00 FOB, 7-day fast samples.",
+        ? "Gorros de punto personalizados, sourcing directo: cuff, con pompón, jacquard y parches. Lana y acrílico. MOQ 200uds, $1.90-$3.90 FOB, muestras rápidas en 7 días."
+        : "Custom knit beanies, direct sourcing: cuffed, pom-pom, jacquard & patch styles. Wool & acrylic blends, MOQ 200pcs, $1.90-$3.90 FOB, 7-day fast samples.",
     alternates: { canonical, languages },
     openGraph: {
       type: "website",

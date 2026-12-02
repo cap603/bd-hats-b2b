@@ -342,9 +342,6 @@ export default function ImportingGuidePage() {
             <Link href={`/${lang}/custom-hat-cost-index-2026`} className="hover:text-black transition">
               2026 Cost Index
             </Link>
-            <Link href={`/${lang}/custom-hat-tech-pack-template`} className="hover:text-black transition">
-              Tech Pack Guide
-            </Link>
             <NavProductsMenu />
             <Link href={`/${lang}/materials`} className="hover:text-black transition">
               Materials
@@ -365,7 +362,7 @@ export default function ImportingGuidePage() {
             <a
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               onClick={() => handleWhatsAppClick("header_import_guide_whatsapp", "Import Guide Header WhatsApp")}
               className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-4 rounded-full text-xs transition flex items-center gap-1.5"
             >
@@ -412,7 +409,7 @@ export default function ImportingGuidePage() {
             <a
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               onClick={() => handleWhatsAppClick("hero_import_guide_whatsapp", "Import Guide Hero WhatsApp")}
               className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-white font-bold py-4 px-8 rounded-2xl text-sm transition flex items-center justify-center gap-2 border border-gray-700"
             >
@@ -556,7 +553,7 @@ export default function ImportingGuidePage() {
               <a
                 href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappText)}`}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="nofollow noopener noreferrer"
                 onClick={() => handleWhatsAppClick("bottom_import_guide_whatsapp", "Import Guide Bottom WhatsApp")}
                 className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 px-6 rounded-xl text-xs transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/30"
               >

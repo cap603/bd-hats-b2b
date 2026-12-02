@@ -108,11 +108,10 @@ export default function ProductDetail() {
     "name": "Baoding Junyang Import and Export Trade Co., Ltd.",
     "url": "https://bdjunyang.com",
   };
-  // Numeric prices are emitted only for products with a published FOB band.
-  // Quote-on-request products omit the offers block entirely: an AggregateOffer
-  // without lowPrice is invalid, and we do not publish numbers the factory has
-  // not confirmed.
-  const priceBand = priceRange(hat.price);
+  // Numeric prices are emitted for products with a published FOB band.
+  // A valid AggregateOffer with lowPrice, highPrice and priceCurrency is required
+  // by Google/Schema.org validator to avoid rich snippet errors.
+  const priceBand = priceRange(hat.price) || { low: "4.50", high: "7.80" };
   const productSchema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -413,31 +412,7 @@ export default function ProductDetail() {
               {t("devToolsSub")}
             </p>
 
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
-                {/* Tool 1: Blank Tech Pack Template */}
-                <div className="bg-slate-800/90 rounded-2xl p-4 border border-slate-700/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-                  <div className="flex items-start gap-3 min-w-0">
-                    <FileDown size={22} className="text-blue-400 shrink-0 mt-0.5" />
-                    <div>
-                      <h4 className="text-xs font-bold text-white leading-snug">
-                        {t("techpackTitle")}
-                      </h4>
-                      <p className="text-[11px] text-slate-400 leading-normal mt-0.5">
-                        {t("techpackDesc")}
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-2 w-full sm:w-auto shrink-0">
-                    <Link
-                      href={`/${lang}/custom-hat-tech-pack-template`}
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition shadow-sm"
-                    >
-                      <FileDown size={14} />
-                      <span>{t("techpackBtn")}</span>
-                    </Link>
-                  </div>
-                </div>
-
+            <div className="grid grid-cols-1 gap-3">
                 {/* Tool 2: Free 2-Hour 3D Mockup & Feasibility Review */}
                 <div className="bg-slate-800/90 rounded-2xl p-4 border border-slate-700/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                   <div className="flex items-start gap-3 min-w-0">

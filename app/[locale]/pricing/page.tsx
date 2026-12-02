@@ -100,7 +100,7 @@ const FAQS = [
   },
   {
     q: "How much does a custom sample cost?",
-    a: "A physical pre-production sample typically costs $50-100 including courier shipping, depending on complexity. This fee is fully credited against your bulk order of 500+ pieces."
+    a: "A physical pre-production sample fee depends on embroidery stitch density, fabric sourcing, and custom hardware, confirmed upon reviewing your design. Prototyping runs 5-7 business days."
   },
   {
     q: "What is the production lead time for custom hats?",
@@ -112,7 +112,7 @@ const FAQS = [
   },
   {
     q: "What payment methods do you accept?",
-    a: "We accept T/T bank transfer (30% deposit, 70% before shipment), secure international commercial escrow (credit card, online wire), Western Union for samples, and L/C at sight for orders over $50,000. All payments provide verified buyer protection and secure transaction processing."
+    a: "We accept T/T corporate bank transfer, Alibaba Trade Assurance, and secure commercial escrow. Commercial terms and payment milestones are confirmed per order contract. All payments provide verified buyer protection."
   },
   {
     q: "Are there any hidden costs or surcharges?",
@@ -273,7 +273,7 @@ export default function PricingPage() {
                       : `Hi Baoding Junyang! I would like to get a quote for ${tier.name} (${tier.range}). MOQ 200pcs.`
                   )}`}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="nofollow noopener noreferrer"
                   onClick={() =>
                     trackWhatsAppClick({
                       button: "pricing_tier_button",
@@ -307,14 +307,14 @@ export default function PricingPage() {
               <a
                 href={`https://wa.me/8615933930830?text=${encodeURIComponent(
                   lang === "es"
-                    ? "¡Hola Baoding Junyang! Me gustaría enviar nuestro tech pack para una cotización personalizada por escalas (MOQ 200 uds)."
-                    : "Hi Baoding Junyang! I would like to submit our tech pack for a custom tiered quote."
+                    ? "¡Hola Baoding Junyang! Me gustaría enviar nuestro diseño para una cotización personalizada por escalas (MOQ 200 uds)."
+                    : "Hi Baoding Junyang! I would like to submit our design for a custom tiered quote."
                 )}`}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="nofollow noopener noreferrer"
                 onClick={() =>
                   trackWhatsAppClick({
-                    button: "pricing_tech_pack_button",
+                    button: "pricing_inquiry_button",
                     label: "Pricing Page All-Inclusive Promise Card",
                   })
                 }

@@ -36,7 +36,7 @@ const CONTENT = {
       },
       {
         title: "Payment & Trade Terms",
-        desc: "T/T with 30% deposit and 70% before shipment is standard. L/C at sight is accepted for orders above $50,000, and secure international trade escrow is available if you prefer third-party protection.",
+        desc: "Corporate T/T wire transfer and Alibaba Trade Assurance are supported, with commercial payment terms confirmed per sales contract. L/C at sight is accepted for orders above $50,000, and secure international trade escrow is available.",
       },
       {
         title: "Logistics Planning",
@@ -116,8 +116,8 @@ const CONTENT = {
         desc: "Apoyamos la documentación de cumplimiento: pruebas e inspecciones de materiales de terceros pueden gestionarse por pedido en cualquier etapa de la producción, con informes compartidos antes del envío para tu equipo de cumplimiento.",
       },
       {
-        title: "Condiciones comerciales y de pago",
-        desc: "El estándar es transferencia bancaria (T/T) con 30% de anticipo y 70% antes del embarque. Aceptamos carta de crédito (L/C) a la vista para pedidos superiores a 50.000 USD y ofrecemos garantía comercial internacional si prefieres protección con depósito en garantía.",
+        title: "Condiciones de pago y comerciales",
+        desc: "Admitimos transferencia bancaria corporativa (T/T) y Alibaba Trade Assurance, acordándose las condiciones de pago por contrato de compraventa. Aceptamos carta de crédito (L/C) a la vista para pedidos superiores a 50.000 USD y ofrecemos garantía comercial internacional si prefieres protección con depósito en garantía.",
       },
       {
         title: "Planificación logística",

@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   return {
     title:
       locale === "es"
-        ? "Acerca de BD Hats | Socio de Abastecimiento y Calidad en Baoding, China"
+        ? "Acerca de BD Hats | Sourcing y Calidad en China"
         : "About BD Hats | Headwear Sourcing & Quality Partner",
     description:
       locale === "es"

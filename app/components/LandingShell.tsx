@@ -404,7 +404,7 @@ export function LandingShell({
                   : `Hi Baoding Junyang! I would like to get a factory quote for ${title} (${crumb}). MOQ 200pcs.`
               )}`}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               onClick={() => {
                 trackWhatsAppClick({
                   button: "landing_bottom_cta",
@@ -421,7 +421,7 @@ export function LandingShell({
               className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-full text-lg transition border border-white/20"
             >
               <Mail size={22} />
-              {lang === "es" ? "Enviar Formulario de Especificaciones" : "Send Tech Pack & Specs"}
+              {lang === "es" ? "Enviar Formulario de Especificaciones" : "Send Design & Specifications"}
             </Link>
           </div>
         </div>

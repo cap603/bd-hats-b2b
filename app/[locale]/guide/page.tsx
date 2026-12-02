@@ -357,23 +357,6 @@ export default function GuidePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             <Link
-              href={`/${lang}/custom-hat-tech-pack-template`}
-              className="border border-gray-200 rounded-2xl p-5 hover:border-black hover:shadow-md transition bg-gray-50/50 block"
-            >
-              <span className="text-xs font-black text-blue-600 uppercase tracking-wider block mb-1">
-                {lang === "es" ? "Plantillas Vectoriales" : "Vector Templates"}
-              </span>
-              <h3 className="font-bold text-gray-900 mb-2">
-                {lang === "es" ? "Tech Pack de Gorras (AI/PDF)" : "Cap Tech Pack Templates"}
-              </h3>
-              <p className="text-xs text-gray-600 leading-relaxed">
-                {lang === "es"
-                  ? "Bocetos planos 1:1 con cotas de bordado para gorras de 5 y 6 paneles, truckers y gorros."
-                  : "Production-ready 1:1 scale flat sketches with embroidery scale limits for 5/6-panel, truckers & beanies."}
-              </p>
-            </Link>
-
-            <Link
               href={`/${lang}/custom-hat-cost-index-2026`}
               className="border border-gray-200 rounded-2xl p-5 hover:border-black hover:shadow-md transition bg-gray-50/50 block"
             >

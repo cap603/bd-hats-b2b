@@ -8,14 +8,11 @@ export default function LocaleNotFound() {
         <h1 className="text-3xl font-black text-slate-900 mb-3">Page Not Found</h1>
         <p className="text-sm text-slate-500 mb-6">
           The page or product you are looking for may have been moved or discontinued.
-          Browse our current catalog or grab a free tech pack template.
+          Browse our current catalog or open the B2B sourcing guides.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
           <Link href="/en" className="bg-slate-900 text-white font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-black transition">
             Back to Catalog
-          </Link>
-          <Link href="/en/custom-hat-tech-pack-template" className="text-sm font-bold text-slate-700 underline hover:text-slate-900 transition">
-            Free Tech Pack Templates
           </Link>
         </div>
       </div>

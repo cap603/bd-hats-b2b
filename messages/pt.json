@@ -272,7 +272,6 @@
     ],
     "guidesTitle": "Guias de Sourcing B2B",
     "guides": [
-      "Guia de Tech Pack Vetorial",
       "Índice de Custos de Bonés 2026",
       "Principais Fabricantes de Bonés",
       "5 Painéis vs 6 Painéis",
@@ -280,16 +279,10 @@
       "Sarja de Algodão vs Lona",
       "China vs Vietnam vs Bangladesh"
     ],
-    "freeBadge": "AI/PDF Grátis",
     "factoryDirect": "Parceiro de Sourcing Direto · Programas OEM/ODM",
     "exporting": "Exportando para EUA, UE e AU desde 2014",
     "backToTop": "Voltar ao topo ↑",
     "assets": {
-      "badge1a": "Recurso de Design B2B Grátis",
-      "badge1b": "Flats AI / PDF / EPS",
-      "title1": "Baixe Grátis: Templates de Tech Pack Vetorial de Boné (Escala 1:1)",
-      "desc1": "Flats prontos para produção com medidas de fábrica para 5 painéis, 6 painéis, truckers e gorros, com limites de escala de bordado.",
-      "cta1": "Baixar Templates Vetoriais",
       "badge2a": "Ferramenta Interativa de Logística",
       "badge2b": "Especificação 60×45×40cm",
       "title2": "Calculadora B2B de Caixas de Exportação e CBM",
@@ -304,8 +297,8 @@
       "samplesBulk": "Amostras em 7 dias · Massa em 15-20 dias"
     },
     "intents": {
-      "techpackTitle": "Baixar Tech Pack em Branco (AI/PDF)",
-      "techpackSub": "Templates vetoriais 2D com especificações de costura",
+      "techpackTitle": "Revisão Técnica de Arte (2h)",
+      "techpackSub": "Envie seu logo ou esboço para análise",
       "mockupTitle": "Mockup Digital 3D Grátis (24h)",
       "mockupSub": "Envie seu logo e receba um render 3D"
     }
@@ -371,9 +364,6 @@
     "devToolsBadge": "Ferramentas para Criadores de Marcas B2B",
     "devToolsTitle": "Molde Vetorial Pronto para Produção e Análise Técnica",
     "devToolsSub": "Acelere o lançamento da sua coleção com moldes vetoriais e avaliação 3D de bordado.",
-    "techpackTitle": "Baixar Ficha Técnica em Branco (AI / PDF)",
-    "techpackDesc": "Moldes vetoriais 2D com medidas exatas de altura de copa, curvatura de aba e costura 5/6 gomos.",
-    "techpackBtn": "Obter Moldes Vetoriais",
     "mockupTitle": "Simulação 3D Gratuita e Avaliação em 2 Horas",
     "mockupDesc": "Envie seu logo — nossa engenharia avalia densidade de pontos, base Tatami e entrega simulação 3D em 2 horas.",
     "mockupBtn": "Solicitar Simulação 3D Grátis"
@@ -391,7 +381,7 @@
     "intentSample": "Olá Baoding Junyang! Gostaria de pedir uma amostra física antes da produção em massa. Podem me passar os detalhes?",
     "intentBulk": "Olá Baoding Junyang! Tenho interesse em produção em massa. Podem enviar um orçamento formal?",
     "intentTest": "Olá Baoding Junyang! Gostaria de fazer um pedido de teste menor. Podem informar as condições?",
-    "intentTechpack": "Olá Baoding Junyang! Por favor, enviem os moldes vetoriais em branco (Tech Pack AI/PDF) e fichas de costura para nossa equipe de design. Minha marca é: ",
+    "intentTechpack": "Olá Baoding Junyang! Gostaria de solicitar uma análise técnica e cotação para nosso design de bonés. Minha marca é: ",
     "intentMockup": "Olá Baoding Junyang! Gostaria de solicitar uma simulação digital 3D gratuita e análise de bordado para nosso logo. Modelo de interesse: ",
     "submit": "Enviar Solicitação",
     "submitting": "Transmitindo para a equipe comercial...",

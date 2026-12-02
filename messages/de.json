@@ -272,7 +272,6 @@
     ],
     "guidesTitle": "B2B Sourcing Guides",
     "guides": [
-      "Vector Tech Pack Guide",
       "2026 Hat Cost Index",
       "Top Hat Manufacturers",
       "5-Panel vs 6-Panel Caps",
@@ -280,16 +279,10 @@
       "Cotton Twill vs Canvas",
       "China vs Vietnam vs Bangladesh"
     ],
-    "freeBadge": "Free AI/PDF",
     "factoryDirect": "Direkter Sourcing-Partner · OEM/ODM",
     "exporting": "Exporting to US, EU & AU since 2014",
     "backToTop": "Back to Top ↑",
     "assets": {
-      "badge1a": "Free B2B Design Asset",
-      "badge1b": "AI / PDF / EPS Flats",
-      "title1": "Download Free Cap Vector Tech Pack Templates (1:1 Scale)",
-      "desc1": "Production-ready flat sketches for 5-panel, 6-panel, truckers & beanies with factory embroidery scale limits.",
-      "cta1": "Get Vector Templates",
       "badge2a": "Interactive Logistics Tool",
       "badge2b": "60×45×40cm Spec",
       "title2": "Export Carton Count & Freight CBM Calculator",
@@ -304,8 +297,8 @@
       "samplesBulk": "Standard 7-Day Samples · 15-20 Days Bulk"
     },
     "intents": {
-      "techpackTitle": "Download Blank Tech Pack (AI/PDF)",
-      "techpackSub": "Vector 2D flat templates with seam specs",
+      "techpackTitle": "Kostenlose Designprüfung (2h)",
+      "techpackSub": "Senden Sie Ihr Logo oder Skizze zur Prüfung",
       "mockupTitle": "Free 3D Digital Mockup (24h)",
       "mockupSub": "Send your vector logo, get realistic render"
     }
@@ -371,9 +364,6 @@
     "devToolsBadge": "B2B-Markenentwickler-Tools",
     "devToolsTitle": "Produktionsreife Design-Vorlagen & Machbarkeitsprüfung",
     "devToolsSub": "Beschleunigen Sie Ihren Kollektionsstart mit Vektor-Tech-Packs und 3D-Stickbarkeitsprüfung.",
-    "techpackTitle": "Blanko-Tech-Pack herunterladen (AI / PDF)",
-    "techpackDesc": "2D-Vektor-Vorlagen mit exakten Maßen für Kronenhöhe, gebogene/flache Schirme und 5/6-Panel-Nähte.",
-    "techpackBtn": "Tech Pack herunterladen",
     "mockupTitle": "Kostenloses 3D-Digital-Mockup & Prüfung in 2 Stunden",
     "mockupDesc": "Senden Sie uns Ihr Logo-Artwork — unser Fachteam prüft Stichdichte, Tatami-Unterleger und liefert in 2 Stunden eine 3D-Vorschau.",
     "mockupBtn": "Kostenlose 3D-Prüfung anfordern"
@@ -391,7 +381,7 @@
     "intentSample": "Hallo Baoding Junyang! Ich möchte vor der Serienproduktion ein physisches Muster bestellen. Können Sie Details senden?",
     "intentBulk": "Hallo Baoding Junyang! Ich interessiere mich für eine Serienproduktion. Können Sie mir ein Angebot erstellen?",
     "intentTest": "Hallo Baoding Junyang! Ich möchte eine kleine Testbestellung aufgeben. Bitte senden Sie mir die Konditionen.",
-    "intentTechpack": "Hallo Baoding Junyang! Bitte senden Sie mir die Blanko-Vektor-Tech-Packs (AI/PDF) und Nähmaßblätter für unser Designteam. Meine Marke/Firma ist: ",
+    "intentTechpack": "Hallo Baoding Junyang! Ich möchte eine technische Machbarkeitsprüfung und ein Angebot für unser Cap-Design anfordern. Meine Marke/Firma ist: ",
     "intentMockup": "Hallo Baoding Junyang! Ich möchte eine kostenlose 3D-Vorschau und Stickbarkeitsprüfung für unser Logo anfordern. Gewünschtes Modell: ",
     "submit": "Anfrage senden",
     "submitting": "Wird an Vertriebsteam übertragen...",

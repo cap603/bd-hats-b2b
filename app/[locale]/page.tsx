@@ -12,7 +12,7 @@ import { HatCatalog } from "../components/HatCatalog";
 import { InquiryForm } from "../components/InquiryForm";
 import { LanguageSwitcher } from "../components/LanguageSwitcher";
 import { MobileStickyBar } from "../components/MobileStickyBar";
-import { MessageCircle, ShieldCheck, Globe, Cpu, ChevronLeft, ChevronRight, ArrowRight, ChevronDown, CheckCircle2, Facebook, Linkedin, FileDown, Sparkles, Package } from "lucide-react";
+import { MessageCircle, ShieldCheck, Globe, Cpu, ChevronLeft, ChevronRight, ArrowRight, ChevronDown, CheckCircle2, Facebook, Linkedin, FileCheck, Sparkles, Package } from "lucide-react";
 
 // Program card copy lives in messages/*.json under home.programs ("0".."11");
 // only the link targets are language-neutral and stay in code.
@@ -49,7 +49,6 @@ const HEADWEAR_LINKS = [
 ];
 
 const GUIDE_LINKS = [
-  "/custom-hat-tech-pack-template",
   "/custom-hat-cost-index-2026",
   "/top-hat-manufacturers-in-china",
   "/compare/5-panel-vs-6-panel-caps",
@@ -769,36 +768,7 @@ export default function Home() {
         </div>
 
         {/* B2B Procurement Assets & Decision Tools Grid */}
-        <div className="max-w-6xl mx-auto mt-4 sm:mt-8 px-4 grid grid-cols-1 md:grid-cols-2 gap-4">
-          {/* Asset 1: Vector Tech Pack Templates */}
-          <div className="bg-slate-900 rounded-2xl p-4 sm:p-6 border border-slate-800 shadow-xl flex flex-col justify-between text-white">
-            <div className="flex items-start gap-3.5 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-amber-400/20 text-amber-400 flex items-center justify-center shrink-0 mt-0.5">
-                <FileDown size={20} />
-              </div>
-              <div>
-                <div className="inline-flex items-center gap-1.5 text-amber-400 text-[10px] font-black uppercase tracking-widest mb-1">
-                  <span>{t("assets.badge1a")}</span>
-                  <span>•</span>
-                  <span>{t("assets.badge1b")}</span>
-                </div>
-                <h3 className="text-base sm:text-lg font-black tracking-tight text-white mb-1">
-                  {t("assets.title1")}
-                </h3>
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  {t("assets.desc1")}
-                </p>
-              </div>
-            </div>
-            <Link
-              href={`/${lang}/custom-hat-tech-pack-template`}
-              className="inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs px-4 py-2.5 rounded-xl transition shadow-md whitespace-nowrap self-start"
-            >
-              <span>{t("assets.cta1")}</span>
-              <ArrowRight size={14} />
-            </Link>
-          </div>
-
+        <div className="max-w-6xl mx-auto mt-4 sm:mt-8 px-4 grid grid-cols-1 gap-4">
           {/* Asset 2: Export Carton & CBM Calculator Tool */}
           <div className="bg-slate-900 rounded-2xl p-4 sm:p-6 border border-slate-800 shadow-xl flex flex-col justify-between text-white">
             <div className="flex items-start gap-3.5 mb-4">
@@ -1278,7 +1248,7 @@ export default function Home() {
               className="flex items-center gap-2.5 sm:gap-3 p-2.5 sm:p-3.5 bg-blue-50/70 hover:bg-blue-100/70 border border-blue-200/80 rounded-lg sm:rounded-xl transition text-left group"
             >
               <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-xs">
-                <FileDown size={14} className="sm:w-4 sm:h-4" />
+                <FileCheck size={14} className="sm:w-4 sm:h-4" />
               </div>
               <div className="min-w-0">
                   <div className="text-[11px] sm:text-xs font-black text-slate-900 group-hover:text-blue-600 transition flex items-center gap-1">
@@ -1371,14 +1341,8 @@ export default function Home() {
           <div>
             <h4 className="font-bold text-white text-xs uppercase tracking-wider mb-3">{t("guidesTitle")}</h4>
             <ul className="space-y-2 text-xs">
-              <li>
-                <a href={`/${lang}${GUIDE_LINKS[0]}`} className="text-yellow-400 hover:text-yellow-300 font-bold transition flex items-center gap-1">
-                  <span>{t("guides.0")}</span>
-                  <span className="text-[10px] bg-yellow-400/20 text-yellow-300 px-1 py-0.2 rounded font-normal">{t("freeBadge")}</span>
-                </a>
-              </li>
-              {GUIDE_LINKS.slice(1).map((href, i) => (
-                <li key={href}><a href={`/${lang}${href}`} className="hover:text-white transition">{t(`guides.${i + 1}`)}</a></li>
+              {GUIDE_LINKS.map((href, i) => (
+                <li key={href}><a href={`/${lang}${href}`} className="hover:text-white transition">{t(`guides.${i}`)}</a></li>
               ))}
             </ul>
           </div>
@@ -1395,7 +1359,7 @@ export default function Home() {
                       : "Hi Baoding Junyang! I would like to inquire about custom hat manufacturing and get a quote (MOQ 200pcs)."
                   )}`}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="nofollow noopener noreferrer"
                   onClick={() =>
                     trackWhatsAppClick({
                       button: "footer_whatsapp_link",

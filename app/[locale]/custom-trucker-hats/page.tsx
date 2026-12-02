@@ -174,12 +174,11 @@ const CONTENT = {
   }
 };
 
-// Every trucker hat this factory makes — keep in sync with products.ts
-// (category "Trucker Hats").
+// Related 5-panel and trucker styles from active catalog
 const RELATED = [
   { href: "/product/custom-foam-front-trucker-hat", name: "Custom Foam Front 5 Panel Trucker Hat", img: "/images/products/custom-foam-front-trucker-hat.webp" },
-  { href: "/product/cotton-front-5-panel-mesh-trucker-cap", name: "Cotton Front 5 Panel Mesh Trucker Cap", img: "/images/products/cotton-front-5-panel-mesh-trucker-cap.webp" },
-  { href: "/product/curved-brim-6-panel-mesh-trucker-cap", name: "Curved Brim 6 Panel Mesh Trucker Cap", img: "/images/products/curved-brim-6-panel-mesh-trucker-cap.webp" }
+  { href: "/product/two-tone-structured-5-panel-streetwear-cap", name: "Two-Tone Structured 5 Panel Streetwear Cap", img: "/images/products/two-tone-structured-5-panel-streetwear-cap.webp" },
+  { href: "/product/streetwear-high-profile-5-panel-cap", name: "Streetwear High Profile 5 Panel Cap", img: "/images/products/streetwear-high-profile-5-panel-cap.webp" }
 ];
 
 export default function TruckerPage() {

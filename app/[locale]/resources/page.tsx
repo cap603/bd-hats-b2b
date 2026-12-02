@@ -122,7 +122,6 @@ export default function ResourcesHubPage() {
               <ul className="space-y-2 text-sm">
                 <li><Link href={`/${lang}/guide`} className="hover:text-white">B2B Manufacturing Guide</Link></li>
                 <li><Link href={`/${lang}/custom-hat-cost-index-2026`} className="hover:text-white">Cost Index 2026</Link></li>
-                <li><Link href={`/${lang}/custom-hat-tech-pack-template`} className="hover:text-white">Vector Tech Pack</Link></li>
                 <li><Link href={`/${lang}/pricing`} className="hover:text-white">Factory Pricing</Link></li>
               </ul>
             </div>

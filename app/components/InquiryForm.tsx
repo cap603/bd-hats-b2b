@@ -229,7 +229,7 @@ export function InquiryForm({ productName, sku }: { productName?: string; sku?: 
           <a
             href={`https://wa.me/${WHATSAPP_NUMBER}?text=${whatsAppText}`}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="nofollow noopener noreferrer"
             onClick={() =>
               trackWhatsAppClick({
                 button: "form_success_card",
@@ -408,7 +408,7 @@ export function InquiryForm({ productName, sku }: { productName?: string; sku?: 
             <a
               href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi BD Hats! My website inquiry failed to submit. I would like a wholesale quote for custom caps (MOQ 200 pcs).")}`}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               onClick={() => trackWhatsAppClick({ button: "form_error_fallback", label: "Inquiry Form Error WhatsApp Fallback" })}
               className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-4 py-2.5 rounded-lg transition"
             >
@@ -483,7 +483,7 @@ export function InquiryForm({ productName, sku }: { productName?: string; sku?: 
                 <option value="Laser-Engraved Leather Patch">Genuine / PU Laser-Engraved Leather Patch</option>
                 <option value="Screen Print / Silicon Heat Transfer">Screen Print / High-Build Silicon Transfer</option>
                 <option value="Rubber PVC / Metal Hardware">Molded Rubber PVC / Custom Metal Hardware</option>
-                <option value="Undecided / Reviewing Tech Pack">Undecided / Please Review My Artwork</option>
+                <option value="Undecided / Reviewing Artwork">Undecided / Please Review My Artwork</option>
               </select>
             </div>
 

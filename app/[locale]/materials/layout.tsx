@@ -10,8 +10,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   return {
     title:
       locale === "es"
-        ? "Guía de Materiales para Gorras Personalizadas | Algodón, Lana, Poliéster y Más"
-        : "Custom Hat Materials Guide | Cotton, Wool, Polyester & More",
+        ? "Guía de Telas y Materiales para Gorras"
+        : "Custom Hat Fabrics & Materials Guide",
     description:
       locale === "es"
         ? "Guía completa de materiales para gorras personalizadas: sarga de algodón, algodón cepillado, lana, poliéster, nailon, lona. Conoce los tipos de cierre (snapback, hebilla, velcro, ajuste fijo) y la construcción de paneles para tu pedido al por mayor."

@@ -13,8 +13,8 @@ const CONTENT = {
       title: "Custom",
       accent: "Beanies",
       subtitle:
-        "Cuffed, fisherman, satin-lined and custom jacquard knit beanies — yarn gauge, stretch and rib depth built to your tech pack, with direct wholesale pricing from $3.50.",
-      pills: ["MOQ 200 Pcs", "From $3.50 FOB", "7-Day Samples", "15-Day Fast Turnaround", "Wool, Acrylic & Satin Lined"],
+        "Cuffed, fisherman, satin-lined and custom jacquard knit beanies — yarn gauge, stretch and rib depth built to your design, with direct wholesale pricing from $1.90.",
+      pills: ["MOQ 200 Pcs", "From $1.90 FOB", "7-Day Samples", "15-Day Fast Turnaround", "Wool, Acrylic & Satin Lined"],
     },
     silhouettesTitle: "Core Winter Knit Silhouettes for Brand Drops",
     silhouettesSub:
@@ -95,12 +95,12 @@ const CONTENT = {
       "Want both a knitted graphic and an embroidery hit? Choose jacquard for the pattern plus a woven patch — we quote the combination as one unified SKU.",
     pricingTitle: "Wholesale Pricing, MOQ & Turnaround",
     pricing: [
-      { value: "From $3.50", label: "Per unit, FOB wholesale" },
+      { value: "From $1.90", label: "Per unit, FOB wholesale" },
       { value: "200 Pcs", label: "MOQ per style / colour" },
       { value: "7 / 15 Days", label: "Sample / bulk production" },
     ],
     pricingNote:
-      "Simple acrylic beanies sit at the $3.50 floor; merino blends with complex jacquard knitting or genuine leather patches sit around $5.00–$7.00. Stock yarn cards contain 60+ Pantone shades with zero dyeing delay.",
+      "Simple acrylic beanies start around $1.90–$3.20; premium styles with satin lining or specialty wash sit around $3.20–$3.90. Stock yarn cards contain 60+ Pantone shades with zero dyeing delay.",
     productsTitle: "Our Beanie Range & Stock Styles",
     productsNote: "MOQ 200 pcs · direct sourcing",
     products: [
@@ -182,8 +182,8 @@ const CONTENT = {
       title: "Gorros de Punto",
       accent: "Personalizados",
       subtitle:
-        "Gorros con doblez, estilo pescador, con forro de satén y jacquard personalizado: galga de tejido, elasticidad y profundidad de doblez según ficha técnica, desde $3.50 FOB, sourcing directo.",
-      pills: ["MOQ 200 uds", "Desde $3.50 FOB", "Muestras en 7 días", "Producción en 15 días", "Lana, acrílico y forro de satén"],
+        "Gorros con doblez, estilo pescador, con forro de satén y jacquard personalizado: galga de tejido, elasticidad y profundidad de doblez según diseño, desde $1.90 FOB, sourcing directo.",
+      pills: ["MOQ 200 uds", "Desde $1.90 FOB", "Muestras en 7 días", "Producción en 15 días", "Lana, acrílico y forro de satén"],
     },
     silhouettesTitle: "Siluetas Esenciales de Gorros para Colecciones de Invierno",
     silhouettesSub:
@@ -264,12 +264,12 @@ const CONTENT = {
       "¿Quieres un gráfico tejido y también un bordado? Elige jacquard para el diseño y añade un parche tejido: cotizamos la combinación como un solo SKU.",
     pricingTitle: "Precio por Mayor, MOQ y Plazo de Entrega",
     pricing: [
-      { value: "Desde $3.50", label: "Por unidad, FOB al por mayor" },
+      { value: "Desde $1.90", label: "Por unidad, FOB al por mayor" },
       { value: "200 uds", label: "MOQ por estilo / color" },
       { value: "7 / 15 días", label: "Muestra / producción en masa" },
     ],
     pricingNote:
-      "Los gorros sencillos de acrílico arrancan en el piso de $3.50; las mezclas con lana merino, el tejido jacquard complejo o parches de cuero genuino rondan $5.00–$7.00. Disponemos de más de 60 colores Pantone en stock permanente sin esperas de tintura.",
+      "Los gorros sencillos de acrílico arrancan en $1.90–$3.20; los modelos con forro de satén o acabados especiales rondan $3.20–$3.90. Disponemos de más de 60 colores Pantone en stock permanente sin esperas de tintura.",
     productsTitle: "Nuestra línea de gorros y estilos en stock",
     productsNote: "MOQ 200 uds · sourcing directo",
     products: [
@@ -415,7 +415,7 @@ export default function BeaniesPage() {
                     <span className="text-[10px] font-black uppercase tracking-wider text-slate-900 bg-slate-100 px-2 py-0.5 rounded">
                       {s.tag}
                     </span>
-                    <span className="text-[10px] font-bold text-emerald-600">From $3.50</span>
+                    <span className="text-[10px] font-bold text-emerald-600">From $1.90</span>
                   </div>
 
                   <h3 className="font-black text-base text-slate-900 mb-2 leading-snug">

@@ -91,7 +91,6 @@ const CORE_PAGES: Array<{
   { path: "/compare/china-vs-vietnam-vs-bangladesh-hat-sourcing", priority: 0.7, freq: "monthly" },
   { path: "/compare/merino-wool-vs-acrylic-beanies", priority: 0.85, freq: "weekly" },
   { path: "/custom-hat-cost-index-2026", priority: 0.95, freq: "weekly" },
-  { path: "/custom-hat-tech-pack-template", priority: 0.95, freq: "weekly" },
   { path: "/top-hat-manufacturers-in-china", priority: 0.95, freq: "weekly" },
   { path: "/guide/custom-hat-logo-size-placement-guide", priority: 0.9, freq: "weekly" },
   { path: "/guide/importing-custom-hats-from-china", priority: 0.9, freq: "weekly" },

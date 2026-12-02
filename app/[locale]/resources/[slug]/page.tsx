@@ -83,7 +83,7 @@ export default function ResourceArticlePage({
       <Breadcrumb
         items={[
           { label: "Home", href: "/" },
-          { label: lang === "es" ? "Recursos" : "Resources", href: "/resources" },
+          { label: lang === "es" ? "Recursos" : "Resources", href: `/${lang}/resources` },
           { label: article.category },
         ]}
       />
@@ -243,12 +243,6 @@ export default function ResourceArticlePage({
                 className="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-full text-sm transition"
               >
                 {lang === "es" ? "Solicitar Cotización FOB" : "Request FOB Quote"}
-              </Link>
-              <Link
-                href={`/${lang}/custom-hat-tech-pack-template`}
-                className="bg-white/10 hover:bg-white/20 text-white font-bold py-3 px-6 rounded-full text-sm transition"
-              >
-                {lang === "es" ? "Descargar Tech Pack" : "Download Tech Pack"}
               </Link>
             </div>
           </div>

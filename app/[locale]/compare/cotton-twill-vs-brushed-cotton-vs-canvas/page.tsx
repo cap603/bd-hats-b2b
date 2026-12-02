@@ -177,11 +177,6 @@ const CONTENT = {
           d: "Transparent FOB volume tiers, tooling costs, and sample terms.",
         },
         {
-          href: "/custom-hat-tech-pack-template",
-          label: "Free vector tech pack templates",
-          d: "1:1 flat sketches with embroidery scale limits in AI/PDF/EPS.",
-        },
-        {
           href: "/wholesale-blank-caps-supplier",
           label: "Wholesale blank caps",
           d: "Stock caps in the same fabrics for print or embroidery later.",
@@ -400,11 +395,6 @@ const CONTENT = {
           href: "/pricing",
           label: "Guía de precios y MOQ",
           d: "Escalones FOB transparentes por volumen, costes de utillaje y muestras.",
-        },
-        {
-          href: "/custom-hat-tech-pack-template",
-          label: "Plantillas vectoriales de tech pack",
-          d: "Bocetos planos 1:1 con límites de escala de bordado en AI/PDF/EPS.",
         },
         {
           href: "/wholesale-blank-caps-supplier",

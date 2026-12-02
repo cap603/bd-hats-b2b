@@ -13,6 +13,8 @@ const LEGACY_PRODUCT_REDIRECTS: Record<string, string> = {
   "1601440937602": "ladies-plain-blank-cotton-sports-cap",
   "1601796700808": "personalised-two-tone-a-frame-cap",
   "1601198883417": "breathable-custom-embroidered-6-panel",
+  "cotton-front-5-panel-mesh-trucker-cap": "custom-foam-front-trucker-hat",
+  "curved-brim-6-panel-mesh-trucker-cap": "custom-foam-front-trucker-hat",
 };
 
 // Canonical domain: all traffic must land on https://bdjunyang.com
@@ -54,10 +56,10 @@ export function middleware(request: NextRequest) {
     ? pathname.replace(`/${effectiveLocale}`, "") || "/"
     : pathname;
 
-  // Shortcut alias /techpack → /custom-hat-tech-pack-template
+  // Shortcut alias /techpack -> guide hub (tech pack template page retired 2026-12-02)
   if (pathWithoutLocale === "/techpack") {
     const url = request.nextUrl.clone();
-    url.pathname = `/${effectiveLocale}/custom-hat-tech-pack-template`;
+    url.pathname = `/${effectiveLocale}/guide`;
     return NextResponse.redirect(url, 301);
   }
 
@@ -79,6 +81,17 @@ export function middleware(request: NextRequest) {
       return NextResponse.redirect(url, 301);
     }
   }
+
+  // Tech pack template page retired (2026-12-02): 301 straight to the guide hub.
+  // Runs before locale consolidation so de/fr/ja/pt/it copies land on /en/guide in
+  // one hop rather than chaining through the retired /en URL.
+  if (pathWithoutLocale === "/custom-hat-tech-pack-template") {
+    const retiredLocale = ["de", "fr", "ja", "pt", "it"].includes(effectiveLocale);
+    const url = request.nextUrl.clone();
+    url.pathname = `/${retiredLocale ? "en" : effectiveLocale}/guide`;
+    return NextResponse.redirect(url, 301);
+  }
+
 
   if (!hasLocale) {
     // Redirect to default locale (301 Permanent Redirect for SEO equity)

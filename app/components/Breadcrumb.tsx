@@ -26,11 +26,16 @@ export function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
   const t = useT("breadcrumb");
   const lang = useLang();
 
-  // The shells pass href "/" for Home. Resolve it to the current locale rather
-  // than leaning on the root redirect, so an ES page keeps the visitor in ES.
-  const resolved = items.map((item, i) =>
-    i === 0 && item.href === "/" ? { ...item, href: `/${lang}` } : item
-  );
+  // The shells pass href "/" for Home. Resolve all relative paths to the
+  // current locale so visitors and crawlers stay within the active language.
+  const resolved = items.map((item, i) => {
+    if (i === 0 && item.href === "/") return { ...item, href: `/${lang}` };
+    if (item.href && !item.href.startsWith(`/${lang}`) && !item.href.startsWith("http")) {
+      const cleanHref = item.href.startsWith("/") ? item.href : `/${item.href}`;
+      return { ...item, href: `/${lang}${cleanHref}` };
+    }
+    return item;
+  });
 
   const schema = {
     "@context": "https://schema.org",
