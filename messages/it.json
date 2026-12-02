@@ -29,13 +29,13 @@
         "cta": "Preventivo Dettagliato in 2h"
       },
       "1": {
-        "label": "Soluzioni B2B Dirette di Fabbrica",
+        "label": "Soluzioni B2B con Fabbriche Partner",
         "title": "Personalizzazione Premium Chiavi in Mano",
         "sub": "Opzioni illimitate: Tessuti pregiati, colori su misura, ricamo 3D in rilievo e profili di cappelli personalizzati.",
         "cta": "Inizia la Personalizzazione"
       },
       "2": {
-        "label": "Soluzioni B2B Dirette di Fabbrica",
+        "label": "Soluzioni B2B con Fabbriche Partner",
         "title": "La Tua Visione, Qualsiasi Stile",
         "sub": "Dai modelli 5-Panel e 6-Panel a Trucker, Dad Hat, Berretti in Maglia e Bucket Hat. Tutto realizzato su misura.",
         "cta": "Richiedi Campioni"
@@ -54,7 +54,7 @@
       "sgs": "Controllo di Qualità Pre-spedizione"
     },
     "compliance": {
-      "title": "Sourcing Diretto dalla Fabbrica",
+      "title": "Sourcing Diretto da Fabbriche Partner",
       "certified": "MOQ 200+ pz",
       "markets": "Mercati Globali",
       "na": "NORD AMERICA · EUROPA",
@@ -108,7 +108,7 @@
       "step2Title": "Ricevi un Preventivo Dettagliato",
       "step2Desc": "Invia le tue specifiche e file grafici. Il nostro team commerciale fornisce un preventivo completo di prezzi e tempi entro 12 ore.",
       "step3Title": "Approvazione del Campione",
-      "step3Desc": "Realizziamo un prototipo fisico e inviamo foto e video dettagliati per la tua approvazione finale prima della produzione in serie.",
+      "step3Desc": "Coordiniamo un prototipo fisico e inviamo foto e video dettagliati per la tua approvazione finale prima della produzione in serie.",
       "step4Title": "Produzione in Serie e Aggiornamenti",
       "step4Desc": "Avviamo la produzione di massa fornendo regolari aggiornamenti visivi. Controllo finale approfondito prima della spedizione."
     },
@@ -130,7 +130,7 @@
     },
     "faq": {
       "heading": "Domande Frequenti",
-      "sub": "Tutto quello che devi sapere sulla nostra produzione B2B diretta di fabbrica.",
+      "sub": "Tutto quello che devi sapere sul nostro approvvigionamento B2B con fabbriche partner.",
       "q0": "Qual è il Quantitativo Minimo d'Ordine (MOQ) per cappellini personalizzati?",
       "a0": "Il nostro MOQ standard è di 200 pezzi per modello/colore. Accettiamo anche piccoli ordini di prova per il lancio di nuovi brand.",
       "q1": "Posso ricevere un campione prima della produzione in serie?",
@@ -163,7 +163,7 @@
     "q4Schedule": "Programma di Produzione e Sourcing 2026 Attivo",
     "programsBadge": "Linee OEM / ODM",
     "programsTitle": "Programmi Specializzati di Produzione B2B",
-    "programsSub": "Programmi di produzione su commessa direttamente dalla fabbrica per fondatori di marchi, distributori e importatori all'ingrosso. MOQ 200 pezzi.",
+    "programsSub": "Programmi di produzione gestiti con fabbriche partner selezionate per fondatori di marchi, distributori e importatori all'ingrosso. MOQ 200 pezzi.",
     "programs": {
       "0": {
         "title": "Cappellini Personalizzati a 5 Pannelli",
@@ -228,7 +228,7 @@
     },
     "sectorsBadge": "Programmi per Profilo di Acquirente",
     "sectorsTitle": "Programmi di Produzione su Misura per Segmento di Acquirente",
-    "sectorsSub": "Soluzioni di produzione diretto dalla fabbrica, ottimizzate per i requisiti specifici e le curve di volume di ogni settore procurement.",
+    "sectorsSub": "Soluzioni di approvvigionamento e produzione con fabbriche partner, ottimizzate per i requisiti specifici e le curve di volume di ogni settore procurement.",
     "sectors": {
       "0": {
         "tag": "Moda e Drop",
@@ -255,7 +255,7 @@
         "tag": "Scala Container FCL",
         "moq": "10.000+ Pz",
         "title": "Ingrosso su Container e Distributori",
-        "desc": "Trucker in rete e snapback a visiera piatta in grandi volumi. Ottimizzazione del carico 20GP e 40HQ e prezzi FOB di fabbrica da $3.50.",
+        "desc": "Trucker in rete e snapback a visiera piatta in grandi volumi. Ottimizzazione del carico 20GP e 40HQ e prezzi FOB da $3.50.",
         "foot": "Da $3.50 FOB"
       }
     },

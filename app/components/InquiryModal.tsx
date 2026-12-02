@@ -81,12 +81,12 @@ export function InquiryModal() {
     const isIt = lang === "it";
     const isJa = lang === "ja";
 
-    let greeting = "Hi Baoding Junyang! I would like to get a factory-direct quote for custom hats (MOQ 200 pcs).";
-    if (isEs) greeting = "¡Hola Baoding Junyang! Me gustaría recibir una cotización de fábrica para gorras personalizadas (MOQ 200 uds).";
-    else if (isDe) greeting = "Hallo Baoding Junyang! Ich interessiere mich für eine Fabrikpreis-Kalkulation für Kappen (Mindestmenge 200 Stück).";
-    else if (isFr) greeting = "Bonjour Baoding Junyang! Je souhaite obtenir un devis d'usine pour des casquettes personnalisées (MOQ 200 pcs).";
-    else if (isPt) greeting = "Olá Baoding Junyang! Gostaria de receber um orçamento de fábrica para bonés personalizados (MOQ 200 peças).";
-    else if (isIt) greeting = "Buongiorno Baoding Junyang! Vorrei richiedere un preventivo di fabbrica per cappellini personalizzati (MOQ 200 pz).";
+    let greeting = "Hi Baoding Junyang! I would like to get a direct-sourcing FOB quote for custom hats (MOQ 200 pcs).";
+    if (isEs) greeting = "¡Hola Baoding Junyang! Me gustaría recibir una cotización FOB para gorras personalizadas (MOQ 200 uds).";
+    else if (isDe) greeting = "Hallo Baoding Junyang! Ich interessiere mich für ein FOB-Angebot für individuelle Kappen (Mindestmenge 200 Stück).";
+    else if (isFr) greeting = "Bonjour Baoding Junyang! Je souhaite obtenir un devis FOB direct pour des casquettes personnalisées (MOQ 200 pcs).";
+    else if (isPt) greeting = "Olá Baoding Junyang! Gostaria de receber um orçamento FOB direto para bonés personalizados (MOQ 200 peças).";
+    else if (isIt) greeting = "Buongiorno Baoding Junyang! Vorrei richiedere un preventivo FOB diretto per cappellini personalizzati (MOQ 200 pz).";
     else if (isJa) greeting = "保定俊扬（Baoding Junyang）様、オリジナル帽子の直接卸価格と量産見積りを希望します（最小発注ロット200個〜）。";
 
     const text = encodeURIComponent(`${greeting}\n\n${attributionTag()}`);

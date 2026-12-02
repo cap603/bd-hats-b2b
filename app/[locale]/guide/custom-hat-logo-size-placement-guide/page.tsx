@@ -40,7 +40,7 @@ const CONTENT = {
     },
     tableTitle: "1. Master Hat Logo Sizing & Placement Matrix by Cap Silhouette",
     tableIntro:
-      "Logo proportions vary according to crown buckram structure and panel geometry. Use this factory-verified dimension chart before preparing your vector artwork:",
+      "Logo proportions vary according to crown buckram structure and panel geometry. Use this production-verified dimension chart before preparing your vector artwork:",
     tableColumns: [
       "Cap Style",
       "Front Panel Max Size",
@@ -164,7 +164,7 @@ const CONTENT = {
       },
       {
         q: "How does Baoding Junyang assist with logo resizing and digitizing?",
-        a: "When you send your vector file (.AI, .EPS, or .PDF), our in-house pattern engineers evaluate your design at 1:1 factory scale. We automatically optimize stroke thicknesses for Barudan multi-head embroidery and provide free digital proof renderings within 2 hours.",
+        a: "When you send your vector file (.AI, .EPS, or .PDF), our dedicated pattern desk evaluates your design at 1:1 production scale. We automatically optimize stroke thicknesses for Barudan multi-head embroidery and provide free digital proof renderings within 2 hours.",
       },
     ],
   },
@@ -415,7 +415,7 @@ export default function LogoSizeGuidePage() {
             <div className="hidden sm:flex flex-col">
               <span className="text-lg font-black tracking-tighter text-black">JUNYANG</span>
               <span className="text-[7.5px] text-gray-500 font-bold uppercase tracking-widest leading-none">
-                B2B Hat Engineering & Manufacturing
+                B2B Hat Sourcing & Quality Control
               </span>
             </div>
           </Link>

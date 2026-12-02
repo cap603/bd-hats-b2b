@@ -50,7 +50,7 @@ export default function TermsPage() {
               <p>
                 {isEs
                   ? "El cliente es responsable de proporcionar archivos de diseño vectorial en formatos estándar (.AI, .EPS o .PDF vectorial) junto con los códigos de color Pantone (PMS) correspondientes. Si el cliente requiere asistencia para desarrollar la ficha técnica (Tech Pack), nuestro departamento de patronaje y digitalización preparará un plano técnico 1:1 detallando la altura de corona, el arco de visera, el tipo de cierre, la composición textil y las coordenadas exactas de bordado o estampado antes de comenzar la producción."
-                  : "Clients are responsible for providing vector artwork files in standard production formats (.AI, .EPS, or vector .PDF) along with designated Pantone Matching System (PMS) color codes. Where clients require technical assistance, our in-house pattern-making and digitizing desk prepares 1:1 technical CAD mockups specifying crown apex height, visor curve projection, closure hardware, fabric composition, and exact embroidery or print coordinates prior to production."}
+                  : "Clients are responsible for providing vector artwork files in standard production formats (.AI, .EPS, or vector .PDF) along with designated Pantone Matching System (PMS) color codes. Where clients require technical assistance, our dedicated pattern-making and digitizing desk prepares 1:1 technical CAD mockups specifying crown apex height, visor curve projection, closure hardware, fabric composition, and exact embroidery or print coordinates prior to production."}
               </p>
               <p className="mt-2">
                 {isEs

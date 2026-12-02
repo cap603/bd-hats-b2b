@@ -121,7 +121,7 @@ const CONTENT = {
       { component: "Mano de Obra y Control de Calidad", share: "15% - 20%", details: "Corte de patrones de precisión, ensamblaje de paneles, moldeado a vapor e inspección rigurosa en varias etapas." }
     ],
     table3Title: "3. Descuentos por Escala y Volumen de Producción",
-    table3Intro: "Impacto del tamaño del lote en el costo unitario de fabricación en nuestra planta de Baoding.",
+    table3Intro: "Impacto del tamaño del lote en el costo unitario de fabricación en las líneas asociadas de Baoding.",
     tiers: [
       { qty: "200 Uds (MOQ Base)", factor: "FOB Base ($1.00x)", benefit: "Ideal para lanzamientos de colecciones cápsula y prueba de mercado con bajo inventario." },
       { qty: "500 Uds", factor: "-12% a -18%", benefit: "Amortiza la puesta a punto de bordado y corte; equilibrio óptimo para marcas consolidadas." },

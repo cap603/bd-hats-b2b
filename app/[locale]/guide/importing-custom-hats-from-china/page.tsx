@@ -334,7 +334,7 @@ export default function ImportingGuidePage() {
             <div className="hidden sm:flex flex-col">
               <span className="text-lg font-black tracking-tighter text-black">JUNYANG</span>
               <span className="text-[7.5px] text-gray-500 font-bold uppercase tracking-widest leading-none">
-                B2B Hat Engineering & Manufacturing
+                B2B Hat Sourcing & Quality Control
               </span>
             </div>
           </Link>

@@ -124,7 +124,7 @@ const CONTENT = {
           "Knitwear expands and contracts with head circumference. Directly embroidering large rigid graphics onto knit ribs can distort the stretch. We advise the following decoration hierarchy based on material:",
           "• Woven Labels & Clip Labels: The most reliable method. Folded over the cuff edge or centered on the front, woven damask labels allow the knit to stretch freely around the stitch line.",
           "• Genuine or Faux Leather Patches: Embossed or laser-engraved leather adds an immediate $15+ perceived retail value, especially when paired with Merino wool's natural texture.",
-          "• 3D Puff & Direct Embroidery: Best suited for tighter 7GG knits. We apply an elastic water-soluble backing underneath to ensure stitches do not pull into the rib grooves.",
+          "• 3D Puff & Direct Embroidery: Best suited for tighter 7GG knits. An elastic water-soluble backing is applied underneath to ensure stitches do not pull into the rib grooves.",
         ],
       },
     ],

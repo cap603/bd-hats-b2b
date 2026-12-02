@@ -82,7 +82,7 @@ const SOURCING_GUIDE = {
     checklistTitle: "How an Order Runs",
     checklist: [
       { title: "Specs & Artwork", desc: "Send your logo (vector preferred), a reference cap or a full tech pack. Our team reviews feasibility and replies with a written FOB quote within 2 hours." },
-      { title: "Sampling — 7 Days", desc: "We produce a physical pre-production sample for your approval. The sample fee is fully refunded against the bulk order once it reaches 500 pieces." },
+      { title: "Sampling — 7 Days", desc: "We arrange a physical pre-production sample for your approval. The sample fee is fully refunded against the bulk order once it reaches 500 pieces." },
       { title: "Bulk Production — 15–20 Days", desc: "After sample sign-off, production starts against a dated schedule. Milestone photos and video updates are shared at fabric cutting, embroidery, assembly and packing." },
       { title: "QC & Export Packing", desc: "Caps are inspected before packing: embroidery alignment, stitching integrity, measurements and finish. Export cartons are packed to 100 pcs with humidity protection." },
       { title: "Shipping & Documents", desc: "EXW, FOB or CIF terms. Commercial invoice, packing list and certificates of origin are provided; Alibaba Trade Assurance orders are supported for payment security." },

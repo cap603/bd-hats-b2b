@@ -16,11 +16,11 @@ const CONTENT = {
     },
     brandingTitle: "The Nine Branding Points We Control",
     brandingIntro:
-      "A private label cap is judged on details a customer only notices when they are missing. These are the elements we produce and apply at our partner lines.",
+      "A private label cap is judged on details a customer only notices when they are missing. These are the elements coordinated and applied across our partner lines.",
     branding: [
       {
         title: "Woven & Printed Labels",
-        desc: "Your brand name woven into the inner seam tape or printed on the sweatband — the single most important anti-resale marker for private label. We produce the labels in-house to your artwork and sew them during assembly, not after.",
+        desc: "Your brand name woven into the inner seam tape or printed on the sweatband — the single most important anti-resale marker for private label. We commission the labels to your artwork and have them sewn during assembly, not after.",
       },
       {
         title: "Care & Content Labels",
@@ -49,7 +49,7 @@ const CONTENT = {
       {
         model: "Private label",
         design: "You own the design and brand",
-        factory: "We produce to your existing specs",
+        factory: "We coordinate production to your existing specs",
         moq: "200 pcs",
         best: "Retail brands scaling a proven style",
       },
@@ -90,7 +90,7 @@ const CONTENT = {
       },
       {
         q: "What is the minimum order quantity (MOQ) for full private label custom trims?",
-        a: "We maintain our standard low MOQ of 200 pieces per style/colorway. We produce your labels and tags in batches of 1,000+ at zero tooling cost and hold remaining inventory for your subsequent reorders.",
+        a: "We maintain our standard low MOQ of 200 pieces per style/colorway. Your labels and tags are produced in batches of 1,000+ at zero tooling cost and held in inventory for your subsequent reorders.",
       },
       {
         q: "Can you pre-label cartons with Amazon FNSKU and retail shipping marks?",

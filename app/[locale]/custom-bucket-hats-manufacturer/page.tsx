@@ -20,7 +20,7 @@ const CONTENT = {
     features: [
       {
         title: "Panel Count & Crown Depth",
-        desc: "Four-panel and six-panel crowns, with classic deep or modern shallow profiles. We set crown depth and circumference from your reference hat so the fit matches what your buyers already expect.",
+        desc: "Four-panel and six-panel crowns, with classic deep or modern shallow profiles. Crown depth and circumference are calibrated from your reference hat so the fit matches what your buyers already expect.",
       },
       {
         title: "Brim Shape & Stitch",

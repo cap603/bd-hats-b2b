@@ -14,7 +14,7 @@ const CONTENT = {
         "Soft unstructured crowns, washed finishes and clean branding — dad hats built for lifestyle and streetwear brands, straight from our partner production lines.",
       pills: ["MOQ 200 Pcs", "From $3.50 FOB", "7-Day Samples", "50+ Stock Colors"],
     },
-    featuresTitle: "What We Build Into Every Dad Hat",
+    featuresTitle: "What Goes Into Every Dad Hat",
     featuresIntro:
       "Dad hats live or die on their softness and finish. These are the six things buyers ask about most — and how we handle each one.",
     features: [
@@ -24,7 +24,7 @@ const CONTENT = {
       },
       {
         title: "Washed & Vintage Finishes",
-        desc: "Acid wash, garment dye, enzyme wash, and stone wash are all done in-house. Each treatment level is sampled first — you choose how heavy the fading, fraying, and thread contrast should be before bulk production starts.",
+        desc: "Acid wash, garment dye, enzyme wash, and stone wash are all run across audited partner wash lines. Each treatment level is sampled first — you choose how heavy the fading, fraying, and thread contrast should be before bulk production starts.",
       },
       {
         title: "Hardware & Closures",

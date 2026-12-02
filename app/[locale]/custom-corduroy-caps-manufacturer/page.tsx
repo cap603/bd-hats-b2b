@@ -36,7 +36,7 @@ const CONTENT = {
       },
       {
         title: "Vintage Enzyme Wash & Pigment Dyeing",
-        desc: "Achieve authentic 90s streetwear aesthetics with in-house garment enzyme washing and pigment dyeing. We soften the hand feel and create subtle high-low fading along the corduroy ridges without compromising tensile strength.",
+        desc: "Achieve authentic 90s streetwear aesthetics with partner-line garment enzyme washing and pigment dyeing. We calibrate the hand feel and specify subtle high-low fading along the corduroy ridges without compromising tensile strength.",
       },
       {
         title: "Unstructured & Semi-Structured Profiles",

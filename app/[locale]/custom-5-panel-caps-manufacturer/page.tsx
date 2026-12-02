@@ -16,7 +16,7 @@ const CONTENT = {
     },
     featuresTitle: "Built Around the Front Panel",
     featuresIntro:
-      "Every design decision on a 5-panel serves one goal: giving your logo the biggest, cleanest surface possible. Here is how we build it.",
+      "Every design decision on a 5-panel serves one goal: giving your logo the biggest, cleanest surface possible. Here is how it is built.",
     features: [
       {
         title: "One Unbroken Front Panel",

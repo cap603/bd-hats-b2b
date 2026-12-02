@@ -30,7 +30,7 @@ const CONTENT = {
       },
       {
         title: "Structured Front Panels",
-        desc: "A true snapback keeps its shape. We build the front two panels with heavy-duty buckram lining so your logo area stays crisp and elevated, order after order. Premium snapback hardware (plastic, metal button, or color-matched) completes the look."
+        desc: "A true snapback keeps its shape. The front two panels are built with heavy-duty buckram lining so your logo area stays crisp and elevated, order after order. Premium snapback hardware (plastic, metal button, or color-matched) completes the look."
       },
       {
         title: "Pricing & MOQ",
@@ -50,12 +50,12 @@ const CONTENT = {
     },
     structureTitle: "Buckram, Brim and the Flat-Brim Question",
     structureBody:
-      "A snapback holds its block because the front two panels are fused with buckram. Without it the crown collapses after the first wash and the logo area goes soft, so we treat buckram weight as a production spec, not an option. Flat brims are cut from a laminated visor board; flat and curved are different tooling, flat stays flat without a wearer breaking it in, and a curved visor needs a separate board die. Flat brims also carry the removable sticker culture some streetwear brands want kept intact — if your program needs the visor sticker applied at the factory, tell us before sampling, because application position and adhesive are part of the brief, not an afterthought.",
+      "A snapback holds its block because the front two panels are fused with buckram. Without it the crown collapses after the first wash and the logo area goes soft, so buckram weight is specified on the tech pack, not left to habit. Flat brims are cut from a laminated visor board; flat and curved are different tooling, flat stays flat without a wearer breaking it in, and a curved visor needs a separate board die. Flat brims also carry the removable sticker culture some streetwear brands want kept intact — if your program needs the visor sticker applied at the factory, tell us before sampling, because application position and adhesive are part of the brief, not an afterthought.",
     structureBody2:
       "On the back, the plastic snap tape is the defining hardware. We supply standard two-tone tape, colour-matched tape and metal snap buttons. Snap tape colour matching is where most importers get surprised: a Pantone matched on cotton twill does not automatically match on injection-moulded plastic, so we approve the tape against a physical colour chip rather than a screen reference. Bulk closures are then checked against that approved sample.",
     puffTitle: "3D Puff on a Structured Front: What Holds and What Fails",
     puffBody:
-      "High-density 3D puff is the reason most brands choose snapbacks, and it is also where rejections happen. Puff foam sits under the satin stitch column; the loft is controlled by foam thickness and stitch density together. Too open a density and the foam shows through the stitching; too tight and the column perforates the buckram-backed front and the panel puckers. We set density against the fabric and buckram combination on a strike-off before bulk, and we keep the puff mark inside one front panel so the crown seam never runs through the raised area. Large lettering blocks hold up better than thin serifs; heavy block letters with a satin border clean up well, while hairline serifs and gradients do not survive the puff process. If your artwork combines a puff wordmark with small flat-stitch text, we digitize them as separate files so the small text stays flat and crisp.",
+      "High-density 3D puff is the reason most brands choose snapbacks, and it is also where rejections happen. Puff foam sits under the satin stitch column; the loft is controlled by foam thickness and stitch density together. Too open a density and the foam shows through the stitching; too tight and the column perforates the buckram-backed front and the panel puckers. Density is calibrated against the fabric and buckram combination on a strike-off before bulk, and the puff mark is kept inside one front panel so the crown seam never runs through the raised area. Large lettering blocks hold up better than thin serifs; heavy block letters with a satin border clean up well, while hairline serifs and gradients do not survive the puff process. If your artwork combines a puff wordmark with small flat-stitch text, our digitizing desk prepares them as separate files so the small text stays flat and crisp.",
     puffBody2:
       "Colour count also drives cost more than logo size does. Thread colour changes on a multi-head precision embroidery run are thread changes on every head, and a six-colour logo costs more machine time than a two-colour logo of the same physical size. Buyers comparing quotes should normalize colour count before comparing unit price.",
     qcTitle: "How We Inspect Structured Caps Before Shipment",
@@ -182,13 +182,13 @@ const CONTENT = {
     ],
     modelsTitle: "Nuestra línea de snapbacks",
     ctaTitle: "Inicie su línea de snapbacks hoy",
-    ctaDesc: "Envíenos sus requisitos — reciba una cotización de fábrica en 2 horas y una muestra física en 7 días.",
-    ctaPrimary: "Solicite cotización de fábrica",
+    ctaDesc: "Envíenos sus requisitos — reciba una cotización FOB en 2 horas y una muestra física en 7 días.",
+    ctaPrimary: "Solicite cotización FOB",
     ctaSecondary: "Ver catálogo completo"
   }
 };
 
-// Every snapback this factory makes — keep in sync with products.ts
+// Every snapback in this program — keep in sync with products.ts
 // (category "Snapback Caps").
 const RELATED = [
   { href: "/product/vintage-flat-brim-snapback-cap", name: "Vintage Flat Brim Snapback Cap", img: "/images/products/vintage-flat-brim-snapback-cap.webp" }

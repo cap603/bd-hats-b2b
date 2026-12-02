@@ -63,14 +63,14 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         {
           heading: "Step 1: Vector Artwork Review & Embroidery Digitizing",
           paragraphs: [
-            "Sample development begins in our in-house pattern and digitizing department. We review your vector artwork (Adobe Illustrator .AI or vector PDF) at true 1:1 scale to verify line thickness and stroke spacing. For 3D puff embroidery, strokes must maintain a minimum 5mm width to accommodate internal high-density EVA foam without collapsing.",
+            "Sample development begins with our dedicated digitizing and spec review desk. We review your vector artwork (Adobe Illustrator .AI or vector PDF) at true 1:1 scale to verify line thickness and stroke spacing. For 3D puff embroidery, strokes must maintain a minimum 5mm width to accommodate internal high-density EVA foam without collapsing.",
             "Our digitizing engineers generate DST machine files specifically calibrated for Japanese Barudan embroidery equipment — the machine standard we verify at every partner factory. We program custom underlay stitching that anchors the fabric before the top satin column executes, eliminating fabric puckering around high-density embroidery elements."
           ]
         },
         {
           heading: "Step 2: The 7-Day Physical Prototype Build",
           paragraphs: [
-            "While opaque intermediaries rely on outsourced sample rooms that take 3–4 weeks, our in-house rapid prototyping team of 12 specialists builds your physical sample in 7 business days. We pull exact fabric rolls from 48+ stocked chino twill, brushed cotton, and performance nylon inventories.",
+            "While unvetted trading agents take 3–4 weeks to coordinate sample rooms, our dedicated sampling coordination delivers your physical prototype in 7 business days through audited partner lines with direct access to stocked chino twill, brushed cotton, and performance nylon fabrics.",
             "Within 7 business days, the physical sample is assembled: crown panels cut, embroidery stitched, buckram front fused, visor board molded, interior sweatband attached, and closure hardware riveted. The cap then undergoes steam molding over custom aluminum head blocks to fix the silhouette."
           ]
         },
@@ -93,7 +93,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         },
         {
           q: "How do you ensure bulk production matches the approved sample exactly?",
-          a: "We produce duplicate 'golden samples' during the sampling stage. One is dispatched to you for sign-off, and the second stays with our in-house QC team, which cross-checks every production carton lot against this master sample every 500 units."
+          a: "We arrange duplicate 'golden samples' during the sampling stage. One is dispatched to you for sign-off, and the second stays with our in-house QC team, which cross-checks every production carton lot against this master sample every 500 units."
         }
       ],
       interlinks: [
@@ -126,8 +126,8 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       tableRows: [
         ["Pricing Structure", "Direct supply FOB rates ($3.50 – $7.00/pc)", "30% – 50% commission markup baked into unit price"],
         ["Machine & Floor Transparency", "Partner factory floors open to live video audits and on-site visits", "Cannot display live floor operations; relies on stock photos"],
-        ["Sample Lead Time", "7 business days via in-house sampling team", "15–25 business days due to third-party subcontracting"],
-        ["Technical Resolution", "Direct access to in-house pattern makers and digitizing engineers", "Account managers relay messages with technical friction"],
+        ["Sample Lead Time", "7 business days via dedicated partner sampling lines", "15–25 business days due to unmanaged third-party subcontracting"],
+        ["Technical Resolution", "Direct access to our dedicated spec engineers and digitizers", "Account managers relay messages with technical friction"],
         ["Quality Control", "Multi-stage quality checks + tunnel metal detection", "Random batch sampling or blind dropshipping without local QC"],
         ["Payment Terms", "Alibaba Trade Assurance, T/T with milestones, L/C", "Often requests high upfront wire transfers without escrow"]
       ],
@@ -782,7 +782,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         {
           heading: "Paso 2: Confección del Prototipo Físico en 7 Días",
           paragraphs: [
-            "Mientras los intermediarios tardan 3–4 semanas al externalizar el muestreo, nuestro equipo interno de prototipado rápido cuenta con 12 especialistas. Trabajamos con rollos de más de 48 tejidos en stock: sarga chino, algodón cepillado y nailon técnico.",
+            "Mientras los intermediarios opacos tardan 3–4 semanas al subcontratar el muestreo sin control, nuestra coordinación de muestreo entrega tu prototipo físico en 7 días laborables en líneas asociadas auditadas, con acceso directo a rollos de sarga chino, algodón cepillado y nailon técnico.",
             "En 7 días laborables la gorra queda confeccionada: paneles cortados, bordado ejecutado, entretela buckram fijada, badana colocada y cierre remachado. Posteriormente se somete a planchado con vapor sobre hormas de aluminio para asentar la silueta."
           ]
         },
@@ -838,7 +838,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       tableRows: [
         ["Estructura de Precios", "Precios FOB de suministro directo ($3.50 – $7.00/ud)", "Comisión del 30% al 50% integrada en el precio unitario"],
         ["Transparencia de Planta", "Fábricas colaboradoras abiertas a videollamada y visita in situ", "No puede mostrar taller en vivo; fotos genéricas"],
-        ["Plazo de Muestras", "7 días laborables con equipo interno de muestras", "15–25 días laborables por subcontratación"],
+        ["Plazo de Muestras", "7 días laborables en líneas asociadas dedicadas", "15–25 días laborables por subcontratación opaca"],
         ["Soporte Técnico", "Contacto directo con ingenieros de patronaje y digitalizado", "Comerciales que trasladan mensajes con fricción técnica"],
         ["Control de Calidad", "Controles de calidad por etapas + detector de metales", "Muestreo aleatorio o envío directo sin control local"],
         ["Condiciones de Pago", "Alibaba Trade Assurance, T/T escalonado, L/C", "A menudo exigen transferencias íntegras por adelantado"]

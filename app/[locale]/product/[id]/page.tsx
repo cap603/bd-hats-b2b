@@ -472,8 +472,8 @@ export default function ProductDetail() {
           </h3>
           <p className="text-xs sm:text-sm text-slate-500 leading-relaxed mb-6">
             {lang === "es"
-              ? "Cuando llegue la muestra a su oficina, realice estas tres pruebas antes de autorizar la producción en masa. Son los mismos puntos de control que aplica nuestro equipo de QC en planta."
-              : "When the sample arrives at your office, run these three checks before authorising bulk. They mirror the checkpoints our in-house QC team applies on the factory floor."}
+              ? "Cuando llegue la muestra a su oficina, realice estas tres pruebas antes de autorizar la producción en masa. Son los mismos puntos de control que aplica nuestro equipo de QC en las plantas colaboradoras."
+              : "When the sample arrives at your office, run these three checks before authorising bulk. They mirror the checkpoints our in-house QC team applies at the partner facility."}
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
             <div className="p-4 bg-slate-50 rounded-2xl border border-slate-100">
@@ -666,7 +666,7 @@ export default function ProductDetail() {
           { q: "What technical details are needed to provide an accurate quotation?", a: "Silhouette style, target quantity, fabric GSM, decoration type and stitch count, closure/hardware type, and destination country. With these we deliver an itemised written quotation within 2 hours." }
         ];
         const baseFaqs: PdpFaq[] = hat.faqs || [
-          { q: "Can I get a sample before bulk production?", a: "Yes, we produce a physical sample for your final approval. Lead time is 7 days with full HD video and photo proof before shipping." },
+          { q: "Can I get a sample before bulk production?", a: "Yes, we arrange a physical sample for your final approval. Lead time is 7 days with full HD video and photo proof before shipping." },
           { q: "Do you ship worldwide?", a: "We ship to over 50 countries via DHL/FedEx/UPS air express (4-7 days) and FCL/LCL ocean freight with door-to-door delivery." },
         ];
         const faqs = [...baseFaqs, ...engineeringFaqs.filter(ef => !baseFaqs.some(bf => bf.q === ef.q))];

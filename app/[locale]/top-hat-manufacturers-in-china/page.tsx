@@ -54,7 +54,7 @@ const CONTENT = {
           "Optimal price-to-quality ratio: 15% - 25% lower overhead than Southern coastal hubs",
           "Unrivaled 3D puff embroidery and high-density tatami stitch capabilities",
           "Low entry MOQ (200 pcs) perfectly tailored for boutique streetwear drops and emerging DTC brands",
-          "Full in-house supply chain: fabric weaving, dyeing, laser cutting, and steam shaping",
+          "Deep local supply chain: fabric weaving, dyeing, laser cutting, and steam shaping",
         ],
         idealFor: "Streetwear labels, outdoor lifestyle brands, sports clubs, and mid-volume corporate programs.",
         representative: "Baoding Junyang Import and Export Trade Co., Ltd. (BD Hats)",
@@ -167,8 +167,8 @@ const CONTENT = {
       },
       {
         num: "05",
-        title: "Confirm In-House Manufacturing vs Trading Intermediary",
-        desc: "Trading companies add 20% - 40% margin and introduce communication latency. Confirm whether you are speaking directly to factory engineers who manage pattern cutting, embroidery, and final steam shaping under one roof.",
+        title: "Confirm Direct Quality Liability vs Unverified Intermediary",
+        desc: "Unverified agents introduce communication delays and evade quality liability. Confirm whether your contract partner provides dedicated on-site QC inspectors and accepts single-point contract liability for quality and delivery dates.",
       },
       {
         num: "06",
@@ -180,10 +180,10 @@ const CONTENT = {
     junyangDesc:
       "Founded in 2014, Baoding Junyang Import and Export Trade Co., Ltd. bridges the gap between high-overhead multinational factories and low-end promotional mills. We offer enterprise-grade craftsmanship with startup-friendly agility:",
     highlights: [
-      { label: "Multi-Head Barudan Lines", detail: "Automated multi-head embroidery lines ensuring micro-millimeter stitch precision across 3D puff, flat, and tatami textures." },
+      { label: "Vetted Barudan Lines", detail: "Partner lines running multi-head embroidery equipment ensuring micro-millimeter stitch precision across 3D puff, flat, and tatami textures." },
       { label: "Strict MOQ 200 Pcs", detail: "Boutique drop volume flexibility, enabling fashion streetwear and lifestyle brands to test new colorways without excessive inventory risk." },
-      { label: "Transparent FOB Pricing", detail: "Real factory floor pricing ($3.20 - $7.80) with full Bill of Materials (BOM) cost breakdowns." },
-      { label: "7-Day Sample Turnaround", detail: "Rapid prototyping supported by in-house pattern digitizers, custom laser cutters, and over 50 stock fabric colors." },
+      { label: "True Ex-Factory FOB", detail: "Direct FOB factory pricing ($3.20 - $7.80) with full Bill of Materials (BOM) cost breakdowns and zero hidden markups." },
+      { label: "7-Day Sample Turnaround", detail: "Rapid prototyping supported by our technical digitizing desk and audited partner lines with over 50 stock fabric colors." },
       { label: "Complete Private Labeling", detail: "Turnkey internal branding: custom woven sweatband labels, 6-line printed seam tape, embossed leather patches, and retail barcode packaging." },
       { label: "Quality & Compliance Support", detail: "Pre-shipment quality inspection, and third-party material testing arranged per order — aligned to your target market's requirements." },
     ],
@@ -202,7 +202,7 @@ const CONTENT = {
       },
       {
         q: "Can Chinese hat factories produce custom hats from just a logo without a tech pack?",
-        a: "Yes. Professional factories like Baoding Junyang have dedicated in-house digitizers who will generate full 2D production tech packs, calculate dimensional tolerances, and provide visual 3D proofs free of charge upon project confirmation.",
+        a: "Yes. Sourcing partners like Baoding Junyang have dedicated technical digitizers who will generate full 2D production tech packs, calculate dimensional tolerances, and provide visual 3D proofs free of charge upon project confirmation.",
       },
       {
         q: "How long does production and shipping take from China to the US or Europe?",
@@ -245,7 +245,7 @@ const CONTENT = {
           "Excelente relación calidad-precio: costes 15%-25% menores que en las zonas costeras del sur",
           "Liderazgo en bordado 3D en relieve (puff) y puntadas tatami de alta densidad",
           "MOQ de entrada bajo (200 uds), ideal para marcas de streetwear emergentes y colecciones boutique",
-          "Cadena de suministro integrada: tejido, tintorería, corte láser y hormado a vapor",
+          "Cadena local integrada: tejido, tintorería, corte y hormado a vapor",
         ],
         idealFor: "Marcas de streetwear, moda outdoor, clubes deportivos y programas corporativos medianos.",
         representative: "Baoding Junyang Import and Export Trade Co., Ltd. (BD Hats)",
@@ -358,8 +358,8 @@ const CONTENT = {
       },
       {
         num: "05",
-        title: "Confirma Fabricación Directa vs Intermediario de Trading",
-        desc: "Los intermediarios añaden entre un 20% y un 40% de sobrecoste y ralentizan las correcciones técnicas. Habla directamente con ingenieros de planta.",
+        title: "Confirma Responsabilidad Contractual y Control In-Situ",
+        desc: "Los intermediarios opacos eluden responsabilidades de calidad y añaden demoras. Asegúrate de que tu socio comercial asuma responsabilidad contractual directa y cuente con inspectores QC dedicados en planta.",
       },
       {
         num: "06",
@@ -371,10 +371,10 @@ const CONTENT = {
     junyangDesc:
       "Fundada en 2014, Baoding Junyang Import and Export Trade Co., Ltd. combina la precisión industrial con la flexibilidad que necesitan las marcas en crecimiento:",
     highlights: [
-      { label: "Líneas Barudan Multicabezal", detail: "Líneas automáticas japonesas para bordados planos, 3D puff y texturas tatami milimétricas." },
+      { label: "Líneas Barudan Multicabezal", detail: "Líneas automáticas japonesas para bordados planos, 3D puff y texturas tatami milimétricas en plantas asociadas." },
       { label: "MOQ Estricto de 200 Uds", detail: "Flexibilidad para lanzar colecciones limitadas de streetwear sin asumir riesgos de inventario masivo." },
-      { label: "Precios FOB Claros de Fábrica", detail: "Precios directos de fábrica ($3.20 - $7.80) con desglose transparente de materiales y confección." },
-      { label: "Muestras Físicas en 7 Días", detail: "Digitalización técnica in-house y corte láser con más de 50 colores de tela en stock permanente." },
+      { label: "Precios FOB Directos de Fábrica", detail: "Precios FOB directos ($3.20 - $7.80) con desglose transparente de materiales y confección sin sobrecostes ocultos." },
+      { label: "Muestras Físicas en 7 Días", detail: "Digitalización técnica dedicada y coordinación ágil con más de 50 colores de tela en stock permanente." },
       { label: "Personalización Integral de Marca", detail: "Etiquetas tejidas en badana, cintas interiores estampadas, parches de cuero y bolsas retail." },
       { label: "Calidad y Apoyo de Cumplimiento", detail: "Inspección de calidad antes del envío y pruebas de materiales de terceros gestionadas por pedido, según los requisitos de tu mercado objetivo." },
     ],
@@ -393,7 +393,7 @@ const CONTENT = {
       },
       {
         q: "¿Pueden fabricar gorras a partir de un logotipo sin tener ficha técnica?",
-        a: "Sí. Fábricas profesionales como Baoding Junyang cuentan con patronistas internos que crearán la ficha técnica 2D completa y maquetas 3D sin coste adicional al confirmar el proyecto.",
+        a: "Sí. Socios de sourcing como Baoding Junyang cuentan con patronistas y digitalizadores dedicados que crearán la ficha técnica 2D completa y maquetas 3D sin coste adicional al confirmar el proyecto.",
       },
       {
         q: "¿Cuánto tarda la fabricación y el envío desde China a Europa o América?",
@@ -512,7 +512,7 @@ export default function TopManufacturersPage() {
             <div className="hidden sm:flex flex-col">
               <span className="text-lg font-black tracking-tighter text-black">JUNYANG</span>
               <span className="text-[7.5px] text-gray-500 font-bold uppercase tracking-widest leading-none">
-                B2B Hat Engineering & Manufacturing
+                B2B Hat Sourcing & Quality Control
               </span>
             </div>
           </Link>

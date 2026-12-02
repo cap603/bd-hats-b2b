@@ -30,8 +30,8 @@ const SECTIONS_DATA = {
         "Never commit to bulk mass production without holding a physical pre-production sample (PPS) in your hands. Digital mockups hide crucial structural nuances, such as crown profile height, visor curvature, and stitch column density. Our structured sampling protocol delivers an exact physical sample in 7 business days, allowing complete tactile and dimensional verification before bulk fabric cutting begins.",
       tips: [
         "Step 1 — Vector Artwork Review: submit 1:1 scale AI or PDF files with Pantone TCX / PMS color callouts",
-        "Step 2 — Embroidery Digitizing & Strike-off: our engineers generate DST stitch files and run initial test stitch-outs",
-        "Step 3 — 7-Day Physical Prototype: we build the complete cap including buckram front, sweatband, and custom closure",
+        "Step 2 — Embroidery Digitizing & Strike-off: our digitizing desk generates DST stitch files and coordinates initial test stitch-outs",
+        "Step 3 — 7-Day Physical Prototype: the complete cap is assembled — buckram front, sweatband, and custom closure",
         "Step 4 — High-Resolution Media Proof: we send 4K macro photos and 360-degree video inspection before air courier dispatch",
         "Step 5 — Physical Sign-Off: review crown symmetry, visor curve, closure tension, and embroidery loft in person",
         "Sample fee policy: prototype samples are available for 1–5 pieces; 100% of the sample cost is credited back on bulk orders of 500+ pieces"
@@ -100,7 +100,7 @@ const SECTIONS_DATA = {
       tips: [
         "Paso 1 — Revisión Vectorial: envíe archivos AI o PDF a escala 1:1 con referencias de color Pantone TCX o PMS",
         "Paso 2 — Digitalizado y Prueba de Bordado: generamos archivos DST y realizamos pruebas de puntada en tejido real",
-        "Paso 3 — Prototipo Físico en 7 Días: confeccionamos la gorra completa con entretela frontal, badana y cierre",
+        "Paso 3 — Prototipo Físico en 7 Días: la gorra completa queda confeccionada con entretela frontal, badana y cierre",
         "Paso 4 — Muestra Multimedia 4K: enviamos fotografías macro y vídeo 360 grados antes del despacho por mensajería",
         "Paso 5 — Validación Física: compruebe simetría de copa, curvatura de visera, ajuste del cierre y relieve del bordado",
         "Política de muestras: disponibles de 1 a 5 piezas; el 100% del coste de muestra se reintegra en pedidos de 500+ piezas"

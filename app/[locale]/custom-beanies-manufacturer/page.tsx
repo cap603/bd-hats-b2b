@@ -75,7 +75,7 @@ const CONTENT = {
       },
       {
         title: "Patches & 3D Embroidery",
-        desc: "Woven patches, leather patches, PVC rubber patches and direct 3D embroidery are all applied in-house. Embroidery on knit fabric uses a specialised backing stabiliser to prevent puckering.",
+        desc: "Woven patches, leather patches, PVC rubber patches and direct 3D embroidery are all applied on the partner knit lines we manage. Embroidery on knit fabric uses a specialised backing stabiliser to prevent puckering.",
       },
       {
         title: "Urgent Q4 Winter Production Slots",
@@ -224,7 +224,7 @@ const CONTENT = {
     ],
     featuresTitle: "Qué controlamos en un gorro de punto",
     featuresIntro:
-      "Un gorro es un producto sencillo pero fácil de arruinar: un hilo equivocado forma bolitas tras tres usos y una galga incorrecta lo deja demasiado ajustado. Estas son las variables que fijamos en nuestro taller de tejido.",
+      "Un gorro es un producto sencillo pero fácil de arruinar: un hilo equivocado forma bolitas tras tres usos y una galga incorrecta lo deja demasiado ajustado. Estas son las variables que fijamos con las líneas de tejido que gestionamos.",
     features: [
       {
         title: "Estructuras de tejido y canalé",
