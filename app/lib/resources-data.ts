@@ -739,9 +739,99 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
           { href: "/wholesale-snapbacks", label: "Wholesale Snapbacks", desc: "Structured 6-panel builds where the 2 mm versus 3 mm foam decision actually bites." },
           { href: "/blog/hat-sample-approval-guide", label: "Hat Sample Approval Protocol", desc: "The pre-production sign-off sequence this band standard is attached to." }
         ]
+      },
+      "us-section-301-tariffs-headwear-lower-landed-duty": {
+        slug: "us-section-301-tariffs-headwear-lower-landed-duty",
+        category: "Compliance & Logistics",
+        readTime: "11 min read",
+        published: "2026-12-04",
+        updated: "2026-12-04",
+        heroBadge: "B2B Compliance Guide · Tariff & Landed Cost Engineering",
+        title: "US Section 301 Tariffs on Headwear: Lower Landed Duty",
+        subtitle:
+          "Chapter 65 splits caps into four duty lines, and the spread between origins is now 25 points. Here is the 2026 stack on Chinese headwear, the four compliant levers that actually move the landed number — subheading, customs value, first sale, drawback — and the export paperwork that has to exist before your broker files.",
+        metaDesc:
+          "HS 6505 duty stack for caps from China in 2026, plus four compliant levers: subheading, customs value, first sale, drawback.",
+        takeawaysTitle: "What Decides Your Landed Duty",
+        takeaways: [
+          "Every cap lands in one of four Chapter 65 lines. On the main cotton line (6505.00.20), China pays 45% today: 7.5% base + 25% Section 301 List 3 (9903.88.03) + 12.5% Section 301 forced-labor duty (9903.05.31, in force 24 July 2026).",
+          "The same cotton cap from Vietnam pays 20%, and from a USMCA-qualifying Mexican cut-and-sew, zero. The 25-point gap is real, but only substantial transformation confers origin — re-packing in Mexico does not.",
+          "US duty is assessed on transaction value, not CIF: international freight and insurance sit outside the base and buying commissions are excluded, but assists — buyer-supplied labels, moulds, and development work done abroad — must be added.",
+          "First sale is the largest single legal lever. Buying through an intermediary, appraisement can be made on the price the intermediary paid the factory; on a USD 5.10 factory price against a USD 6.20 middleman price, a 45% stack saves about USD 0.50 per cap.",
+          "Classification errors do not always cost more duty — a 47% cotton cap moves to a line 0.7 points cheaper. They cost penalty exposure under 19 USC 1592, which is why the fibre declaration must match a lab report, not the tech pack."
+        ],
+        tableTitle: "Chapter 65 Duty Matrix: Five Cap Constructions, China Origin, 4 December 2026",
+        tableHead: ["Construction", "HTS 6505 Line", "MFN (General)", "China Stack", "Duty / Cap at FOB"],
+        tableRows: [
+          ["6-panel cotton twill cap, 108×56, 260 g/m², 90 g/cap", "6505.00.20", "7.5%", "45% (7.5 + 25 + 12.5)", "USD 2.79 at FOB 6.20"],
+          ["8-wale cotton corduroy cap, 320 g/m², 98 g/cap", "6505.00.20", "7.5%", "45% (7.5 + 25 + 12.5)", "USD 3.11 at FOB 6.90"],
+          ["Poly-front trucker, nylon mesh back, 95 g/cap", "6505.00.80", "18.7¢/kg + 6.8%", "44.3% + specific (25 + 12.5)", "USD 3.03 at FOB 6.80"],
+          ["5-panel nylon/poly camper, 85 g/cap", "6505.00.80", "18.7¢/kg + 6.8%", "44.3% + specific (25 + 12.5)", "USD 2.50 at FOB 5.60"],
+          ["5GG acrylic knit beanie, 90 g/pc", "6505.00.60", "20¢/kg + 7%", "44.5% + specific (25 + 12.5)", "USD 1.73 at FOB 3.85"]
+        ],
+        sections: [
+          {
+            heading: "1. Duty Is Decided by the Tariff Line, Not by the Factory Quote",
+            paragraphs: [
+              "Headwear is not one product at the border. Chapter 65 of the HTSUS splits caps three ways — by construction (knitted versus woven or otherwise made up), by fibre, and by whether the article covers the crown of the head, which is why visors carry their own statistical suffix — and four lines absorb almost everything a streetwear, promotional or golf programme imports.",
+              "6505.00.20 is the cotton line for caps that are not knitted: 7.5% ad valorem. 6505.00.15 is its knitted cotton sibling at 7.9%. 6505.00.60 covers knitted or crocheted man-made-fibre caps at 20 cents per kilo plus 7%, and 6505.00.80 covers man-made-fibre caps that are not knitted — the line that absorbs poly-front truckers, DWR nylon golf caps and most performance headwear — at 18.7 cents per kilo plus 6.8%.",
+              "The line follows the fibre that predominates by weight across the cap's textile components, not the fibre named on the hangtag and not the fibre of the front panel. This is where programmes slip. A trucker built on a cotton canvas front with a polyester mesh back, polyester binding and a polyester buckram is not a cotton cap if the man-made components outweigh the cotton; it is a 6505.00.80 cap with a cotton face. A six-panel specified at 100% cotton that receives a poly-cotton buckram and a polyester grosgrain binding during a mid-run substitution can cross the majority threshold without anyone intending it.",
+              "Two errors are common and they point in opposite directions. Brokers default to 6505.00.80 for anything with mesh, which misclassifies a genuinely cotton cap. Suppliers describe goods by their visible face, which overstates cotton content on a mixed build. Neither error is automatically expensive: on a USD 6.20 cap, the difference between the 45% cotton stack and the 44.3% man-made stack is about four cents. What is expensive is a fibre declaration that does not match the lab report, because that is a false statement on the entry, and it is enforced under 19 USC 1592 with penalties calculated on the underpayment, not on the inconvenience."
+            ]
+          },
+          {
+            heading: "2. The 2026 Stack: Base Rate, List 3, and the Forced-Labor Duty",
+            paragraphs: [
+              "Chinese headwear now pays three duties on the same entry. The base rate comes from Chapter 65. Section 301 List 3 (9903.88.03) adds 25% across the 6505 heading. A second Section 301 action (9903.05.31), published at 91 FR 47318 and effective 24 July 2026, adds 12.5% on Chinese-origin goods. On 6505.00.20 that totals 45%; the rate moved from 42.5% to 45% on that July date, its second change since November 2025.",
+              "Fees sit on top, and at container scale they are not rounding errors. Merchandise processing fee runs 0.3464% of value with an annual minimum and maximum per entry; harbour maintenance fee is 0.125% of value on ocean cargo with no cap. On a USD 31,000 entry — 5,000 caps at USD 6.20 — the duties are USD 2,325 base, 7,750 List 3 and 3,875 forced labour, or 13,950, and the two fees add roughly USD 146. That is USD 2.82 of duty per cap before freight, brokerage and bond cost.",
+              "Origin is the only variable with comparable leverage. The same 6505.00.20 cap from Vietnam pays 20%, from Mexico 17.5%, and zero if it qualifies under USMCA. The 25-point gap explains why every sourcing deck now carries a nearshore slide, and it explains a specific failure mode: goods cut and sewn in China, shipped flat to Mexico and re-packed or lightly finished there are still Chinese-origin goods. Origin is conferred by substantial transformation — cutting and sewing the cap — not by the last place the carton was opened.",
+              "Treat published rates as volatile and date-stamp them. The stack on 6505.00.20 has moved twice in thirteen months. A DDP price agreed in March is not a DDP price in December; if a supplier is absorbing duty into a landed number, the mechanism is either a buffer that will be repriced on the next order or a declared value that will not survive an audit. Before comparing two DDP quotes, ask which HTS line is being used and which Chapter 99 headings will appear on the entry summary."
+            ]
+          },
+          {
+            heading: "3. Four Compliant Levers That Move the Landed Number",
+            paragraphs: [
+              "(a) Get the subheading right, then substantiate the fibre. Request a fibre-content test on the finished cap — shell, mesh, binding and buckram reported separately — and keep it in the entry file. On a mixed build it is the only document that defends the line you declared. Above 20,000 pieces, a CBP binding ruling through the CROSS database costs nothing but time, is issued within roughly four months, and converts a judgement call into a citation your broker can rely on.",
+              "(b) Engineer the customs value, not the invoice story. The United States appraises on transaction value, which is narrower than the EU's CIF base: international freight and insurance sit outside it, buying commissions paid to your own agent are excluded, and packing is included. What must be added are assists — buyer-supplied labels, hangtags, moulds and tooling, and any development, design or engineering work performed outside the United States that is necessary to produce the imported goods. That is the trap inside the popular advice to split a digitising fee off the invoice: if the money paid the factory to develop the embroidery programme for these caps, it is an assist and belongs in the value whether it appears on a separate invoice or not. What legitimately stays outside is a buying commission properly documented as one, third-party inspection by an unrelated laboratory, and freight. Moving value offshore to shrink the base is not a lever; it is a penalty case.",
+              "(c) Use first sale if you buy through an intermediary. Appraisement can be made on the price the intermediary paid the manufacturer rather than the price you paid the intermediary, provided the first sale is a bona fide arm's-length sale, the goods were clearly destined for the United States at that time, and the parties are unrelated. On a USD 5.10 factory price against a USD 6.20 middleman price, a 45% stack is assessed on 5.10 instead of 6.20 — about USD 0.50 per cap, or USD 2,475 on 5,000 pieces. The paperwork is the factory invoice, the intermediary's purchase order and the export documentation. Most importers never ask, because the question is never put to the supplier. Put it before the order ships, not after the entry liquidates.",
+              "(d) Recover or defer where the goods leave again. Duty drawback returns 99% of duties, taxes and fees — Section 301 duties included — on imported merchandise later exported, either as the same articles or as an unused-merchandise match, inside a five-year window. Foreign trade zone admission defers duty until goods enter US commerce and eliminates it entirely on re-export, and weekly entry under a zone consolidates the per-entry MPF maximum across many shipments. Both reward planning and neither is available retroactively to an entry filed with no zone admission and no export intent on record.",
+              "Ranked by effort: the subheading and fibre test is a two-week documentation task with no cash cost; value engineering is one structured conversation with your broker; first sale needs three documents you probably already hold; drawback and FTZ need a specialist and a volume floor — below roughly 10,000 re-exported units a year the administration usually exceeds the recovery."
+            ]
+          },
+          {
+            heading: "4. What the Export File Must Prove Before the Broker Files",
+            paragraphs: [
+              "The supplier's half of a compliant entry is a document set, not a relationship. Four fields on the commercial invoice decide whether the entry survives: fibre composition with percentages, construction (knitted or woven), the ten-digit HTS line, and a unit price broken out by style and colourway with no miscellaneous line. Freight and insurance shown separately, buying commission shown separately, and nothing bundled into a line called other charges.",
+              "The three-way reconciliation is where the hours go: tech pack specification against the mill or third-party fibre test against the invoice. On a 2,400-piece cotton programme we handled last year, a partner factory substituted a 100% polyester mesh for the specified cotton-blend mesh in the third week of the run. Cotton content on the finished cap fell from 61% to 47%. The duty consequence was trivial — the entry would have moved from the cotton line to the man-made line, about four cents a cap cheaper. The consequence that mattered was documentary: the invoice still described a cotton cap, so the entry would have carried a fibre statement the goods no longer supported. We caught it at the 30% in-line node, held the substituted mesh and re-cut the balance in the specified quality. That is a two-day delay and a fabric write-off. Filed as-is, it is a penalty file.",
+              "Compliance documents defend the fibre declaration as much as the marketing claim. OEKO-TEX Standard 100 covering the actual shell and trim articles, a REACH SVHC declaration under 0.1% w/w per substance dated inside twelve months, GRS transaction certificates where recycled content is claimed, and ISO 105 colourfastness on the dye lot — each is a document a customs auditor or a brand's own compliance team can demand, and a missing one turns a routine entry into a detention. We release the full set with the bill of lading from our Baoding QC and export hub, so the broker has it before the vessel sails rather than after.",
+              "Equipment and process standards are verified at audit and enforced at four nodes: pre-production fibre and construction verification with a lab test requested against the approved spec; a 30% in-line check for component substitution and construction drift; a pre-shipment invoice-to-BOM audit on every style; and document release against the shipping schedule. We do not own the looms or the sewing lines. We own the specification, the test request, the inspection record and the signature that says the invoice matches the goods. On tariff matters that signature is worth more than a lower quote."
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "Is a mesh-back trucker cap 6505.00.20 or 6505.00.80?",
+            a: "It depends on which fibre predominates by weight across the cap's textile components. A poly-foam front with a nylon mesh back, polyester binding and poly buckram is a man-made-fibre cap and belongs in 6505.00.80 — 18.7 cents per kilo plus 6.8% base, 44.3% stacked from China today. A cap whose cotton components genuinely outweigh the man-made ones stays in 6505.00.20. Get a fibre test on the finished cap rather than inferring from the front panel, and check CBP's CROSS database for rulings on comparable builds before you commit a season to a line."
+          },
+          {
+            q: "Can the digitising or sample fee be kept out of the customs value?",
+            a: "Only if it is genuinely a service and not part of the price of the goods. Development, design, artwork or engineering performed outside the United States and necessary to produce the imported caps is an assist and must be added to the value, whether it is invoiced separately or folded into the unit price. What legitimately stays outside the base is international freight and insurance, a buying commission paid to your own agent and documented as a buying commission, and third-party inspection by an unrelated laboratory. Relabelling a development fee as a sample charge does not change its character."
+          },
+          {
+            q: "Do Section 301 duties qualify for drawback, and is it worth filing?",
+            a: "Yes. Drawback returns 99% of duties, taxes and fees — Section 301 duties included — on imported goods later exported, within a five-year window, either as the same articles or under the unused-merchandise rules. It is worth filing when annual duty spend is meaningful and export documentation is already disciplined; below roughly 10,000 re-exported units a year the administrative cost usually exceeds the recovery. Pair it with FTZ admission where goods are held and then split between domestic sale and export."
+          }
+        ],
+        interlinks: [
+          { href: "/guide/importing-custom-hats-from-china", label: "Importing Custom Hats from China", desc: "The full clearance workflow this duty analysis sits inside: HS codes, Incoterms and transit times." },
+          { href: "/custom-trucker-hats", label: "Custom Trucker Hats", desc: "Mesh-back builds where the fibre blend decides whether you file 6505.00.20 or 6505.00.80." },
+          { href: "/wholesale-snapbacks", label: "Wholesale Snapbacks", desc: "Structured 6-panel wool-blend programmes with buckram and trim specs itemised for valuation." },
+          { href: "/blog/import-hats-us-compliance", label: "US Import Compliance for Hats", desc: "CPSIA testing, HS 6505 classification basics and labelling rules for the US market." },
+          { href: "/blog/hat-master-carton-specs-20gp-40hq-freight", label: "Master Carton & Container Specs", desc: "Carton and CBM maths that set the freight line your duty base deliberately excludes." }
+        ]
       }
     },
-   es: {
+    es: {
     "hat-sample-approval-guide": {
       slug: "hat-sample-approval-guide",
       category: "Sampling",
@@ -1450,6 +1540,96 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
           { href: "/materials", label: "Biblioteca de Tejidos y Avíos", desc: "Gramajes de banda, especificaciones de espuma y límites de contacto cutáneo por componente." },
           { href: "/wholesale-snapbacks", label: "Snapbacks al Por Mayor", desc: "Montajes estructurados de 6 paneles donde la decisión de 2 mm frente a 3 mm sí importa." },
           { href: "/blog/hat-sample-approval-guide", label: "Protocolo de Aprobación de Muestras", desc: "La secuencia de visto bueno a la que se anexa este estándar de banda." }
+        ]
+      },
+      "us-section-301-tariffs-headwear-lower-landed-duty": {
+        slug: "us-section-301-tariffs-headwear-lower-landed-duty",
+        category: "Compliance & Logistics",
+        readTime: "11 min de lectura",
+        published: "2026-12-04",
+        updated: "2026-12-04",
+        heroBadge: "Guía de Cumplimiento B2B · Ingeniería de Arancel y Coste en Destino",
+        title: "Aranceles Sección 301 en Gorras: Bajar el Coste en Destino",
+        subtitle:
+          "El capítulo 65 reparte las gorras en cuatro líneas arancelarias y la diferencia entre orígenes ya llega a 25 puntos. Aquí está la carga arancelaria de 2026 sobre la sombrerería china, las cuatro palancas legales que de verdad mueven el número final — subpartida, valor en aduana, primera venta y drawback — y los documentos que deben existir antes de que tu agente aduanal declare.",
+        metaDesc:
+          "Aranceles HS 6505 para gorras de China en 2026 y cuatro palancas legales: subpartida, valor en aduana, primera venta y drawback.",
+        takeawaysTitle: "Qué Decide Tu Coste en Destino",
+        takeaways: [
+          "Cada gorra cae en una de cuatro líneas del capítulo 65. En la principal línea de algodón (6505.00.20), China paga hoy 45%: 7,5% base + 25% Sección 301 Lista 3 (9903.88.03) + 12,5% Sección 301 por trabajo forzoso (9903.05.31, vigente desde el 24 de julio de 2026).",
+          "La misma gorra de algodón desde Vietnam paga 20% y desde un corte y confección mexicano que cumpla el T-MEC, cero. La brecha de 25 puntos es real, pero solo la transformación sustancial confiere origen: reembalar en México no lo hace.",
+          "El arancel estadounidense se calcula sobre el valor de transacción, no sobre el CIF: el flete y el seguro internacionales quedan fuera de la base y las comisiones de compra están excluidas, pero las asistencias — etiquetas y moldes aportados por el comprador y el desarrollo realizado en el exterior — deben sumarse.",
+          "La primera venta es la mayor palanca legal. Comprando a través de un intermediario, la valoración puede hacerse sobre el precio que el intermediario pagó a la fábrica; con 5,10 USD de fábrica frente a 6,20 USD de intermediario, una carga del 45% ahorra unos 0,50 USD por gorra.",
+          "Los errores de clasificación no siempre cuestan más arancel: una gorra con 47% de algodón pasa a una línea 0,7 puntos más barata. Cuestan exposición a sanciones bajo 19 USC 1592, y por eso la declaración de fibra debe coincidir con un informe de laboratorio, no con el tech pack."
+        ],
+        tableTitle: "Matriz Arancelaria del Capítulo 65: Cinco Construcciones, Origen China, 4 de Diciembre de 2026",
+        tableHead: ["Construcción", "Línea HTS 6505", "MFN (General)", "Carga China", "Arancel / Gorra sobre FOB"],
+        tableRows: [
+          ["Gorra de 6 paneles en sarga de algodón, 108×56, 260 g/m², 90 g/ud", "6505.00.20", "7,5%", "45% (7,5 + 25 + 12,5)", "2,79 USD sobre FOB 6,20"],
+          ["Gorra de pana de algodón 8 cordones, 320 g/m², 98 g/ud", "6505.00.20", "7,5%", "45% (7,5 + 25 + 12,5)", "3,11 USD sobre FOB 6,90"],
+          ["Trucker con frente de poliéster y malla de nailon, 95 g/ud", "6505.00.80", "18,7¢/kg + 6,8%", "44,3% + específico (25 + 12,5)", "3,03 USD sobre FOB 6,80"],
+          ["Camper de 5 paneles en nailon/poliéster, 85 g/ud", "6505.00.80", "18,7¢/kg + 6,8%", "44,3% + específico (25 + 12,5)", "2,50 USD sobre FOB 5,60"],
+          ["Gorro de punto acrílico 5GG, 90 g/ud", "6505.00.60", "20¢/kg + 7%", "44,5% + específico (25 + 12,5)", "1,73 USD sobre FOB 3,85"]
+        ],
+        sections: [
+          {
+            heading: "1. El Arancel lo Decide la Línea Arancelaria, No la Cotización de Fábrica",
+            paragraphs: [
+              "La sombrerería no es un solo producto en la frontera. El capítulo 65 del HTSUS divide las gorras por tres criterios — construcción (de punto frente a tejida o confeccionada de otro modo), fibra, y si la pieza cubre o no la copa de la cabeza, motivo por el que las viseras tienen su propio sufijo estadístico — y cuatro líneas absorben casi todo lo que importa un programa de streetwear, promocional o golf.",
+              "6505.00.20 es la línea de algodón para gorras no de punto: 7,5% ad valorem. 6505.00.15 es su hermana de punto, al 7,9%. 6505.00.60 cubre gorras de fibra sintética de punto o ganchillo a 20 centavos por kilo más 7%, y 6505.00.80 cubre las gorras de fibra sintética no de punto — la línea que absorbe los truckers de frente sintético, las gorras de golf en nailon DWR y casi toda la sombrerería técnica — a 18,7 centavos por kilo más 6,8%.",
+              "La línea sigue a la fibra que predomina en peso entre los componentes textiles de la gorra, no a la fibra de la etiqueta colgante ni a la del panel frontal. Aquí es donde los programas se desvían. Un trucker con frente de lona de algodón, malla trasera de poliéster, ribete de poliéster y buckram sintético no es una gorra de algodón si los componentes sintéticos superan al algodón: es una gorra 6505.00.80 con cara de algodón. Un six-panel especificado al 100% algodón que recibe un buckram poliéster-algodón y un ribete grosgrain de poliéster en una sustitución a mitad de tirada puede cruzar el umbral de mayoría sin que nadie lo pretenda.",
+              "Dos errores son habituales y apuntan en direcciones opuestas. Los agentes aduanales aplican 6505.00.80 por defecto a todo lo que lleve malla, lo que clasifica mal una gorra realmente de algodón. Los proveedores describen el producto por su cara visible, lo que sobreestima el contenido de algodón en una construcción mixta. Ninguno de los dos errores es caro por sí mismo: en una gorra de 6,20 USD, la diferencia entre la carga del 45% de algodón y el 44,3% sintético es de unos cuatro centavos. Lo caro es una declaración de fibra que no coincide con el informe de laboratorio, porque eso es una declaración falsa en la entrada y se persigue bajo 19 USC 1592, con sanciones calculadas sobre lo dejado de pagar, no sobre la molestia."
+            ]
+          },
+          {
+            heading: "2. La Carga de 2026: Tipo Base, Lista 3 y el Arancel por Trabajo Forzoso",
+            paragraphs: [
+              "La sombrerería china paga hoy tres aranceles en la misma entrada. El tipo base viene del capítulo 65. La Sección 301 Lista 3 (9903.88.03) añade 25% a toda la partida 6505. Una segunda acción de la Sección 301 (9903.05.31), publicada en 91 FR 47318 y vigente desde el 24 de julio de 2026, añade 12,5% a los productos de origen chino. En 6505.00.20 eso suma 45%; el tipo pasó del 42,5% al 45% en esa fecha de julio, su segundo cambio desde noviembre de 2025.",
+              "Las tasas se acumulan encima y, a escala de contenedor, no son calderilla. La Merchandise Processing Fee es el 0,3464% del valor con un mínimo y un máximo anuales por entrada; la Harbour Maintenance Fee es el 0,125% del valor en carga marítima y no tiene tope. En una entrada de 31.000 USD — 5.000 gorras a 6,20 USD — los aranceles son 2.325 USD de base, 7.750 de Lista 3 y 3.875 por trabajo forzoso, es decir 13.950, y las dos tasas añaden unos 146 USD. Son 2,82 USD de arancel por gorra antes del flete, del agente y de la fianza.",
+              "El origen es la única variable con una palanca comparable. La misma gorra 6505.00.20 desde Vietnam paga 20%, desde México 17,5%, y cero si cumple el T-MEC. La brecha de 25 puntos explica por qué todo deck de abastecimiento incluye ya una diapositiva de nearshoring, y explica un modo de fallo concreto: mercancía cortada y confeccionada en China, enviada plana a México y reembalada o ligeramente acabada allí sigue siendo de origen chino. El origen lo confiere la transformación sustancial — cortar y coser la gorra —, no el último lugar donde se abrió la caja.",
+              "Trata los tipos publicados como volátiles y ponles fecha. La carga sobre 6505.00.20 se ha movido dos veces en trece meses. Un precio DDP acordado en marzo no es un precio DDP en diciembre; si un proveedor está absorbiendo el arancel dentro de un precio final, el mecanismo es o un colchón que se repreciará en el siguiente pedido o un valor declarado que no sobrevivirá a una auditoría. Antes de comparar dos cifras DDP, pregunta qué línea HTS se está usando y qué partidas del capítulo 99 aparecerán en el entry summary."
+            ]
+          },
+          {
+            heading: "3. Cuatro Palancas Legales Que Mueven el Número Final",
+            paragraphs: [
+              "(a) Acierta la subpartida y sustenta la fibra. Pide un ensayo de composición sobre la gorra terminada — copa, malla, ribete y buckram informados por separado — y guárdalo en el expediente de entrada. En una construcción mixta es el único documento que defiende la línea que declaraste. Por encima de 20.000 piezas, una resolución vinculante de CBP a través de la base CROSS no cuesta dinero, solo tiempo, se emite en unos cuatro meses y convierte una opinión en una cita que tu agente puede usar.",
+              "(b) Trabaja el valor en aduana, no la historia de la factura. Estados Unidos valora sobre el valor de transacción, más estrecho que la base CIF europea: el flete y el seguro internacionales quedan fuera, las comisiones de compra pagadas a tu propio agente se excluyen y el embalaje se incluye. Lo que debe sumarse son las asistencias: etiquetas, colgantes, moldes y utillaje aportados por el comprador, y cualquier trabajo de desarrollo, diseño o ingeniería realizado fuera de Estados Unidos y necesario para producir la mercancía importada. Ahí está la trampa del consejo popular de separar el digitizing fee de la factura: si el dinero pagó a la fábrica el desarrollo del programa de bordado de estas gorras, es una asistencia y pertenece al valor, aparezca o no en una factura aparte. Lo que legítimamente queda fuera es una comisión de compra documentada como tal, la inspección por un laboratorio independiente y el flete. Mover valor al exterior para encoger la base no es una palanca: es un expediente sancionador.",
+              "(c) Usa la primera venta si compras a través de un intermediario. La valoración puede hacerse sobre el precio que el intermediario pagó al fabricante en lugar del precio que tú pagaste al intermediario, siempre que la primera venta sea real y entre partes independientes, que la mercancía estuviera claramente destinada a Estados Unidos en ese momento y que las partes no estén vinculadas. Con un precio de fábrica de 5,10 USD frente a 6,20 USD del intermediario, una carga del 45% se aplica sobre 5,10 y no sobre 6,20: unos 0,50 USD por gorra, o 2.475 USD en 5.000 piezas. El papeleo es la factura de fábrica, la orden de compra del intermediario y la documentación de exportación. Casi nadie lo pide, porque la pregunta nunca se le hace al proveedor. Hazla antes de que salga el pedido, no después de que se liquide la entrada.",
+              "(d) Recupera o difiere cuando la mercancía vuelve a salir. El drawback devuelve el 99% de aranceles, impuestos y tasas — incluidos los de la Sección 301 — sobre mercancía importada que después se exporta, ya sea como los mismos artículos o bajo las reglas de mercancía sin usar, en una ventana de cinco años. La admisión en una zona franca (FTZ) difiere el arancel hasta que la mercancía entra al comercio estadounidense y lo elimina por completo en la reexportación, y la entrada semanal bajo zona consolida el máximo de MPF por entrada en muchos embarques. Ambas recompensan la planificación y ninguna está disponible de forma retroactiva para una entrada presentada sin admisión en zona y sin intención de exportación registrada.",
+              "Ordenado por esfuerzo: la subpartida y el ensayo de fibra son dos semanas de documentación sin coste en efectivo; la ingeniería de valor es una conversación estructurada con tu agente; la primera venta requiere tres documentos que probablemente ya tienes; el drawback y la FTZ requieren un especialista y un volumen mínimo — por debajo de unas 10.000 unidades reexportadas al año, la administración suele superar la recuperación."
+            ]
+          },
+          {
+            heading: "4. Lo Que el Expediente de Exportación Debe Probar Antes del Despacho",
+            paragraphs: [
+              "La mitad del proveedor en una entrada conforme es un juego documental, no una relación. Cuatro campos de la factura comercial deciden si la entrada sobrevive: composición de fibras con porcentajes, construcción (de punto o tejida), la línea HTS de diez dígitos y un precio unitario desglosado por modelo y color sin línea de misceláneos. Flete y seguro por separado, comisión de compra por separado, y nada agrupado en una línea llamada otros cargos.",
+              "La conciliación a tres bandas es donde se van las horas: especificación del tech pack contra el ensayo de fibra del proveedor o de un tercero, contra la factura. En un programa de 2.400 gorras de algodón que gestionamos el año pasado, una fábrica colaboradora sustituyó la malla mezcla algodón especificada por una malla 100% poliéster en la tercera semana de la tirada. El contenido de algodón de la gorra terminada cayó del 61% al 47%. La consecuencia arancelaria fue trivial: la entrada habría pasado de la línea de algodón a la sintética, unos cuatro centavos por gorra más barata. La consecuencia que importaba era documental: la factura seguía describiendo una gorra de algodón, así que la entrada habría llevado una declaración de fibra que la mercancía ya no sostenía. Lo detectamos en el nodo en línea del 30%, retuvimos la malla sustituida y re-cortamos el saldo en la calidad especificada. Eso es un retraso de dos días y una merma de tejido. Declarado tal cual, es un expediente sancionador.",
+              "Los documentos de cumplimiento defienden la declaración de fibra tanto como la afirmación comercial. OEKO-TEX Standard 100 que cubra realmente los artículos de copa y avíos, una declaración REACH SVHC por debajo del 0,1% p/p por sustancia con fecha de menos de doce meses, certificados de transacción GRS cuando se declara contenido reciclado y solidez de color ISO 105 sobre la partida de teñido: cada uno es un documento que un auditor aduanero o el equipo de cumplimiento de una marca puede exigir, y uno que falte convierte una entrada rutinaria en una retención. Entregamos el juego completo con el conocimiento de embarque desde nuestro centro de control de calidad y exportación en Baoding, para que el agente lo tenga antes de que zarpe el buque y no después.",
+              "Los estándares de equipo y proceso se verifican en auditoría y se aplican en cuatro nodos: verificación de fibra y construcción en pre-producción con ensayo de laboratorio solicitado contra la especificación aprobada; control en línea al 30% de sustitución de componentes y deriva de construcción; auditoría factura-contra-BOM antes del embarque en cada modelo; y liberación documental contra el calendario de embarque. No somos dueños de los telares ni de las líneas de costura. Somos dueños de la especificación, de la solicitud de ensayo, del registro de inspección y de la firma que dice que la factura coincide con la mercancía. En materia arancelaria, esa firma vale más que una cotización más baja."
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "¿Un trucker con malla trasera es 6505.00.20 o 6505.00.80?",
+            a: "Depende de qué fibra predomina en peso entre los componentes textiles de la gorra. Un frente de espuma de poliéster con malla trasera de nailon, ribete de poliéster y buckram sintético es una gorra de fibra sintética y corresponde a 6505.00.80: 18,7 centavos por kilo más 6,8% base, 44,3% acumulado desde China hoy. Una gorra cuyos componentes de algodón realmente superen a los sintéticos se queda en 6505.00.20. Pide un ensayo sobre la gorra terminada en lugar de inferirlo del panel frontal, y revisa la base CROSS de CBP para resoluciones sobre construcciones comparables antes de comprometer una temporada a una línea."
+          },
+          {
+            q: "¿Se puede dejar fuera del valor en aduana el digitizing fee o el coste de muestra?",
+            a: "Solo si es realmente un servicio y no parte del precio de la mercancía. El desarrollo, diseño, arte o ingeniería realizado fuera de Estados Unidos y necesario para producir las gorras importadas es una asistencia y debe sumarse al valor, ya se facture aparte o se incluya en el precio unitario. Lo que legítimamente queda fuera de la base es el flete y seguro internacionales, una comisión de compra pagada a tu propio agente y documentada como comisión de compra, y la inspección por un laboratorio independiente. Renombrar un coste de desarrollo como cargo de muestra no cambia su naturaleza."
+          },
+          {
+            q: "¿Los aranceles de la Sección 301 dan derecho a drawback y vale la pena solicitarlo?",
+            a: "Sí. El drawback devuelve el 99% de aranceles, impuestos y tasas — incluidos los de la Sección 301 — sobre mercancía importada que después se exporta, en una ventana de cinco años, ya sea como los mismos artículos o bajo las reglas de mercancía sin usar. Merece la pena cuando el gasto arancelario anual es relevante y la documentación de exportación ya es disciplinada; por debajo de unas 10.000 unidades reexportadas al año el coste administrativo suele superar la recuperación. Combínalo con la admisión en FTZ cuando la mercancía se almacena y luego se reparte entre venta interior y exportación."
+          }
+        ],
+        interlinks: [
+          { href: "/guide/importing-custom-hats-from-china", label: "Importar Gorras Personalizadas desde China", desc: "El flujo completo de despacho en el que encaja este análisis arancelario: códigos HS, Incoterms y tránsitos." },
+          { href: "/custom-trucker-hats", label: "Gorras Trucker Personalizadas", desc: "Construcciones con malla trasera donde la mezcla de fibras decide si declaras 6505.00.20 o 6505.00.80." },
+          { href: "/wholesale-snapbacks", label: "Snapbacks al Por Mayor", desc: "Programas estructurados de 6 paneles en mezcla de lana con buckram y avíos detallados para valoración." },
+          { href: "/blog/import-hats-us-compliance", label: "Cumplimiento de Importación en EE. UU.", desc: "Ensayos CPSIA, fundamentos de clasificación HS 6505 y reglas de etiquetado para el mercado estadounidense." },
+          { href: "/blog/hat-master-carton-specs-20gp-40hq-freight", label: "Especificaciones de Caja y Contenedor", desc: "El cálculo de cajas y CBM que fija la línea de flete que tu base arancelaria excluye deliberadamente." }
         ]
       }
     }
