@@ -329,8 +329,7 @@ export default function ImportingGuidePage() {
             <img
               src="/images/brand/junyang-logo.webp"
               alt="JUNYANG"
-              className="h-10 w-auto object-contain"
-            />
+              className="h-10 w-auto object-contain" loading="lazy" />
             <div className="hidden sm:flex flex-col">
               <span className="text-lg font-black tracking-tighter text-black">JUNYANG</span>
               <span className="text-[7.5px] text-gray-500 font-bold uppercase tracking-widest leading-none">

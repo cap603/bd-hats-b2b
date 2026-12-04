@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     },
     description:
       locale === "es"
-        ? "Guía B2B de cierres traseros para gorras: costos de herrajes, durabilidad y ajuste entre snapback, strapback y hebilla de latón. MOQ de fábrica 200 uds."
-        : "Cap closure comparison guide: hardware unit cost, adjustment range, durability and return risks between snapback, strapback and metal buckle. Factory MOQ 200pcs.",
+        ? "Comparativa de cierres para gorras: coste de herrajes, ajuste, durabilidad y riesgos de devoluciones entre snapback, strapback y hebilla. MOQ 200 uds."
+        : "Cap closure comparison: hardware cost, adjustment range, durability and return risks across snapback, strapback and metal buckle. MOQ 200pcs.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",

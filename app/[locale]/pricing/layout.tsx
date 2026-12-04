@@ -18,8 +18,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     },
     description:
       locale === "es"
-        ? "Guía de precios transparente para gorras personalizadas: cuánto cuestan las gorras a medida, FOB vs CIF, MOQ 200uds, costos de flete aéreo vs marítimo, tarifas de muestras y descuentos por volumen. Sourcing directo desde China."
-        : "Transparent pricing guide for custom hats: how much do custom caps cost, FOB vs CIF explained, MOQ 200pcs, air freight vs sea freight costs, sample fees, and volume discounts. Direct sourcing from China.",
+        ? "Guía de precios de gorras personalizadas: coste FOB vs CIF, MOQ 200 uds, flete aéreo vs marítimo, muestras y descuentos por volumen. Sourcing en China."
+        : "Custom hat pricing guide: cap cost breakdown, FOB vs CIF, MOQ 200pcs, air vs sea freight, sample fees and volume discounts. Sourced direct from China.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",

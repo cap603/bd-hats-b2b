@@ -263,7 +263,7 @@ export default function GuidePage() {
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 py-4 px-4 md:px-8">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <Link href={`/${lang}`} className="flex items-center gap-4">
-            <img src="/images/brand/junyang-logo.webp" alt="JUNYANG Logo" className="h-12 w-auto object-contain" />
+            <img src="/images/brand/junyang-logo.webp" alt="JUNYANG Logo" className="h-12 w-auto object-contain" loading="lazy" />
             <span className="hidden lg:block text-xl font-black tracking-tighter text-black">JUNYANG</span>
           </Link>
           <nav className="hidden md:flex items-center gap-8 text-sm font-semibold">
@@ -544,7 +544,7 @@ export default function GuidePage() {
       <footer className="bg-gray-950 text-gray-500 py-16 px-4">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-12 items-start">
           <div className="max-w-sm">
-            <img src="/images/brand/junyang-logo.webp" alt="JUNYANG Logo" className="h-16 w-auto object-contain mb-4" />
+            <img src="/images/brand/junyang-logo.webp" alt="JUNYANG Logo" className="h-16 w-auto object-contain mb-4" loading="lazy" />
             <p className="text-sm mt-3 leading-relaxed">Baoding Junyang Import and Export Trade Co., Ltd. — headwear sourcing and quality partner since 2014.</p>
           </div>
           <div className="grid grid-cols-2 gap-12">

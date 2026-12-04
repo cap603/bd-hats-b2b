@@ -62,6 +62,27 @@ export const CONTENT_UPDATED: Record<string, string> = {
   "/es/blog/custom-hat-sweatband-materials-cotton-terry-coolmax": "2026-12-02",
   "/en/blog/us-section-301-tariffs-headwear-lower-landed-duty": "2026-12-04",
   "/es/blog/us-section-301-tariffs-headwear-lower-landed-duty": "2026-12-04",
+  // 2026-12-04 SEO P0 fix batch: meta description lengths (<=155) + about title.
+  "/en/compare/snapback-vs-strapback-vs-buckle": "2026-12-04",
+  "/es/compare/snapback-vs-strapback-vs-buckle": "2026-12-04",
+  "/en/compare/5-panel-vs-6-panel-caps": "2026-12-04",
+  "/es/compare/5-panel-vs-6-panel-caps": "2026-12-04",
+  "/en/pricing": "2026-12-04",
+  "/es/pricing": "2026-12-04",
+  "/en/about": "2026-12-04",
+  "/es/about": "2026-12-04",
+  "/en/compare/cotton-twill-vs-brushed-cotton-vs-canvas": "2026-12-04",
+  "/es/compare/cotton-twill-vs-brushed-cotton-vs-canvas": "2026-12-04",
+  "/en/compare/china-vs-vietnam-vs-bangladesh-hat-sourcing": "2026-12-04",
+  "/es/compare/china-vs-vietnam-vs-bangladesh-hat-sourcing": "2026-12-04",
+  "/en/custom-bucket-hats-manufacturer": "2026-12-04",
+  "/es/custom-bucket-hats-manufacturer": "2026-12-04",
+  "/en/oem-hat-manufacturer": "2026-12-04",
+  "/es/oem-hat-manufacturer": "2026-12-04",
+  "/en/private-label-hat-manufacturer": "2026-12-04",
+  "/es/private-label-hat-manufacturer": "2026-12-04",
+  "/en/guide": "2026-12-04",
+  "/es/guide": "2026-12-04",
 };
 
 const CORE_PAGES: Array<{

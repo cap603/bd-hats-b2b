@@ -220,8 +220,7 @@ export default function CustomHatCostIndexPage() {
             <img
               src="/images/brand/junyang-logo.webp"
               alt="JUNYANG"
-              className="h-10 w-auto object-contain"
-            />
+              className="h-10 w-auto object-contain" loading="lazy" />
             <span className="text-xl font-black tracking-tighter text-black">JUNYANG</span>
           </Link>
           <NavProductsMenu />
@@ -287,8 +286,7 @@ export default function CustomHatCostIndexPage() {
                 <img
                   src="/images/site/factory-barudan-embroidery-line.jpg"
                   alt="Automated Multi-Head Embroidery Line"
-                  className="w-full h-full object-cover"
-                />
+                  className="w-full h-full object-cover" loading="lazy" />
               </div>
               <div className="p-4">
                 <h3 className="font-bold text-sm text-black mb-1">
@@ -305,8 +303,7 @@ export default function CustomHatCostIndexPage() {
                 <img
                   src="/images/site/factory-cap-stitching-sewing.jpg"
                   alt="Precision Visor and Crown Assembly"
-                  className="w-full h-full object-cover"
-                />
+                  className="w-full h-full object-cover" loading="lazy" />
               </div>
               <div className="p-4">
                 <h3 className="font-bold text-sm text-black mb-1">
@@ -323,8 +320,7 @@ export default function CustomHatCostIndexPage() {
                 <img
                   src="/images/site/factory-assembly-workshop-hall.png"
                   alt="Manufacturing & Quality Control Floor"
-                  className="w-full h-full object-cover"
-                />
+                  className="w-full h-full object-cover" loading="lazy" />
               </div>
               <div className="p-4">
                 <h3 className="font-bold text-sm text-black mb-1">

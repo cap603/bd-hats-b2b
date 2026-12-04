@@ -108,10 +108,11 @@ export default function ProductDetail() {
     "name": "Baoding Junyang Import and Export Trade Co., Ltd.",
     "url": "https://bdjunyang.com",
   };
-  // Numeric prices are emitted for products with a published FOB band.
-  // A valid AggregateOffer with lowPrice, highPrice and priceCurrency is required
-  // by Google/Schema.org validator to avoid rich snippet errors.
-  const priceBand = priceRange(hat.price) || { low: "4.50", high: "7.80" };
+  // Numeric prices are emitted only when the product publishes a real FOB band.
+  // Quote-on-request products (non-numeric price) emit NO offers block: their
+  // visible state is "Contact for pricing", so a fabricated low/high band would
+  // mismatch the page content and risk a structured-data manual action.
+  const priceBand = priceRange(hat.price);
   const productSchema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -161,8 +162,7 @@ export default function ProductDetail() {
         <img 
           src="/images/brand/junyang-logo.webp" 
           alt="JUNYANG" 
-          className="h-8 w-auto"
-        />
+          className="h-8 w-auto" loading="lazy" />
         <button 
           onClick={handleWhatsAppClick}
           className="bg-green-500 hover:bg-green-600 text-white px-5 py-2.5 rounded-full text-xs font-bold flex items-center gap-2 shadow-lg shadow-green-500/20 transition"
@@ -211,7 +211,7 @@ export default function ProductDetail() {
           {/* Single product image */}
           <div className="order-2 lg:order-none lg:col-start-2 lg:row-start-1 lg:row-span-2">
             <div className="rounded-[2.5rem] overflow-hidden bg-gray-50 border border-gray-100 shadow-2xl relative group">
-              <img src={hat.img} alt={hat.name} className="w-full h-auto object-cover group-hover:scale-105 transition duration-700" width="960" height="960" />
+              <img src={hat.img} alt={hat.name} className="w-full h-auto object-cover group-hover:scale-105 transition duration-700" width="960" height="960" loading="lazy" />
               <div className="absolute top-6 left-6 flex gap-2">
                  <span className="bg-black/80 backdrop-blur text-white text-[10px] font-black uppercase px-3 py-1.5 rounded-full">{t("topSeller")}</span>
               </div>
@@ -819,8 +819,7 @@ export default function ProductDetail() {
            <img 
               src="/images/brand/junyang-logo.webp" 
               alt="JUNYANG" 
-              className="h-12 w-auto mb-8 opacity-50"
-            />
+              className="h-12 w-auto mb-8 opacity-50" loading="lazy" />
             <p className="text-gray-500 text-xs font-bold uppercase tracking-[0.3em]">
               © 2026 Baoding Junyang Import and Export Trade Co., Ltd.
             </p>

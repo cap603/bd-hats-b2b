@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     },
     description:
       locale === "es"
-        ? "Comparativa de producción de gorras 2026: costos FOB, tiempos de entrega y MOQ real entre China, Vietnam y Bangladés. Guía para compradores B2B, fábrica MOQ 200 uds."
-        : "2026 custom hat sourcing benchmark: FOB cost comparison, production lead times and realistic MOQs across China, Vietnam and Bangladesh. Direct sourcing MOQ 200pcs.",
+        ? "Benchmark 2026 de sourcing de gorras: costes FOB, plazos y MOQ reales entre China, Vietnam y Bangladés. Sourcing directo, MOQ 200 uds."
+        : "2026 hat sourcing benchmark: FOB costs, lead times and realistic MOQs across China, Vietnam and Bangladesh. Direct sourcing, MOQ 200pcs.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",

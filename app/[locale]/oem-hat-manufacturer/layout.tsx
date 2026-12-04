@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
         : "OEM Hat Manufacturing China | Direct Sourcing",
     description:
       locale === "es"
-        ? "Socio OEM/ODM de gorras en China. líneas de bordado multicabezal de precisión, fábricas asociadas seleccionadas. Gorras de béisbol, snapbacks, gorros. MOQ 200uds, muestras en 7 días."
-        : "OEM/ODM hat manufacturing in China. precision multi-head embroidery lines, vetted partner facilities. Custom baseball caps, snapbacks, beanies, MOQ 200pcs, 7-day samples.",
+        ? "Socio OEM/ODM de gorras en China: bordado multicabezal, fábricas asociadas verificadas. Gorras, snapbacks, gorros. MOQ 200 uds, 7 días muestras."
+        : "OEM/ODM hat sourcing in China: precision multi-head embroidery, vetted partner facilities. Caps, snapbacks, beanies. MOQ 200pcs, 7-day samples.",
     alternates: { canonical, languages },
     openGraph: {
       type: "website",

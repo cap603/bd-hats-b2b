@@ -18,8 +18,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     },
     description:
       locale === "es"
-        ? "Guía completa para compradores B2B: cómo elegir una fábrica de gorras, tipos de bordado, negociación de MOQ, control de calidad y logística de envío. Consejos de un socio con 12 años de experiencia."
-        : "Complete guide for B2B buyers: how to choose a custom hat factory, embroidery types explained, MOQ negotiation, quality control, and shipping logistics. Expert advice from a 12-year sourcing partner.",
+        ? "Guía B2B: cómo elegir fabricante de gorras, tipos de bordado, negociación de MOQ, control de calidad y envío. Un socio con 12 años de experiencia."
+        : "B2B guide: choosing a custom hat manufacturer, embroidery types, MOQ negotiation, QC and shipping. Advice from a 12-year sourcing partner.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",

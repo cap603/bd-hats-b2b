@@ -204,8 +204,7 @@ export default function AboutPage() {
             <img
               src="/images/brand/junyang-logo.webp"
               alt="JUNYANG Logo"
-              className="h-12 w-auto object-contain"
-            />
+              className="h-12 w-auto object-contain" loading="lazy" />
             <div className="hidden lg:flex flex-col">
               <span className="text-xl font-black tracking-tighter text-black">JUNYANG</span>
               <span className="text-[8px] text-gray-500 font-bold uppercase tracking-widest leading-none whitespace-nowrap">Headwear Sourcing & Quality Partner</span>
@@ -410,8 +409,7 @@ export default function AboutPage() {
             <img
               src="/images/brand/junyang-logo.webp"
               alt="JUNYANG Logo"
-              className="h-16 w-auto object-contain mb-4"
-            />
+              className="h-16 w-auto object-contain mb-4" loading="lazy" />
             <p className="text-sm mt-3 leading-relaxed">
               {c.footerAbout}
             </p>

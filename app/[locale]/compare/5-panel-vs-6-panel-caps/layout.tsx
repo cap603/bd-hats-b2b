@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     },
     description:
       locale === "es"
-        ? "Comparativa de gorras de 5 y 6 paneles: construcción del frente, superficie para logo, compatibilidad con bordado 3D puff, costo y cuál vende más. Datos de producción, MOQ 200 uds."
-        : "5-panel vs 6-panel caps compared: front panel construction, logo area, 3D puff suitability, cost differences and which style sells better. Production data, MOQ 200 pcs, samples in 7 days.",
+        ? "Gorras de 5 y 6 paneles comparadas: construcción, zona de logo, compatibilidad 3D puff y coste — cuál vende más. MOQ 200 uds, muestras en 7 días."
+        : "5-panel vs 6-panel caps compared: construction, logo area, 3D puff suitability and cost differences — which style sells better. MOQ 200pcs, 7-day samples.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",

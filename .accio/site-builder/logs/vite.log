@@ -1,0 +1,8 @@
+
+--- start 2026-11-26T06:06:08.101Z :: npm run dev -- --host 127.0.0.1 --port 5174 ---
+
+> bd-hats-b2b@0.1.0 dev
+> next dev --host 127.0.0.1 --port 5174
+
+error: unknown option '--host'
+(Did you mean --port?)

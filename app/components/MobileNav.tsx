@@ -110,8 +110,7 @@ export function MobileNav() {
               alt="JUNYANG"
               width="36"
               height="36"
-              className="h-9 w-auto object-contain"
-            />
+              className="h-9 w-auto object-contain" loading="lazy" />
             <div>
               <span className="block font-black text-slate-900 text-sm tracking-tight leading-none">
                 JUNYANG

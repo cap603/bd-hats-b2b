@@ -507,8 +507,7 @@ export default function TopManufacturersPage() {
             <img
               src="/images/brand/junyang-logo.webp"
               alt="JUNYANG"
-              className="h-10 w-auto object-contain"
-            />
+              className="h-10 w-auto object-contain" loading="lazy" />
             <div className="hidden sm:flex flex-col">
               <span className="text-lg font-black tracking-tighter text-black">JUNYANG</span>
               <span className="text-[7.5px] text-gray-500 font-bold uppercase tracking-widest leading-none">
@@ -837,7 +836,7 @@ export default function TopManufacturersPage() {
       <footer className="bg-gray-950 text-gray-500 py-16 px-4 md:px-8">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-12 items-start">
           <div className="max-w-sm">
-            <img src="/images/brand/junyang-logo.webp" alt="JUNYANG" className="h-14 w-auto object-contain mb-4" />
+            <img src="/images/brand/junyang-logo.webp" alt="JUNYANG" className="h-14 w-auto object-contain mb-4" loading="lazy" />
             <p className="text-xs md:text-sm leading-relaxed">
               Baoding Junyang Import and Export Trade Co., Ltd. — 12-year custom hat sourcing and quality partner specializing in high-density embroidery, private label caps, and B2B volume headwear.
             </p>

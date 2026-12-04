@@ -658,8 +658,7 @@ export default function Home() {
               alt="JUNYANG Logo" 
               width="48"
               height="48"
-              className="h-10 md:h-12 w-auto object-contain"
-            />
+              className="h-10 md:h-12 w-auto object-contain" loading="lazy" />
             <div className="hidden lg:flex flex-col">
               <span className="text-xl font-black tracking-tighter text-black">JUNYANG</span>
               <span className="text-[8px] text-gray-500 font-bold uppercase tracking-widest leading-none whitespace-nowrap">{t("subtitle")}</span>
@@ -1318,8 +1317,7 @@ export default function Home() {
               alt="JUNYANG Logo" 
               width="56"
               height="56"
-              className="h-14 w-auto object-contain"
-            />
+              className="h-14 w-auto object-contain" loading="lazy" />
             <p className="text-xs text-gray-400 leading-relaxed">{ft("about")}</p>
             <div className="pt-3 border-t border-gray-900 text-[11px] text-gray-500 space-y-1">
               <p className="font-semibold text-gray-400">{t("factoryDirect")}</p>

@@ -175,8 +175,7 @@ export function ComparisonShell({
             <img
               src="/images/brand/junyang-logo.webp"
               alt="JUNYANG"
-              className="h-12 w-auto object-contain"
-            />
+              className="h-12 w-auto object-contain" loading="lazy" />
             <span className="hidden lg:block text-xl font-black text-black">JUNYANG</span>
           </Link>
           <nav className="hidden md:flex items-center gap-8 text-sm font-semibold">

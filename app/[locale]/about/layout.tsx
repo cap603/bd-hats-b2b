@@ -11,11 +11,11 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title:
       locale === "es"
         ? "Acerca de BD Hats | Sourcing y Calidad en China"
-        : "About BD Hats | Headwear Sourcing & Quality Partner",
+        : "About BD Hats | Sourcing & Quality Partner",
     description:
       locale === "es"
-        ? "Baoding Junyang Import and Export Trade Co., Ltd. — 12 años conectando marcas globales con fábricas especializadas en China. Control de calidad antes del envío desde 2014."
-        : "Baoding Junyang Import and Export Trade Co., Ltd. — 12 years connecting global apparel brands with vetted headwear makers. Pre-shipment QC and direct sourcing since 2014.",
+        ? "Baoding Junyang Import and Export Trade Co., Ltd.: socio de sourcing de gorras desde 2014, red de fábricas verificadas y QC pre-embarque."
+        : "Baoding Junyang Import and Export Trade Co., Ltd. — 12-year headwear sourcing partner: vetted maker network, pre-shipment QC and export hub since 2014.",
     alternates: { canonical, languages },
     openGraph: {
       type: "website",

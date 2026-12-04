@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     },
     description:
       locale === "es"
-        ? "Comparativa de telas de gorras B2B: precios FOB, gramajes GSM, tacto y durabilidad entre sarga, algodón cepillado y canvas. MOQ 200 uds con sourcing directo."
-        : "Cap fabric cost & weight guide: FOB rates, GSM weights, hand feel and durability compared between cotton twill, brushed cotton and canvas. Direct factory MOQ 200pcs.",
+        ? "Guía de telas para gorras: precios FOB, gramajes GSM, tacto y durabilidad de sarga, algodón cepillado y canvas. MOQ 200 uds, sourcing verificado."
+        : "Cap fabric guide: FOB rates, GSM weights, hand feel and durability of cotton twill, brushed cotton and canvas compared. MOQ 200pcs via vetted partners.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",

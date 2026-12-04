@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     },
     description:
       locale === "es"
-        ? "Gorros bucket personalizados, sourcing directo: sarga de algodón, pana, ripstop y reversibles. Bordado, parches e impresión. MOQ 200uds, $3.50-$7.00 FOB, muestras en 7 días."
-        : "Custom bucket hats, direct sourcing: cotton twill, corduroy, ripstop and reversible styles. Embroidery, patches and print. MOQ 200pcs, $3.50-$7.00 FOB, samples in 7 days.",
+        ? "Gorros bucket a medida, sourcing directo: sarga, pana, ripstop y reversibles. Bordado, parches, impresión. MOQ 200 uds, $3.50-$7.00 FOB, 7 días muestras."
+        : "Custom bucket hats, direct sourcing: cotton twill, corduroy, ripstop, reversible. Embroidery, patches, print. MOQ 200pcs, $3.50-$7.00 FOB, 7-day samples.",
     alternates: { canonical, languages },
     openGraph: {
       type: "website",

@@ -141,8 +141,7 @@ export function LandingShell({
             <img
               src="/images/brand/junyang-logo.webp"
               alt="JUNYANG"
-              className="h-12 w-auto object-contain"
-            />
+              className="h-12 w-auto object-contain" loading="lazy" />
             <span className="hidden lg:block text-xl font-black text-black">JUNYANG</span>
           </Link>
           <nav className="hidden md:flex items-center gap-8 text-sm font-semibold">
@@ -433,8 +432,7 @@ export function LandingShell({
             <img
               src="/images/brand/junyang-logo.webp"
               alt="JUNYANG"
-              className="h-16 w-auto object-contain mb-4"
-            />
+              className="h-16 w-auto object-contain mb-4" loading="lazy" />
             <p className="text-sm mt-3 leading-relaxed">
               Baoding Junyang Import and Export Trade Co., Ltd. — headwear sourcing and quality partner since 2014.
             </p>
@@ -520,7 +518,7 @@ export function ProductLinks({
           className="group flex items-center gap-3 p-3 bg-white border border-slate-200 rounded-xl hover:border-slate-300 hover:shadow-md transition"
         >
           <div className="w-12 h-12 rounded-lg bg-slate-50 overflow-hidden shrink-0">
-            <img src={p.img} alt={p.name} className="w-full h-full object-cover" />
+            <img src={p.img} alt={p.name} className="w-full h-full object-cover" loading="lazy" />
           </div>
           <div>
             <h3 className="font-bold text-xs text-slate-900 group-hover:text-slate-600">
