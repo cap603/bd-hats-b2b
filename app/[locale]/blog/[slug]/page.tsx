@@ -22,6 +22,36 @@ import { trackWhatsAppClick } from "../../../lib/tracking";
 
 const WHATSAPP_NUMBER = "8615933930830";
 
+// Renders bare https:// URLs inside article copy as real outbound citations
+// (official tariff / standards sources), keeping the plain-text data model.
+function Linkified({ text }: { text: string }) {
+  const parts = text.split(/(https?:\/\/[^\s]+)/g);
+  return (
+    <>
+      {parts.map((part, i) => {
+        if (!/^https?:\/\//.test(part)) {
+          return <React.Fragment key={i}>{part}</React.Fragment>;
+        }
+        const trailing = part.match(/[.,;:)\]]+$/)?.[0] ?? "";
+        const url = trailing ? part.slice(0, -trailing.length) : part;
+        return (
+          <React.Fragment key={i}>
+            <a
+              href={url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 underline decoration-blue-300 underline-offset-2 hover:decoration-blue-700"
+            >
+              {url.replace(/^https?:\/\//, "")}
+            </a>
+            {trailing}
+          </React.Fragment>
+        );
+      })}
+    </>
+  );
+}
+
 export default function BlogArticlePage({
   params,
 }: {
@@ -257,7 +287,7 @@ export default function BlogArticlePage({
               </h2>
               <div className="space-y-4 text-gray-700 leading-relaxed">
                 {sec.paragraphs.map((p, j) => (
-                  <p key={j}>{p}</p>
+                  <p key={j}><Linkified text={p} /></p>
                 ))}
               </div>
             </section>
@@ -282,7 +312,7 @@ export default function BlogArticlePage({
                     <span className="text-gray-400 group-open:rotate-45 transition-transform text-lg">+</span>
                   </summary>
                   <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed border-t border-gray-200/60 pt-3">
-                    {faq.a}
+                    <Linkified text={faq.a} />
                   </p>
                 </details>
               ))}

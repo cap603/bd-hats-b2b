@@ -62,6 +62,8 @@ export const CONTENT_UPDATED: Record<string, string> = {
   "/es/blog/custom-hat-sweatband-materials-cotton-terry-coolmax": "2026-12-02",
   "/en/blog/us-section-301-tariffs-headwear-lower-landed-duty": "2026-12-04",
   "/es/blog/us-section-301-tariffs-headwear-lower-landed-duty": "2026-12-04",
+  "/en/blog/8-wale-corduroy-caps-18-day-london-streetwear-run": "2026-12-07",
+  "/es/blog/8-wale-corduroy-caps-18-day-london-streetwear-run": "2026-12-07",
   // 2026-12-04 SEO P0 fix batch: meta description lengths (<=155) + about title.
   "/en/compare/snapback-vs-strapback-vs-buckle": "2026-12-04",
   "/es/compare/snapback-vs-strapback-vs-buckle": "2026-12-04",
@@ -128,6 +130,7 @@ const CORE_PAGES: Array<{
   { path: "/blog/acid-wash-caps-zero-needle-marks-sourcing-case", priority: 0.85, freq: "monthly" },
   { path: "/blog/custom-hat-sweatband-materials-cotton-terry-coolmax", priority: 0.85, freq: "monthly" },
   { path: "/blog/us-section-301-tariffs-headwear-lower-landed-duty", priority: 0.85, freq: "monthly" },
+  { path: "/blog/8-wale-corduroy-caps-18-day-london-streetwear-run", priority: 0.85, freq: "monthly" },
   { path: "/resources", priority: 0.9, freq: "weekly" },
   { path: "/resources/hat-sample-approval-guide", priority: 0.85, freq: "monthly" },
   { path: "/resources/vet-hat-manufacturer-checklist", priority: 0.85, freq: "monthly" },
