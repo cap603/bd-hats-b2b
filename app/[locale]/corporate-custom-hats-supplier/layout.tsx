@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     },
     description:
       locale === "es"
-        ? "Gorras corporativas personalizadas, sourcing directo: bordado de logotipo, empaque individual, entregas por fases para eventos. MOQ 200uds, $3.50-$7.00 FOB, muestras en 7 días."
-        : "Corporate custom hats, direct sourcing: logo embroidery, individual packaging and phased deliveries for events. MOQ 200pcs, $3.50-$7.00 FOB, samples in 7 days.",
+        ? "Gorras corporativas personalizadas, sourcing directo: bordado de logotipo, empaque individual y entregas por fases. MOQ 200uds, $3.50-$7.00 FOB."
+        : "Corporate custom hats, direct sourcing: logo embroidery, individual packaging, phased delivery for events. MOQ 200pcs, $3.50-$7.00 FOB, samples in 7 days.",
     alternates: { canonical, languages },
     openGraph: {
       type: "website",

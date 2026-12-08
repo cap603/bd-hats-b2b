@@ -24,7 +24,7 @@ export default function ResourceArticlePage({
     "@context": "https://schema.org",
     "@type": "Article",
     headline: article.title,
-    description: article.metaDesc,
+    description: article.serpDesc ?? article.metaDesc,
     author: { "@type": "Organization", "name": "Baoding Junyang Import and Export Trade Co., Ltd." },
     publisher: {
       "@type": "Organization",

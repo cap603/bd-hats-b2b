@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     description:
       locale === "es"
         ? "Especificaciones de tamaño y ubicación de logos en gorras. Medidas máximas para frontales, laterales y cierres en gorras trucker, 5 paneles y beanies."
-        : "Official custom hat logo sizing and placement specs. Maximum height and width for front panels, side embroidery, and back straps across 5-panel, trucker, and beanies.",
+        : "Custom hat logo size and placement specs: max height and width for front panels, side embroidery and back straps on 5-panel caps, truckers, beanies.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       description:
         locale === "es"
           ? "Especificaciones de tamaño y ubicación de logos en gorras. Medidas máximas para frontales, laterales y cierres en gorras trucker, 5 paneles y beanies."
-          : "Official custom hat logo sizing and placement specs. Maximum height and width for front panels, side embroidery, and back straps across 5-panel, trucker, and beanies.",
+          : "Custom hat logo size and placement specs: max height and width for front panels, side embroidery and back straps on 5-panel caps, truckers, beanies.",
     },
   };
 }

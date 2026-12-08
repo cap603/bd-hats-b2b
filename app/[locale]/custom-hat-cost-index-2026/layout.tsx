@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
         : "Custom Hat Cost Index 2026 | B2B Sourcing Guide",
     description:
       locale === "es"
-        ? "Índice de costes de fabricación de gorras personalizadas 2026. Desglose FOB real de fábrica en algodón, pana y tejidos técnicos. Escalado por volumen y MOQ 200."
+        ? "Índice de costes 2026 de fabricación de gorras personalizadas: desglose FOB en algodón, pana y tejidos técnicos. Escalado por volumen, MOQ 200."
         : "2026 custom hat manufacturing cost index. Real factory FOB breakdowns across cotton, corduroy, and tech fabrics. Volume tiers, MOQ 200, and lead times.",
     alternates: { canonical, languages },
     openGraph: {

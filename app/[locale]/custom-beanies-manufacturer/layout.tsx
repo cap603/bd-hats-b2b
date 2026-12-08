@@ -10,11 +10,11 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   return {
     title:
       locale === "es"
-        ? "Gorros de Punto Personalizados | Beanies al por Mayor"
+        ? "Gorros y Beanies Personalizados al por Mayor"
         : "Custom Beanies | Wholesale Knit Hats China",
     description:
       locale === "es"
-        ? "Gorros de punto personalizados, sourcing directo: cuff, con pompón, jacquard y parches. Lana y acrílico. MOQ 200uds, $1.90-$3.90 FOB, muestras rápidas en 7 días."
+        ? "Gorros de punto personalizados, sourcing directo: cuff, pompón, jacquard y parches. Lana y acrílico. MOQ 200uds, $1.90-$3.90 FOB, muestras en 7 días."
         : "Custom knit beanies, direct sourcing: cuffed, pom-pom, jacquard & patch styles. Wool & acrylic blends, MOQ 200pcs, $1.90-$3.90 FOB, 7-day fast samples.",
     alternates: { canonical, languages },
     openGraph: {

@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
         : "Custom Trucker Hats Wholesale | Direct Sourcing",
     description:
       locale === "es"
-        ? "Gorras trucker personalizadas con sourcing directo en China. Frente de espuma y malla, bordado 3D, MOQ 200uds, $3.50-$6.50 FOB, muestras en 7 días y cotización en 2h."
-        : "Custom trucker hats, direct sourcing from China. Foam front & mesh back, 3D embroidery & print, MOQ 200pcs, $3.50-$6.50 FOB, 7-day samples, written quote in 2h.",
+        ? "Gorras trucker personalizadas, sourcing directo en China: frente de espuma y malla, bordado 3D. MOQ 200uds, $3.50-$6.50 FOB, muestras en 7 días."
+        : "Custom trucker hats, direct sourcing from China: foam front & mesh back, 3D embroidery & print. MOQ 200pcs, $3.50-$6.50 FOB, 7-day samples.",
     alternates: { canonical, languages },
     openGraph: {
       type: "website",

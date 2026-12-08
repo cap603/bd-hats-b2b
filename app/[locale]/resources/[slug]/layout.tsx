@@ -37,14 +37,14 @@ export async function generateMetadata({
     title: {
       absolute: `${shortTitle} | BD Hats`,
     },
-    description: article.metaDesc,
+    description: article.serpDesc ?? article.metaDesc,
     alternates: { canonical, languages },
     openGraph: {
       type: "article",
       url: canonical,
       siteName: "BD Hats",
       title: `${article.title} | BD Hats`,
-      description: article.metaDesc,
+      description: article.serpDesc ?? article.metaDesc,
       publishedTime: article.published,
       modifiedTime: article.updated,
     },

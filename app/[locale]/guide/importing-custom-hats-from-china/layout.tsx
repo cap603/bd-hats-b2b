@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     },
     description:
       locale === "es"
-        ? "Guía B2B para importar gorras desde China: aranceles aduaneros (HS 6505.00), tiempos de transporte marítimo y aéreo, términos FOB vs DDP y control de calidad."
-        : "Complete guide for importing custom caps and headwear from China. US tariffs (HS Code 6505.00), ocean vs air transit times, FOB vs DDP terms, and QC audit SOP.",
+        ? "Guía B2B para importar gorras desde China: aranceles (HS 6505.00), transporte marítimo y aéreo, términos FOB vs DDP y control de calidad."
+        : "Import custom caps and headwear from China: US tariff notes on HS code 6505.00, ocean vs air transit, FOB vs DDP terms, and a QC audit SOP.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",
@@ -28,8 +28,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
           : "Importing Custom Hats from China: Tariffs & Logistics Guide",
       description:
         locale === "es"
-          ? "Guía B2B para importar gorras desde China: aranceles aduaneros (HS 6505.00), tiempos de transporte marítimo y aéreo, términos FOB vs DDP y control de calidad."
-          : "Complete guide for importing custom caps and headwear from China. US tariffs (HS Code 6505.00), ocean vs air transit times, FOB vs DDP terms, and QC audit SOP.",
+          ? "Guía B2B para importar gorras desde China: aranceles (HS 6505.00), transporte marítimo y aéreo, términos FOB vs DDP y control de calidad."
+          : "Import custom caps and headwear from China: US tariff notes on HS code 6505.00, ocean vs air transit, FOB vs DDP terms, and a QC audit SOP.",
     },
   };
 }

@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   return {
     title:
       locale === "es"
-        ? "Gorras Snapback al por Mayor | Snapbacks Personalizados"
+        ? "Gorras Snapback Personalizadas al por Mayor"
         : "Wholesale Snapback Hats | Custom Programs",
     description:
       locale === "es"

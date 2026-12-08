@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
         : "Custom Hat Fabrics & Materials Guide",
     description:
       locale === "es"
-        ? "Guía completa de materiales para gorras personalizadas: sarga de algodón, algodón cepillado, lana, poliéster, nailon, lona. Conoce los tipos de cierre (snapback, hebilla, velcro, ajuste fijo) y la construcción de paneles para tu pedido al por mayor."
-        : "Complete guide to custom hat materials: cotton twill, brushed cotton, wool, polyester, nylon, canvas. Learn closure types (snapback, buckle, velcro, fitted) and panel construction for your wholesale cap order.",
+        ? "Materiales para gorras personalizadas: sarga de algodón, algodón cepillado, lana, poliéster, nailon y lona. Cierres, gramaje y construcción de paneles."
+        : "Custom hat materials compared: cotton twill, brushed cotton, wool, polyester, nylon and canvas, with GSM ranges, closures and panel construction.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",

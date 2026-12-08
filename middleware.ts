@@ -93,6 +93,27 @@ export function middleware(request: NextRequest) {
   }
 
 
+  // Duplicate article URLs retired (2026-12-08): the same 11 articles were built
+  // at BOTH /blog/<slug> and /resources/<slug>, each returning 200 with a
+  // self-referencing canonical pointing at itself (conflicting canonicals, no
+  // cross-canonicalisation). Evidence: live GET probe on 2026-12-08 —
+  // /en/blog/vet-hat-manufacturer-checklist and /en/resources/vet-hat-manufacturer-checklist
+  // both 200 with byte-identical title/description, plus 10 such pairs were being
+  // submitted together inside sitemap-en.xml / sitemap-es.xml. GSC already shows
+  // the split: /en/blog/vet-hat-manufacturer-checklist pos 6 vs /en/resources/... pos 16.
+  // /blog wins (31 impressions vs 10, better average positions). The /resources hub
+  // itself is untouched — only its article children redirect.
+  // Declared before locale consolidation so de/fr/ja/pt/it copies redirect in a
+  // single hop instead of chaining through /en/resources (same pattern as the
+  // tech-pack rule above).
+  const resourceArticle = pathWithoutLocale.match(/^\/resources\/([^/]+)\/?$/);
+  if (resourceArticle) {
+    const retiredLocale = ["de", "fr", "ja", "pt", "it"].includes(effectiveLocale);
+    const url = request.nextUrl.clone();
+    url.pathname = `/${retiredLocale ? "en" : effectiveLocale}/blog/${resourceArticle[1]}`;
+    return NextResponse.redirect(url, 301);
+  }
+
   if (!hasLocale) {
     // Redirect to default locale (301 Permanent Redirect for SEO equity)
     const url = request.nextUrl.clone();

@@ -8,6 +8,14 @@ export interface ResourceArticle {
   subtitle: string;
   heroBadge: string;
   metaDesc: string;
+  /**
+   * SERP-only description (meta / og:description). Optional.
+   * `metaDesc` doubles as the visible card text on /[locale]/blog (see
+   * blog/page.tsx: `{art.subtitle || art.metaDesc}`), so when a summary needs to
+   * fit the 155-char search-snippet budget without changing on-page copy, put the
+   * shortened form here and metadata falls back to metaDesc when it is absent.
+   */
+  serpDesc?: string;
   takeawaysTitle: string;
   takeaways: string[];
   tableTitle: string;
@@ -42,6 +50,8 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         "How professional headwear brands review, measure, and approve custom cap samples before authorizing bulk production. Step-by-step checklist from stitch-out density to crown symmetry.",
       metaDesc:
         "Complete step-by-step custom hat sample approval guide: vector digitizing review, Barudan stitch-outs, 7-day physical prototype sign-off, and sample fee credit policies.",
+      serpDesc:
+        "Custom hat sample approval, step by step: vector digitizing review, Barudan stitch-outs, 7-day prototype sign-off, and sample fee credit policies.",
       takeawaysTitle: "Key Sampling Checkpoints",
       takeaways: [
         "Never approve bulk fabric cutting from 3D digital renders alone; physical tactile inspection is required.",
@@ -113,6 +123,8 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         "Cut through trading company markups and supply chain scams. A comprehensive factory verification framework based on auditing equipment, social compliance, and quality control infrastructure.",
       metaDesc:
         "10-point checklist for vetting custom hat manufacturers in China: SGS/BSCI audits, Barudan machinery verification, metal detection, and escrow payment safeguards.",
+      serpDesc:
+        "10-point checklist to vet custom hat manufacturers in China: SGS/BSCI audits, Barudan machinery checks, metal detection, and escrow payment safeguards.",
       takeawaysTitle: "Core Factory Audit Filters",
       takeaways: [
         "Distinguish genuine direct manufacturers from trading agents who add 30–50% markups without QC control.",
@@ -186,6 +198,8 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         "Understanding factory minimum order quantities, fabric mill dyeing minimums, and how emerging streetwear brands can start with 1–5 samples before scaling to bulk production.",
       metaDesc:
         "Demystifying custom hat MOQs: why 200 pcs is the factory threshold in China, how to run 1–5 prototype samples, and volume discount economics from $3.50 FOB.",
+      serpDesc:
+        "Custom hat MOQs explained: why 200 pcs is the China factory threshold, how to run 1–5 prototype samples, and volume discount economics from $3.50 FOB.",
       takeawaysTitle: "MOQ Economics at a Glance",
       takeaways: [
         "A 200-piece MOQ balances computer embroidery setup, fabric roll yields, and assembly line balancing.",
@@ -329,6 +343,8 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         "Protect your manufacturing capital when sourcing headwear overseas. How payment escrow, third-party quality inspections, and milestone contracts prevent supplier fraud.",
       metaDesc:
         "Guide to safe custom hat sourcing from China: using Alibaba Trade Assurance escrow, T/T milestone contracts, factory inspection protocols, and red flags to avoid.",
+      serpDesc:
+        "Safe custom hat sourcing from China: Alibaba Trade Assurance escrow, T/T milestone contracts, factory inspection protocols, and red flags to avoid.",
       takeawaysTitle: "Key Payment Safeguards",
       takeaways: [
         "Never send 100% upfront wire transfers to unverified personal bank accounts.",
@@ -944,6 +960,8 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         "Cómo las marcas profesionales de sombrerería revisan, miden y aprueban muestras de gorras personalizadas antes de autorizar la producción en masa. Lista de control paso a paso.",
       metaDesc:
         "Guía completa de aprobación de muestras de gorras: revisión de digitalizado vectorial, pruebas Barudan, validación en 7 días y políticas de abono de muestra.",
+      serpDesc:
+        "Guía de aprobación de muestras de gorras: digitalizado vectorial, pruebas Barudan, validación en 7 días y políticas de abono de muestra.",
       takeawaysTitle: "Puntos Clave del Muestreo",
       takeaways: [
         "Nunca autorice el corte de tela en volumen basándose únicamente en simulaciones digitales 3D.",
@@ -1088,6 +1106,8 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         "Comprenda los pedidos mínimos de fábrica, los tintes textiles y cómo las marcas pueden comenzar con muestras de 1 a 5 piezas antes de pasar a volumen.",
       metaDesc:
         "Guía de MOQ en gorras personalizadas: por qué 200 unidades es el umbral de fábrica en China, muestras de 1 a 5 unidades y economía de escala desde $3.50 FOB.",
+      serpDesc:
+        "Guía de MOQ en gorras: por qué 200 unidades es el umbral de fábrica en China, muestras de 1 a 5 unidades y economía de escala desde $3.50 FOB.",
       takeawaysTitle: "El MOQ en Síntesis",
       takeaways: [
         "Un MOQ de 200 piezas equilibra la preparación de máquinas de bordado, el rendimiento de tela y el ensamblaje en cadena.",
