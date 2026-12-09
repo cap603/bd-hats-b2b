@@ -9,12 +9,12 @@ const CONTENT = {
   en: {
     hero: {
       crumb: "Custom Beanies",
-      badge: "⚡ Q4 Urgent Winter Drops · Knitwear Program",
+      badge: "Winter Knitwear Drops · Direct Sourcing",
       title: "Custom",
       accent: "Beanies",
       subtitle:
-        "Cuffed, fisherman, satin-lined and custom jacquard knit beanies — yarn gauge, stretch and rib depth built to your design, with direct wholesale pricing from $1.90.",
-      pills: ["MOQ 200 Pcs", "From $1.90 FOB", "7-Day Samples", "15-Day Fast Turnaround", "Wool, Acrylic & Satin Lined"],
+        "Cuffed, fisherman, satin-lined and custom jacquard knit beanies — yarn gauge, stretch and rib depth built to your design, straight from vetted partner knitting lines.",
+      pills: ["MOQ 200 Pcs", "100% Soft Acrylic & Ribbed", "7-Day Physical Samples", "Trade Assurance Supported"],
     },
     silhouettesTitle: "Core Winter Knit Silhouettes for Brand Drops",
     silhouettesSub:
@@ -93,14 +93,14 @@ const CONTENT = {
     ],
     compareNote:
       "Want both a knitted graphic and an embroidery hit? Choose jacquard for the pattern plus a woven patch — we quote the combination as one unified SKU.",
-    pricingTitle: "Wholesale Pricing, MOQ & Turnaround",
+    pricingTitle: "Production Terms & Quality Assurance",
     pricing: [
-      { value: "From $1.90", label: "Per unit, FOB wholesale" },
       { value: "200 Pcs", label: "MOQ per style / colour" },
-      { value: "7 / 15 Days", label: "Sample / bulk production" },
+      { value: "7 / 15-20 Days", label: "Sample / bulk production" },
+      { value: "Key Milestones", label: "HD photo & video logs" },
     ],
     pricingNote:
-      "Simple acrylic beanies start around $1.90–$3.20; premium styles with satin lining or specialty wash sit around $3.20–$3.90. Stock yarn cards contain 60+ Pantone shades with zero dyeing delay.",
+      "Every quotation is itemised and delivered within 2 hours. Physical pre-production samples are dispatched in 7 days, and your sample fee is 100% credited against bulk orders of 500+ pieces. Stock yarn cards contain 60+ Pantone shades with zero dyeing delay.",
     productsTitle: "Our Beanie Range & Stock Styles",
     productsNote: "MOQ 200 pcs · direct sourcing",
     products: [
@@ -138,10 +138,10 @@ const CONTENT = {
     companionTitle: "Companion Caps for a Two-Season Line",
     companionProducts: [
       {
-        href: "/product/outdoor-performance-5-panel-cap",
-        name: "Outdoor Performance 5 Panel Cap",
-        img: "/images/products/outdoor-performance-5-panel-cap.webp",
-        note: "Winter-to-summer outdoor programs",
+        href: "/product/heavyweight-cotton-a-frame-5-panel-cap",
+        name: "Heavyweight Cotton A-Frame 5-Panel Cap",
+        img: "/images/products/heavyweight-cotton-a-frame-5-panel-cap.webp",
+        note: "Streetwear A-frame for two-season drops",
       },
       {
         href: "/product/vintage-acid-wash-6-panel-dad-hat",
@@ -178,12 +178,12 @@ const CONTENT = {
   es: {
     hero: {
       crumb: "Gorros de Punto",
-      badge: "⚡ Colecciones Urgentes T4 · Programas de Punto",
+      badge: "Colecciones de Invierno · Sourcing Directo",
       title: "Gorros de Punto",
       accent: "Personalizados",
       subtitle:
-        "Gorros con doblez, estilo pescador, con forro de satén y jacquard personalizado: galga de tejido, elasticidad y profundidad de doblez según diseño, desde $1.90 FOB, sourcing directo.",
-      pills: ["MOQ 200 uds", "Desde $1.90 FOB", "Muestras en 7 días", "Producción en 15 días", "Lana, acrílico y forro de satén"],
+        "Gorros con doblez, estilo pescador, con forro de satén y jacquard: galga de tejido, elasticidad y profundidad de doblez según diseño, confeccionados con líneas asociadas verificadas.",
+      pills: ["MOQ 200 pcs", "100% Acrílico suave y canalé", "Muestras en 7 días", "Trade Assurance"],
     },
     silhouettesTitle: "Siluetas Esenciales de Gorros para Colecciones de Invierno",
     silhouettesSub:
@@ -262,14 +262,14 @@ const CONTENT = {
     ],
     compareNote:
       "¿Quieres un gráfico tejido y también un bordado? Elige jacquard para el diseño y añade un parche tejido: cotizamos la combinación como un solo SKU.",
-    pricingTitle: "Precio por Mayor, MOQ y Plazo de Entrega",
+    pricingTitle: "Condiciones de Producción y Control de Calidad",
     pricing: [
-      { value: "Desde $1.90", label: "Por unidad, FOB al por mayor" },
-      { value: "200 uds", label: "MOQ por estilo / color" },
-      { value: "7 / 15 días", label: "Muestra / producción en masa" },
+      { value: "200 Pcs", label: "MOQ por modelo / color" },
+      { value: "7 / 15-20 Días", label: "Muestra / producción en masa" },
+      { value: "Hitos Clave", label: "Registro foto y vídeo HD" },
     ],
     pricingNote:
-      "Los gorros sencillos de acrílico arrancan en $1.90–$3.20; los modelos con forro de satén o acabados especiales rondan $3.20–$3.90. Disponemos de más de 60 colores Pantone en stock permanente sin esperas de tintura.",
+      "Cotización formal por escrito y desglosada en menos de 2 horas. Muestras físicas en 7 días con reembolso al 100% en pedidos de 500+ piezas. Disponemos de más de 60 colores Pantone en stock permanente sin esperas de tintura.",
     productsTitle: "Nuestra línea de gorros y estilos en stock",
     productsNote: "MOQ 200 uds · sourcing directo",
     products: [
@@ -307,10 +307,10 @@ const CONTENT = {
     companionTitle: "Gorras complementarias para colecciones bi-temporada",
     companionProducts: [
       {
-        href: "/product/outdoor-performance-5-panel-cap",
-        name: "Outdoor Performance 5 Panel Cap",
-        img: "/images/products/outdoor-performance-5-panel-cap.webp",
-        note: "Colecciones outdoor de invierno a verano",
+        href: "/product/heavyweight-cotton-a-frame-5-panel-cap",
+        name: "Gorra A-Frame 5 Paneles de Algodón Pesado",
+        img: "/images/products/heavyweight-cotton-a-frame-5-panel-cap.webp",
+        note: "A-frame streetwear para colecciones bi-temporada",
       },
       {
         href: "/product/vintage-acid-wash-6-panel-dad-hat",
@@ -353,13 +353,13 @@ export default function BeaniesPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Custom Beanies — Wholesale Knit Hats China",
+    headline: "Custom Beanies — Manufacturer & Sourcing Partner",
     description:
-      "Custom knit beanies: cuffed, pom-pom, jacquard and patch styles in wool blends or acrylic. MOQ 200pcs, 7-day samples.",
+      "Custom knit beanies: cuffed, pom-pom, jacquard and patch styles in soft acrylic or wool blends. MOQ 200pcs, 7-day samples, Trade Assurance supported.",
     author: { "@type": "Organization", name: "Baoding Junyang Import and Export Trade Co., Ltd." },
     publisher: { "@type": "Organization", name: "Baoding Junyang Import and Export Trade Co., Ltd." },
     datePublished: "2026-09-10",
-    dateModified: "2026-10-08",
+    dateModified: "2026-12-07",
     mainEntityOfPage: "https://bdjunyang.com/custom-beanies-manufacturer",
   };
 
@@ -415,7 +415,7 @@ export default function BeaniesPage() {
                     <span className="text-[10px] font-black uppercase tracking-wider text-slate-900 bg-slate-100 px-2 py-0.5 rounded">
                       {s.tag}
                     </span>
-                    <span className="text-[10px] font-bold text-emerald-600">From $1.90</span>
+                    <span className="text-[10px] font-bold text-emerald-600">MOQ 200 Pcs</span>
                   </div>
 
                   <h3 className="font-black text-base text-slate-900 mb-2 leading-snug">

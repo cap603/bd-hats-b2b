@@ -11,25 +11,25 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorras de 5 Paneles Personalizadas | BD Hats"
-          : "Custom 5-Panel Caps & Wholesale | BD Hats",
+          ? "Gorras de 5 Paneles A-Frame Personalizadas | Fabricante y Sourcing | BD Hats"
+          : "Custom 5-Panel A-Frame Caps Manufacturer & Sourcing Partner | BD Hats",
     },
     description:
       locale === "es"
-        ? "Gorras de 5 paneles, sourcing directo: A-frame y camper, bordado 3D puff, 30+ colores. MOQ 200uds, $3.50-$7.00 FOB, muestras en 7 días."
-        : "Custom 5-panel caps, direct sourcing: A-frame & camper, 3D puff embroidery, 30+ colors. MOQ 200pcs, $3.50-$7.00 FOB, 7-day samples, quote in 2h.",
+        ? "Gorras de 5 paneles A-frame sin costura frontal para bordado 3D puff. 50+ colores, MOQ 200 uds, muestras en 7 días, cotización en 2h. Trade Assurance."
+        : "Direct partner production for custom 5-panel A-frame caps. Seam-free front canvas for 3D puff embroidery. MOQ 200 pcs, 7-day samples, 2h quote, Trade Assurance.",
     alternates: { canonical, languages },
     openGraph: {
       type: "website",
       url: canonical,
       title:
         locale === "es"
-          ? "Gorras de 5 Paneles al por Mayor — Sourcing Directo | BD Hats"
-          : "Custom 5-Panel Caps Wholesale — Direct Sourcing | BD Hats",
+          ? "Gorras de 5 Paneles A-Frame al por Mayor — Sourcing Directo | BD Hats"
+          : "Custom 5-Panel A-Frame Caps Wholesale — Direct Sourcing | BD Hats",
       description:
         locale === "es"
-          ? "A-frame y camper de 5 paneles con bordado 3D puff. Panel frontal amplio para logotipos grandes. MOQ 200uds."
-          : "A-frame and camper 5-panels with 3D puff embroidery. Wide front panel for bold logos. MOQ 200pcs.",
+          ? "A-frame de 5 paneles con frente sin costura para bordado 3D puff. MOQ 200 uds, muestras en 7 días, garantía comercial Trade Assurance."
+          : "Structured 5-panel A-frames with seam-free front panel for 3D puff embroidery. MOQ 200 pcs, 7-day samples, Trade Assurance supported.",
     },
   };
 }

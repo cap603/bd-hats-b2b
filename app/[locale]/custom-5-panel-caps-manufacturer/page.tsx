@@ -6,63 +6,62 @@ import { useLang } from "../../lib/i18n";
 const CONTENT = {
   en: {
     hero: {
-      crumb: "Custom 5-Panel Caps",
-      badge: "5-Panel · A-Frame · Camper",
-      title: "Custom",
-      accent: "5-Panel Caps",
+      crumb: "Custom 5-Panel A-Frame Caps",
+      badge: "5-Panel · A-Frame Baseball Caps",
+      title: "Custom 5-Panel",
+      accent: "A-Frame Caps",
       subtitle:
-        "Seam-free front panels built for oversized 3D puff logos — A-frame and camper profiles, made to your reference cap.",
-      pills: ["MOQ 200 Pcs", "From $3.50 FOB", "Seam-Free Front", "50+ Colors"],
+        "Seam-free front panels built for oversized 3D puff embroidery and structured streetwear silhouettes — A-frame profiles, crafted with vetted partner production lines.",
+      pills: ["MOQ 200 Pcs", "Seam-Free Front Canvas", "7-Day Physical Samples", "Trade Assurance Supported"],
     },
-    featuresTitle: "Built Around the Front Panel",
+    featuresTitle: "Built Around the Unbroken Front Panel",
     featuresIntro:
-      "Every design decision on a 5-panel serves one goal: giving your logo the biggest, cleanest surface possible. Here is how it is built.",
+      "Every design decision on a 5-panel A-frame serves one goal: giving your branding the cleanest, uninterrupted surface possible without a center seam split.",
     features: [
       {
         title: "One Unbroken Front Panel",
-        desc: "A 5-panel cap has no centre seam across the front, which gives a single flat canvas for your logo. There is no seam tape cutting through artwork, so large 3D puff logos stay perfectly symmetrical — the main reason streetwear brands choose 5-panels over 6-panels.",
+        desc: "A 5-panel cap has no centre seam across the front, providing an uninterrupted canvas for your logo. There is no seam tape cutting through artwork, so large 3D puff logos stay perfectly symmetrical and flat.",
       },
       {
-        title: "A-Frame & Camper Profiles",
-        desc: "We offer both the A-frame (mid to high profile, flat brim) and the camper / runner style (lower profile, shorter brim). Profile height, brim length and crown depth are all adjustable to your reference sample.",
+        title: "A-Frame Crown Architecture",
+        desc: "Structured with reinforced buckram backing for a high, tapered crown. Retains its sharp streetwear silhouette on the shelf and throughout extended wear, available with curved or flat visor.",
       },
       {
         title: "The Ideal 3D Puff Canvas",
-        desc: "High-density foam underlay plus a seam-free panel means embroidery can reach 4-6 mm of relief without distortion. We digitise your logo specifically for the curve of the front panel, not as a flat transfer.",
+        desc: "High-density foam underlay plus a seam-free panel allows embroidery to reach 4-6mm of relief without thread distortion. We digitise your logo specifically for the curve of the front panel.",
       },
       {
         title: "Fabric Options",
-        desc: "108*56 heavy cotton twill, brushed cotton, ripstop nylon, corduroy, canvas and cotton-nylon blends. Contrast crowns, contrast visors and piping are all standard options. Over 50 colors held in stock.",
+        desc: "108*56 heavy cotton twill, brushed cotton, durable acrylic, and canvas. Contrast crowns, contrast visors, and top-stitching are standard options. Over 50 stock colors held for fast sampling.",
       },
       {
         title: "Closures & Hardware",
-        desc: "Plastic snapback, metal snapback, self-fabric strap with brass slide, plastic buckle, or elastic flexfit. Eyelets can be embroidered, laser-cut or metal-riveted depending on the look you want.",
+        desc: "Color-matched plastic snapback, metal buckle with tuck-in grommet, or matching self-fabric strap with antique brass slide. Custom laser engraving on buckles is available.",
       },
       {
-        title: "Low MOQ for a Structured Cap",
-        desc: "MOQ is 200 pieces per style and color — the same as our 6-panels and dad hats. That lets you run several colorways in one order instead of committing your whole budget to a single SKU.",
+        title: "Low MOQ & Sample Credit",
+        desc: "MOQ is 200 pieces per style and color (split across up to 2 colorways). Sample fee is 100% credited against your bulk order of 500+ pieces.",
       },
     ],
-    compareTitle: "5-Panel or 6-Panel?",
-    compareCols: ["Aspect", "5-Panel", "6-Panel"],
+    compareTitle: "Choosing the Right Silhouette & Construction",
+    compareCols: ["Silhouette", "Front Structure", "Visor Profile", "Typical Material", "Primary Use Case"],
     compare: [
-      { aspect: "Front panel", five: "Single panel, no centre seam", six: "Two front panels with centre seam" },
-      { aspect: "Logo canvas", five: "Widest — ideal for large 3D puff", six: "Split by seam, better for narrow logos" },
-      { aspect: "Shape", five: "Flatter, more angular A-frame", six: "Rounder, taller traditional crown" },
-      { aspect: "Typical use", five: "Streetwear, camp caps, branded drops", six: "Sports, corporate, classic retail" },
-      { aspect: "MOQ", five: "200 pcs", six: "200 pcs" },
+      { style: "5-Panel A-Frame (This Page)", shape: "Structured A-frame, seam-free front", brim: "Curved or Flat", fabric: "Heavy Cotton Twill / Acrylic", fit: "Streetwear, bold 3D puff logos, branded drops" },
+      { style: "Dad Hat", shape: "Unstructured soft crown (collapses flat)", brim: "Curved (approx. 7cm)", fabric: "100% Washed Cotton Twill", fit: "Casual, vintage, relaxed lifestyle" },
+      { style: "Snapback", shape: "Rigid structured tall crown", brim: "Flat square visor", fabric: "100% Cotton or Acrylic (No wool)", fit: "Athletic teams, classic snapback drops" },
+      { style: "Trucker Cap", shape: "Structured foam front or cotton front", brim: "Curved visor", fabric: "Cotton Front or Foam Front + Polyester Mesh", fit: "Outdoor, promo, beverage, lifestyle" },
     ],
     compareNote:
-      "Still deciding? Send us your logo file — we will tell you honestly which construction will reproduce it better, and quote both so you can compare.",
-    pricingTitle: "Pricing & Production",
+      "Still deciding on the right construction? Send us your logo or reference cap — our engineering sales team will quote both options within 2 working hours.",
+    pricingTitle: "Production Terms & Quality Assurance",
     stats: [
-      { value: "$3.50 – $7.00", label: "Per unit, FOB" },
-      { value: "7 / 15-20 Days", label: "Sample / bulk" },
-      { value: "In-House", label: "QC team" },
+      { value: "200 Pcs", label: "MOQ per style / color" },
+      { value: "7 / 15-20 Days", label: "Sample / bulk production" },
+      { value: "Key Milestones", label: "HD photo & video logs" },
     ],
     pricingNote:
-      "A plain 5-panel in cotton twill sits at the low end of the range. Adding heavy 3D puff embroidery, contrast panels, custom lining and retail packaging moves it toward the top. Digitising, thread colour matching and one round of sample revisions are included.",
-    stylesTitle: "5-Panel Styles From Our Catalog",
+      "Every quotation is itemised and delivered within 2 hours. Physical pre-production samples are dispatched in 7 days, and your sample fee is 100% credited against bulk orders of 500+ pieces. Multi-color programs split evenly across up to 2 colorways without surcharges.",
+    stylesTitle: "5-Panel A-Frame Styles From Our Catalog",
     products: [
       {
         href: "/product/custom-3d-embroidered-5-panel-gorras",
@@ -71,78 +70,77 @@ const CONTENT = {
         note: "Best seller, 108*56 cotton twill",
       },
       {
-        href: "/product/outdoor-performance-5-panel-cap",
-        name: "Outdoor Performance 5 Panel Cap",
-        img: "/images/products/outdoor-performance-5-panel-cap.webp",
-        note: "Lightweight, moisture-wicking",
-      },
-      {
         href: "/product/two-tone-3d-embroidery-a-frame-cap",
         name: "Two-Tone 3D Embroidery A-Frame Cap",
         img: "/images/products/two-tone-3d-embroidery-a-frame-cap.webp",
         note: "Contrast visor, structured A-frame",
       },
+      {
+        href: "/product/heavyweight-cotton-a-frame-5-panel-cap",
+        name: "Heavyweight Cotton A-Frame 5-Panel Cap",
+        img: "/images/products/heavyweight-cotton-a-frame-5-panel-cap.webp",
+        note: "Heavyweight cotton twill, premium A-frame",
+      },
     ],
   },
   es: {
     hero: {
-      crumb: "Gorras de 5 Paneles Personalizadas",
-      badge: "5 paneles · A-frame · camper",
-      title: "Gorras de",
-      accent: "5 Paneles Personalizadas",
+      crumb: "Gorras 5 Paneles A-Frame",
+      badge: "5 paneles · Gorras A-frame",
+      title: "Gorras de 5 Paneles",
+      accent: "A-Frame Personalizadas",
       subtitle:
-        "Paneles frontales sin costura, diseñados para logos 3D puff de gran tamaño: perfiles A-frame y camper, hechos según tu gorra de referencia.",
-      pills: ["MOQ 200 pcs", "Desde $3.50 FOB", "Frente sin costura", "50+ colores"],
+        "Paneles frontales sin costura diseñados para bordados 3D puff de gran formato y siluetas streetwear estructuradas — confeccionadas con líneas de producción asociadas verificadas.",
+      pills: ["MOQ 200 pcs", "Frente sin costura", "Muestras en 7 días", "Trade Assurance"],
     },
-    featuresTitle: "Diseñada en torno al panel frontal",
+    featuresTitle: "Diseñada en torno al panel frontal sin cortes",
     featuresIntro:
-      "Cada decisión de diseño en un 5 paneles sirve a un objetivo: darle a tu logo la superficie más grande y limpia posible. Así es como la construimos.",
+      "Cada detalle en una gorra 5 paneles A-frame busca darle a tu marca una superficie limpia y continua, sin costura central que divida tu logotipo.",
     features: [
       {
-        title: "Un panel frontal sin cortes",
-        desc: "Una gorra de 5 paneles no tiene costura central en el frente, lo que deja un lienzo plano y único para tu logo. No hay cinta de costura que atraviese el diseño, así que los logos 3D puff de gran tamaño se mantienen perfectamente simétricos: la principal razón por la que las marcas de streetwear eligen 5 paneles en lugar de 6.",
+        title: "Un panel frontal continuo sin cortes",
+        desc: "No tiene costura central frontal, ofreciendo un lienzo continuo para tu logo. No hay cinta de costura que corte el diseño, manteniendo los bordados 3D puff perfectamente simétricos.",
       },
       {
-        title: "Perfiles A-frame y camper",
-        desc: "Ofrecemos tanto el A-frame (perfil medio a alto, visera plana) como el estilo camper / runner (perfil más bajo, visera más corta). La altura del perfil, el largo de la visera y la profundidad de la corona se ajustan a tu muestra de referencia.",
+        title: "Arquitectura y corona A-frame",
+        desc: "Estructurada con entretela reforzada (buckram) para una corona cónica de perfil alto o medio. Mantiene su silueta impecable en anaquel y en uso continuo, con visera curva o plana.",
       },
       {
         title: "El lienzo ideal para bordado 3D puff",
-        desc: "Una base de espuma de alta densidad más un panel sin costura permiten que el bordado alcance 4-6 mm de relieve sin deformarse. Digitalizamos tu logo específicamente para la curvatura del panel frontal, no como una transferencia plana.",
+        desc: "Base de espuma de alta densidad combinada con el panel sin costuras permite bordados de 4-6 mm de relieve sin deformaciones. Digitalizamos el diseño para la curvatura de la gorra.",
       },
       {
         title: "Opciones de tejido",
-        desc: "Sarga pesada de algodón 108*56, algodón cepillado, nylon ripstop, pana, lona y mezclas de algodón y nylon. Coronas contrastantes, viseras contrastantes y vivos son opciones estándar. Mantenemos más de 50 colores en stock.",
+        desc: "Sarga pesada de algodón 108*56, algodón cepillado, acrílico resistente y lona. Coronas y viseras en contraste disponibles, con más de 50 colores en stock.",
       },
       {
         title: "Cierres y herrajes",
-        desc: "Snapback de plástico, snapback metálico, correa del mismo tejido con hebilla corredera de latón, hebilla de plástico o flexfit elástico. Los ojales pueden ir bordados, cortados con láser o remachados en metal según el look que busques.",
+        desc: "Broche snapback de plástico en color a juego, hebilla metálica o correa de tejido propio con pasador de latón antiguo. Grabado láser disponible en hebillas.",
       },
       {
-        title: "MOQ baja para una gorra con estructura",
-        desc: "La cantidad mínima de pedido (MOQ) es de 200 piezas por estilo y color, igual que en nuestros 6 paneles y gorras dad. Así puedes producir varias combinaciones de color en un solo pedido en lugar de comprometer todo tu presupuesto en un único SKU.",
+        title: "MOQ accesible y crédito de muestra",
+        desc: "MOQ de 200 unidades por modelo y color (repartibles en hasta 2 combinaciones). El coste de la muestra física se reembolsa al 100% en pedidos de 500+ unidades.",
       },
     ],
-    compareTitle: "¿5 paneles o 6 paneles?",
-    compareCols: ["Aspecto", "5 paneles", "6 paneles"],
+    compareTitle: "Comparativa de Siluetas y Construcción",
+    compareCols: ["Silueta", "Estructura Frontal", "Visera", "Material Típico", "Uso Principal"],
     compare: [
-      { aspect: "Panel frontal", five: "Panel único, sin costura central", six: "Dos paneles frontales con costura central" },
-      { aspect: "Lienzo para el logo", five: "El más amplio: ideal para 3D puff de gran tamaño", six: "Dividido por la costura, mejor para logos estrechos" },
-      { aspect: "Forma", five: "A-frame más plano y anguloso", six: "Corona tradicional más redonda y alta" },
-      { aspect: "Uso típico", five: "Streetwear, gorras camp, lanzamientos de marca", six: "Deportes, corporativo, retail clásico" },
-      { aspect: "MOQ", five: "200 pcs", six: "200 pcs" },
+      { style: "5 Paneles A-Frame (Esta página)", shape: "A-frame estructurado, frente sin costura", brim: "Curva o Plana", fabric: "Sarga de Algodón Pesado / Acrílico", fit: "Streetwear, bordados 3D puff grandes, drops de marca" },
+      { style: "Gorra Dad", shape: "Corona suave sin estructura (colapsa plana)", brim: "Curva (aprox. 7cm)", fabric: "100% Algodón Lavado", fit: "Casual, estilo vintage, lifestyle relajado" },
+      { style: "Snapback", shape: "Corona alta rígida y estructurada", brim: "Plana cuadrada", fabric: "100% Algodón o Acrílico (Sin lana)", fit: "Equipos deportivos, drops clásicos snapback" },
+      { style: "Gorra Camionera (Trucker)", shape: "Frente estructurado de foam o algodón", brim: "Curva", fabric: "Frente de Algodón o Foam + Malla de Poliéster", fit: "Outdoor, promocional, bebidas, lifestyle" },
     ],
     compareNote:
-      "¿Sigues decidiendo? Envíanos el archivo de tu logo y te diremos con honestidad qué construcción lo reproduce mejor; cotizamos ambas para que compares.",
-    pricingTitle: "Precio y producción",
+      "¿Dudas entre la silueta A-frame y otra construcción? Envíanos tu logotipo o muestra de referencia: cotizamos ambas opciones en menos de 2 horas hábiles.",
+    pricingTitle: "Condiciones de Producción y Control de Calidad",
     stats: [
-      { value: "$3.50 – $7.00", label: "Por unidad, FOB" },
-      { value: "7 / 15-20 Days", label: "Muestra / producción en masa" },
-      { value: "Interno", label: "Equipo QC" },
+      { value: "200 Pcs", label: "MOQ por modelo / color" },
+      { value: "7 / 15-20 Días", label: "Muestra / producción en masa" },
+      { value: "Hitos Clave", label: "Registro foto y vídeo HD" },
     ],
     pricingNote:
-      "Un 5 paneles liso en sarga de algodón queda en el rango bajo. Agregar bordado 3D puff intenso, paneles contrastantes, forro personalizado y empaque retail lo lleva hacia el tope. La digitalización, la igualación de color de hilo y una ronda de revisiones de muestra están incluidas.",
-    stylesTitle: "Estilos de 5 paneles de nuestro catálogo",
+      "Cotización formal por escrito y desglosada en menos de 2 horas. Muestras físicas en 7 días con reembolso al 100% en pedidos de 500+ piezas. Posibilidad de dividir en hasta 2 combinaciones de color sin recargos.",
+    stylesTitle: "Modelos 5 Paneles A-Frame de Nuestro Catálogo",
     products: [
       {
         href: "/product/custom-3d-embroidered-5-panel-gorras",
@@ -151,16 +149,16 @@ const CONTENT = {
         note: "Más vendida, sarga de algodón 108*56",
       },
       {
-        href: "/product/outdoor-performance-5-panel-cap",
-        name: "Gorra 5 Paneles de Alto Rendimiento Outdoor",
-        img: "/images/products/outdoor-performance-5-panel-cap.webp",
-        note: "Ligera, con control de humedad",
-      },
-      {
         href: "/product/two-tone-3d-embroidery-a-frame-cap",
         name: "Gorra A-Frame Bicolor con Bordado 3D",
         img: "/images/products/two-tone-3d-embroidery-a-frame-cap.webp",
         note: "Visera contrastante, A-frame con estructura",
+      },
+      {
+        href: "/product/heavyweight-cotton-a-frame-5-panel-cap",
+        name: "Gorra A-Frame 5 Paneles de Algodón Pesado",
+        img: "/images/products/heavyweight-cotton-a-frame-5-panel-cap.webp",
+        note: "Sarga pesada de algodón, A-frame premium",
       },
     ],
   },
@@ -173,13 +171,13 @@ export default function FivePanelPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Custom 5-Panel Caps — Wholesale 5 Panel Hats",
+    headline: "Custom 5-Panel A-Frame Caps — Manufacturer & Sourcing Partner",
     description:
-      "Custom 5-panel caps: A-frame and camper styles, seamless front panel for 3D puff embroidery, 30+ colors, MOQ 200pcs, samples in 7 days.",
+      "Custom 5-panel A-frame baseball caps: seamless front panel for 3D puff embroidery, 50+ colors, MOQ 200pcs, samples in 7 days, Trade Assurance supported.",
     author: { "@type": "Organization", name: "Baoding Junyang Import and Export Trade Co., Ltd." },
     publisher: { "@type": "Organization", name: "Baoding Junyang Import and Export Trade Co., Ltd." },
     datePublished: "2026-09-10",
-    dateModified: "2026-09-10",
+    dateModified: "2026-12-07",
     mainEntityOfPage: "https://bdjunyang.com/custom-5-panel-caps-manufacturer",
   };
 
@@ -222,23 +220,27 @@ export default function FivePanelPage() {
             <table className="w-full text-sm bg-white rounded-2xl overflow-hidden border border-gray-100">
               <thead className="bg-black text-white">
                 <tr>
-                  <th className="text-left p-4 font-black w-1/4">{c.compareCols[0]}</th>
+                  <th className="text-left p-4 font-black">{c.compareCols[0]}</th>
                   <th className="text-left p-4 font-black">{c.compareCols[1]}</th>
                   <th className="text-left p-4 font-black">{c.compareCols[2]}</th>
+                  <th className="text-left p-4 font-black">{c.compareCols[3]}</th>
+                  <th className="text-left p-4 font-black">{c.compareCols[4]}</th>
                 </tr>
               </thead>
               <tbody>
                 {c.compare.map((row) => (
-                  <tr key={row.aspect} className="border-t border-gray-100">
-                    <td className="p-4 font-bold text-black">{row.aspect}</td>
-                    <td className="p-4 text-gray-600">{row.five}</td>
-                    <td className="p-4 text-gray-600">{row.six}</td>
+                  <tr key={row.style} className="border-t border-gray-100">
+                    <td className="p-4 font-bold text-black">{row.style}</td>
+                    <td className="p-4 text-gray-600">{row.shape}</td>
+                    <td className="p-4 text-gray-600">{row.brim}</td>
+                    <td className="p-4 text-gray-600">{row.fabric}</td>
+                    <td className="p-4 text-gray-600">{row.fit}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-400 mt-4">
+          <p className="text-xs text-gray-400 mt-4 text-center">
             {c.compareNote}
           </p>
         </div>

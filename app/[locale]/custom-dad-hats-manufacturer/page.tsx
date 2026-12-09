@@ -7,16 +7,16 @@ const CONTENT = {
   en: {
     hero: {
       crumb: "Custom Dad Hats",
-      badge: "Unstructured Caps · Direct Sourcing",
+      badge: "Unstructured 6-Panel Caps · Direct Sourcing",
       title: "Custom",
       accent: "Dad Hats",
       subtitle:
-        "Soft unstructured crowns, washed finishes and clean branding — dad hats built for lifestyle and streetwear brands, straight from our partner production lines.",
-      pills: ["MOQ 200 Pcs", "From $3.50 FOB", "7-Day Samples", "50+ Stock Colors"],
+        "Soft unstructured crowns, vintage enzyme wash, and clean custom branding — dad hats crafted for lifestyle and streetwear brands, straight from our vetted partner production lines.",
+      pills: ["MOQ 200 Pcs (Split Colors)", "Unstructured 6-Panel", "7-Day Physical Samples", "Trade Assurance Supported"],
     },
     featuresTitle: "What Goes Into Every Dad Hat",
     featuresIntro:
-      "Dad hats live or die on their softness and finish. These are the six things buyers ask about most — and how we handle each one.",
+      "Dad hats live or die on their softness and finish. These are the six things buyers ask about most — and how we handle each one across our vetted partner network.",
     features: [
       {
         title: "Unstructured 6-Panel Construction",
@@ -24,43 +24,43 @@ const CONTENT = {
       },
       {
         title: "Washed & Vintage Finishes",
-        desc: "Acid wash, garment dye, enzyme wash, and stone wash are all run across audited partner wash lines. Each treatment level is sampled first — you choose how heavy the fading, fraying, and thread contrast should be before bulk production starts.",
+        desc: "Acid wash, garment dye, enzyme wash, and stone wash are all executed across audited partner wash lines. Each treatment level is sampled first — you choose how heavy the fading, fraying, and seam contrast should be before bulk production starts.",
       },
       {
         title: "Hardware & Closures",
-        desc: "Antique brass slide buckles, self-fabric strapbacks, metal snapbacks, or plastic snaps. We match finishes (brass, nickel, gunmetal, matte black) to your brand palette and can laser-engrave your mark on the buckle.",
+        desc: "Antique brass slide buckles with grommet tuck-in, self-fabric strapbacks, metal snapbacks, or clasps. We match finishes (brass, nickel, gunmetal, matte black) to your brand palette and can laser-engrave your logo on the buckle.",
       },
       {
         title: "Decoration Options",
-        desc: "Flat embroidery, vintage washed-thread embroidery, 3D puff, woven patches, leather patches, and leather back straps. Small left-side hit or full front panel artwork — our digitizing team handles logos as small as 8mm.",
+        desc: "Flat embroidery, vintage washed-thread embroidery, 3D puff, woven patches, leather patches, and leather back straps. Small side hit or full front panel artwork — our digitizing team handles logos as small as 8mm.",
       },
       {
         title: "Fabric Choices",
-        desc: "100% cotton twill (108*56), washed heavy cotton, brushed cotton, cotton-canvas blends, corduroy, and cotton-linen. Over 50 colors are stocked for fast turnaround; Pantone TPX matching is available on any order.",
+        desc: "100% cotton twill (108*56), washed heavy chino cotton, brushed cotton, cotton-canvas blends, corduroy, and cotton-linen. Over 50 colors are stocked for fast turnaround; Pantone TPX matching is available on any order.",
       },
       {
-        title: "Small-Brand Friendly",
-        desc: "MOQ is 200 pieces per style and color — low enough for first-season streetwear brands. Volume discounts start at 500, 1,000 and 5,000 pieces, and your sample fee is credited back against the bulk order.",
+        title: "Small-Brand Friendly & Transparent QC",
+        desc: "MOQ is 200 pieces per style and color (split across up to 2 colorways). Sample fee is 100% credited back against bulk orders of 500+ pieces, and HD photo and video updates are provided at key production milestones.",
       },
     ],
-    compareTitle: "Choosing the Right Silhouette",
-    compareCols: ["Style", "Crown", "Brim", "Best for"],
+    compareTitle: "Choosing the Right Silhouette & Construction",
+    compareCols: ["Silhouette", "Crown Structure", "Visor Profile", "Typical Material", "Primary Use Case"],
     compare: [
-      { style: "Dad hat (unstructured)", shape: "Soft crown, collapses flat", brim: "Curved, slightly shorter", fit: "Lifestyle, retail, casual brands" },
-      { style: "Snapback (structured)", shape: "Rigid tall crown", brim: "Flat or curved", fit: "Streetwear, sports, hype drops" },
-      { style: "Trucker (foam + mesh)", shape: "Structured foam front", brim: "Curved", fit: "Promo, beverage, outdoor brands" },
-      { style: "5-panel (A-frame)", shape: "Wide flat front panel", brim: "Flat", fit: "Bold logos, camp-style caps" },
+      { style: "Dad Hat (This Page)", shape: "Soft crown, unstructured (collapses flat)", brim: "Curved (approx. 7cm)", fabric: "100% Washed Cotton Twill", fit: "Lifestyle, streetwear, casual brands" },
+      { style: "5-Panel A-Frame", shape: "Structured A-frame, seam-free front", brim: "Curved or Flat", fabric: "Heavy Cotton Twill / Acrylic", fit: "Streetwear, bold 3D puff logos, branded drops" },
+      { style: "Snapback", shape: "Rigid structured tall crown", brim: "Flat square visor", fabric: "100% Cotton or Acrylic (No wool)", fit: "Athletic teams, classic snapback drops" },
+      { style: "Trucker Cap", shape: "Structured foam front or cotton front", brim: "Curved visor", fabric: "Cotton Front or Foam Front + Polyester Mesh", fit: "Outdoor, promo, beverage, lifestyle" },
     ],
     compareNote:
-      "Not sure which one fits your line? Send us a reference cap or a photo — we will match the construction and quote it within 2 hours.",
-    pricingTitle: "Pricing, MOQ & Lead Time",
+      "Not sure which one fits your line? Send us a reference cap or a photo — we will match the construction and quote it within 2 working hours.",
+    pricingTitle: "Production Terms & Quality Assurance",
     stats: [
-      { value: "$3.50 – $7.00", label: "Per unit, FOB" },
       { value: "200 Pcs", label: "MOQ per style / color" },
       { value: "7 / 15-20 Days", label: "Sample / bulk production" },
+      { value: "Key Milestones", label: "HD photo & video logs" },
     ],
     pricingNote:
-      "Final pricing depends on fabric, wash treatment, embroidery coverage and order quantity. Unwashed cotton dad hats sit at the low end; heavy acid wash with leather patch and custom packaging sit at the high end. Volume discounts apply from 500 pieces. Every quote is itemised with no hidden costs.",
+      "Every quotation is itemised and delivered within 2 hours. Physical pre-production samples are produced in 7 days, and your sample fee is 100% credited against bulk orders of 500+ pieces. Multi-color programs split evenly across up to 2 colorways without surcharges.",
     stylesTitle: "Dad Hat Styles From Our Catalog",
     products: [
       {
@@ -86,60 +86,60 @@ const CONTENT = {
   es: {
     hero: {
       crumb: "Gorras Dad Personalizadas",
-      badge: "Gorras sin estructura · sourcing directo",
+      badge: "Gorras sin estructura · Sourcing directo",
       title: "Gorras Dad",
       accent: "Personalizadas",
       subtitle:
-        "Coronas suaves sin estructura, acabados lavados y branding limpio — gorras dad pensadas para marcas de lifestyle y streetwear, directo de nuestras líneas asociadas.",
-      pills: ["MOQ 200 pcs", "Desde $3.50 FOB", "Muestras en 7 días", "50+ colores en stock"],
+        "Coronas suaves sin estructura, lavados vintage y branding limpio — gorras dad pensadas para marcas de lifestyle y streetwear, confeccionadas con líneas asociadas verificadas.",
+      pills: ["MOQ 200 pcs (Colores divididos)", "6 paneles sin estructura", "Muestras en 7 días", "Trade Assurance"],
     },
     featuresTitle: "Lo que incorporamos en cada gorra dad",
     featuresIntro:
-      "Las gorras dad se definen por su suavidad y su acabado. Estos son los seis puntos que más preguntan los compradores y cómo los resolvemos.",
+      "Las gorras dad se definen por su suavidad y su acabado. Estos son los seis puntos clave que gestionamos a través de nuestra red de producción asociada.",
     features: [
       {
         title: "Construcción sin estructura de 6 paneles",
-        desc: "El rasgo que define a una gorra dad es su corona suave y sin estructura, que se aplasta cuando no se lleva puesta. Se fabrican con paneles frontales ligeros sin buckram y una visera precurvada, para que la gorra mantenga un perfil relajado pero conserve su forma en el anaquel.",
+        desc: "El rasgo que define a una gorra dad es su corona suave y sin estructura, que se aplasta cuando no se lleva puesta. Fabricadas con paneles frontales sin entretela rígida (buckram) y visera precurvada, mantienen un perfil relajado.",
       },
       {
         title: "Acabados lavados y vintage",
-        desc: "El lavado ácido, el teñido en prenda, el lavado enzimático y el lavado a la piedra se realizan en nuestra propia planta. Cada nivel de tratamiento se muestra primero: tú decides qué tan intensos deben ser el desgaste, los flecos y el contraste de hilo antes de iniciar la producción en masa.",
+        desc: "Lavado ácido, teñido en prenda, lavado enzimático y a la piedra realizados en instalaciones especializadas. Cada nivel de desgaste y contraste de costura se muestra primero en muestra física para tu aprobación.",
       },
       {
         title: "Herrajes y cierres",
-        desc: "Hebillas correderas de latón antiguo, correas del mismo tejido, snapbacks metálicos o broches de plástico. Igualamos los acabados (latón, níquel, gunmetal, negro mate) con la paleta de tu marca y podemos grabar tu logo con láser en la hebilla.",
+        desc: "Hebillas correderas de latón antiguo con ojal para guardar la tira, correas del mismo tejido o broches metálicos. Igualamos acabados (latón, níquel, gunmetal, negro mate) y grabamos tu marca con láser.",
       },
       {
         title: "Opciones de decoración",
-        desc: "Bordado plano, bordado vintage con hilo lavado, bordado 3D puff, parches tejidos, parches de piel y correas traseras de piel. Un pequeño bordado en el lado izquierdo o un diseño a todo el panel frontal: nuestro equipo de digitalización trabaja logos de hasta 8mm.",
+        desc: "Bordado plano, bordado vintage con hilo lavado, bordado 3D puff, parches tejidos y parches de cuero grabados. Nuestro equipo de digitalización trabaja con precisión logotipos de hasta 8 mm.",
       },
       {
         title: "Opciones de tejido",
-        desc: "Sarga 100% algodón (108*56), algodón pesado lavado, algodón cepillado, mezclas de algodón y lona, pana y mezclas de algodón y lino. Mantenemos más de 50 colores en stock para entregas rápidas; la igualación Pantone TPX está disponible en cualquier pedido.",
+        desc: "Sarga 100% algodón (108*56), algodón pesado lavado, algodón cepillado, lona y pana. Mantenemos más de 50 colores en stock para entregas rápidas; igualación Pantone TPX disponible bajo pedido.",
       },
       {
-        title: "Ideal para marcas pequeñas",
-        desc: "La cantidad mínima de pedido (MOQ) es de 200 piezas por estilo y color, lo bastante baja para marcas de streetwear que arrancan su primera temporada. Los descuentos por volumen comienzan en 500, 1,000 y 5,000 piezas, y el costo de la muestra se acredita a la orden de producción en masa.",
+        title: "Ideal para marcas emergentes y control de calidad",
+        desc: "MOQ de 200 unidades por modelo y color (divisible en hasta 2 combinaciones). El coste de la muestra se acredita al 100% en pedidos de 500+ piezas, con fotos y vídeos HD en hitos clave de producción.",
       },
     ],
-    compareTitle: "Cómo elegir la silueta correcta",
-    compareCols: ["Estilo", "Corona", "Visera", "Ideal para"],
+    compareTitle: "Comparativa de Siluetas y Construcción",
+    compareCols: ["Silueta", "Estructura de Corona", "Visera", "Material Típico", "Uso Principal"],
     compare: [
-      { style: "Gorra dad (sin estructura)", shape: "Corona suave, se aplasta", brim: "Curvada, un poco más corta", fit: "Marcas de lifestyle, retail y casual" },
-      { style: "Snapback (con estructura)", shape: "Corona rígida y alta", brim: "Plana o curvada", fit: "Streetwear, deportes, lanzamientos hype" },
-      { style: "Trucker (espuma + malla)", shape: "Frente estructurado de espuma", brim: "Curvada", fit: "Marcas de promociones, bebidas y outdoor" },
-      { style: "5 paneles (A-frame)", shape: "Panel frontal ancho y plano", brim: "Plana", fit: "Logos llamativos, gorras estilo camp" },
+      { style: "Gorra Dad (Esta página)", shape: "Corona suave sin estructura (colapsa plana)", brim: "Curva (aprox. 7cm)", fabric: "100% Algodón Lavado", fit: "Lifestyle, streetwear, marcas casuales" },
+      { style: "5 Paneles A-Frame", shape: "A-frame estructurado, frente sin costura", brim: "Curva o Plana", fabric: "Sarga de Algodón Pesado / Acrílico", fit: "Streetwear, bordados 3D puff grandes, drops de marca" },
+      { style: "Snapback", shape: "Corona alta rígida y estructurada", brim: "Plana cuadrada", fabric: "100% Algodón o Acrílico (Sin lana)", fit: "Equipos deportivos, drops clásicos snapback" },
+      { style: "Gorra Camionera (Trucker)", shape: "Frente estructurado de foam o algodón", brim: "Curva", fabric: "Frente de Algodón o Foam + Malla de Poliéster", fit: "Outdoor, promocional, bebidas, lifestyle" },
     ],
     compareNote:
-      "¿No sabes cuál encaja con tu línea? Envíanos una gorra de referencia o una foto: replicamos la construcción y te cotizamos en 2 horas.",
-    pricingTitle: "Precios, MOQ y plazo de entrega",
+      "¿No sabes cuál encaja con tu línea? Envíanos una gorra de referencia o boceto: replicamos la construcción y te cotizamos en menos de 2 horas hábiles.",
+    pricingTitle: "Condiciones de Producción y Control de Calidad",
     stats: [
-      { value: "$3.50 – $7.00", label: "Por unidad, FOB" },
-      { value: "200 Pcs", label: "MOQ por estilo / color" },
-      { value: "7 / 15-20 Days", label: "Muestra / producción en masa" },
+      { value: "200 Pcs", label: "MOQ por modelo / color" },
+      { value: "7 / 15-20 Días", label: "Muestra / producción en masa" },
+      { value: "Hitos Clave", label: "Registro foto y vídeo HD" },
     ],
     pricingNote:
-      "El precio final depende del tejido, el tratamiento de lavado, la cobertura del bordado y la cantidad del pedido. Las gorras dad de algodón sin lavar quedan en el rango bajo; el lavado ácido intenso con parche de piel y empaque personalizado, en el rango alto. Los descuentos por volumen aplican desde 500 piezas. Cada cotización está detallada y sin costos ocultos.",
+      "Cotización formal por escrito y desglosada en menos de 2 horas. Muestras físicas en 7 días con reembolso al 100% en pedidos de 500+ piezas. Posibilidad de dividir en hasta 2 combinaciones de color sin recargos.",
     stylesTitle: "Estilos de gorras dad de nuestro catálogo",
     products: [
       {
@@ -171,13 +171,13 @@ export default function DadHatsPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Custom Dad Hats — Wholesale Unstructured Caps",
+    headline: "Custom Dad Hats — Manufacturer & Sourcing Partner",
     description:
-      "Custom dad hats: unstructured 6-panel construction, acid wash and vintage finishes, leather patches. MOQ 200pcs, samples in 7 days.",
+      "Custom dad hats: unstructured 6-panel construction, vintage enzyme wash, brass buckles, MOQ 200pcs, 7-day samples, Trade Assurance supported.",
     author: { "@type": "Organization", name: "Baoding Junyang Import and Export Trade Co., Ltd." },
     publisher: { "@type": "Organization", name: "Baoding Junyang Import and Export Trade Co., Ltd." },
     datePublished: "2026-09-10",
-    dateModified: "2026-09-10",
+    dateModified: "2026-12-07",
     mainEntityOfPage: "https://bdjunyang.com/custom-dad-hats-manufacturer",
   };
 
@@ -224,6 +224,7 @@ export default function DadHatsPage() {
                   <th className="text-left p-4 font-black">{c.compareCols[1]}</th>
                   <th className="text-left p-4 font-black">{c.compareCols[2]}</th>
                   <th className="text-left p-4 font-black">{c.compareCols[3]}</th>
+                  <th className="text-left p-4 font-black">{c.compareCols[4]}</th>
                 </tr>
               </thead>
               <tbody>
@@ -232,13 +233,14 @@ export default function DadHatsPage() {
                     <td className="p-4 font-bold text-black">{row.style}</td>
                     <td className="p-4 text-gray-600">{row.shape}</td>
                     <td className="p-4 text-gray-600">{row.brim}</td>
+                    <td className="p-4 text-gray-600">{row.fabric}</td>
                     <td className="p-4 text-gray-600">{row.fit}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-400 mt-4">
+          <p className="text-xs text-gray-400 mt-4 text-center">
             {c.compareNote}
           </p>
         </div>

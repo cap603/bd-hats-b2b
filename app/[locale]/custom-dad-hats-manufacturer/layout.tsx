@@ -11,13 +11,13 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorras Dad Personalizadas | BD Hats"
-          : "Custom Dad Hats & Wholesale | BD Hats",
+          ? "Gorras Dad Personalizadas | Fabricante y Sourcing | BD Hats"
+          : "Custom Dad Hats Manufacturer & Sourcing Partner | BD Hats",
     },
     description:
       locale === "es"
-        ? "Gorras dad personalizadas, sourcing directo: 6 paneles sin estructura, lavado vintage. MOQ 200uds, $3.50-$6.80 FOB, muestras en 7 días y cotización en 2h."
-        : "Custom dad hats, direct sourcing: unstructured 6-panel, vintage enzyme wash & pigment dye. MOQ 200pcs, $3.50-$6.80 FOB, 7-day samples. Written quote in 2h.",
+        ? "Gorras dad personalizadas: 6 paneles sin estructura, lavado vintage y hebillas de latón. MOQ 200 uds, muestras en 7 días, cotización en 2h. Trade Assurance."
+        : "Direct partner production for custom dad hats. 6-panel unstructured crowns, vintage enzyme wash, brass buckles. MOQ 200 pcs, 7-day samples, Trade Assurance.",
     alternates: { canonical, languages },
     openGraph: {
       type: "website",
@@ -28,8 +28,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
           : "Custom Dad Hats Wholesale — Direct Sourcing | BD Hats",
       description:
         locale === "es"
-          ? "Gorras dad sin estructura, acid wash y parches de cuero. Bordado personalizado, MOQ 200uds, producción en 15-20 días."
-          : "Unstructured dad hats, acid wash finishes and leather patches. Custom embroidery, MOQ 200pcs, 15-20 day production.",
+          ? "Gorras dad sin estructura, lavado vintage y parches de cuero. Bordado personalizado, MOQ 200 uds, garantía comercial Trade Assurance."
+          : "Unstructured dad hats, vintage washed finishes and leather patches. Custom embroidery, MOQ 200 pcs, Trade Assurance supported.",
     },
   };
 }
