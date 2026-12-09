@@ -54,6 +54,8 @@ export const CONTENT_UPDATED: Record<string, string> = {
   "/es/blog/us-section-301-tariffs-headwear-lower-landed-duty": "2026-12-04",
   "/en/blog/8-wale-corduroy-caps-18-day-london-streetwear-run": "2026-12-07",
   "/es/blog/8-wale-corduroy-caps-18-day-london-streetwear-run": "2026-12-07",
+  "/en/blog/structured-vs-unstructured-caps-buckram-embroidery": "2026-12-09",
+  "/es/blog/structured-vs-unstructured-caps-buckram-embroidery": "2026-12-09",
   // 2026-12-04 SEO P0 fix batch: meta description lengths (<=155) + about title.
   "/en/compare/snapback-vs-strapback-vs-buckle": "2026-12-04",
   "/es/compare/snapback-vs-strapback-vs-buckle": "2026-12-04",
@@ -121,6 +123,7 @@ const CORE_PAGES: Array<{
   { path: "/blog/custom-hat-sweatband-materials-cotton-terry-coolmax", priority: 0.85, freq: "monthly" },
   { path: "/blog/us-section-301-tariffs-headwear-lower-landed-duty", priority: 0.85, freq: "monthly" },
   { path: "/blog/8-wale-corduroy-caps-18-day-london-streetwear-run", priority: 0.85, freq: "monthly" },
+  { path: "/blog/structured-vs-unstructured-caps-buckram-embroidery", priority: 0.85, freq: "monthly" },
   { path: "/resources", priority: 0.9, freq: "weekly" },
   { path: "/privacy", priority: 0.3, freq: "monthly" },
   { path: "/terms", priority: 0.3, freq: "monthly" },
