@@ -1042,6 +1042,102 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
           { href: "/compare/5-panel-vs-6-panel-caps", label: "5-Panel vs 6-Panel Caps", desc: "How panel count changes seam geometry, crown height and logo placement." },
           { href: "/blog/8-wale-corduroy-caps-18-day-london-streetwear-run", label: "Corduroy Caps: Underlay Over Structure", desc: "When the shell's pile, not the interlining, decides which embroidery survives." }
         ]
+      },
+      "verify-bsci-sedex-audit-reports-china-supplier": {
+        slug: "verify-bsci-sedex-audit-reports-china-supplier",
+        category: "Factory Sourcing",
+        readTime: "13 min read",
+        published: "2026-12-11",
+        updated: "2026-12-11",
+        heroBadge: "Supplier Vetting · Audit Report Forensics",
+        title: "How to Verify a Chinese Supplier's BSCI & Sedex Reports",
+        subtitle:
+          "The two most-cited documents in a China sourcing file are also the two most commonly misread. amfori states that BSCI is not a certification; Sedex states that SMETA is not a pass-or-fail test. Yet buyers keep accepting a sealed PDF as proof of a compliant site. This is how to read the identity block, reconcile the reported headcount against real sewing capacity, and close the gap where a trader shows you somebody else's audit.",
+        metaDesc:
+          "amfori BSCI and SMETA are not certifications. How buyers verify report authenticity, match the site ID and headcount, and spot a borrowed audit.",
+        takeawaysTitle: "Five Checks That Separate a Real Audit From a Photocopy",
+        takeaways: [
+          "Neither scheme issues a certificate. amfori says plainly that amfori BSCI is not a certification, and Sedex describes SMETA as a continuous improvement methodology rather than a pass-or-fail test — so a PDF headed 'BSCI Certificate' is, by definition, not a BSCI document.",
+          "Full amfori audit reports sit on the amfori Sustainability Platform and are visible only to members and the suppliers they audit. A file emailed to you is not verification; you need a platform invitation, or the site ID and audit firm confirmed directly.",
+          "Only Sedex's named Affiliate Audit Companies may conduct a SMETA audit, and the site must be a Sedex member for the report to exist on the platform. A SMETA-branded report from an unlisted consultancy is not a SMETA report, whatever the cover says.",
+          "An audit attaches to a legal entity and a physical site, not to a trading company. If the entity and address on the report are not the ones on your proforma invoice, you are looking at a partner factory's document — legitimate only when that site is named in writing on the order.",
+          "Cycle arithmetic exposes stale files: a BSCI full audit opens a two-year cycle, with a follow-up audit between two and twelve months whenever the grade falls below B. A report dated three years back is out of cycle no matter which letter is printed on it."
+        ],
+        tableTitle: "BSCI vs SMETA: Verification Parameters and What They Actually Prove",
+        tableHead: ["Verification point", "amfori BSCI", "Sedex SMETA", "What you request from the supplier"],
+        tableRows: [
+          ["Legal status", "Not a certification — a member-based social audit programme launched in 2003", "Not a certification — a continuous improvement audit methodology created in 2004", "The audit report and its corrective action plan; never a 'certificate'"],
+          ["Where the full report lives", "amfori Sustainability Platform; access limited to members and their audited suppliers", "Sedex Platform; the site must be a member for the audit to be uploaded", "A platform invitation to your buying account, or the report reference plus site ID"],
+          ["Assessment instrument", "81 questions scored Yes / No / Partial across 13 Performance Areas", "ETI Base Code, ILO conventions and local law; 2-Pillar or 4-Pillar", "The pillar or scope stated on the report — 2-Pillar omits environment and business ethics"],
+          ["Outcome format", "Grade A to E; no pass or fail verdict", "No grade; non-compliances logged in the CAPR", "The CAPR with closure evidence, not the grade letter on its own"],
+          ["Validity arithmetic", "Two-year cycle; follow-up audit 2–12 months after a full audit graded below B", "No fixed expiry; SMETA 7 (2024) is the current methodology version", "Report dated within 12 months, methodology version stamped on it"],
+          ["Who may audit", "Audit firms approved through amfori, commissioned via the member", "Affiliate Audit Companies only; unaffiliated consultants are not authorised", "Auditor company name, checked against the official list before reading findings"],
+          ["Site identity block", "Legal entity, site address and site identifier on the report header", "Site name, address and Sedex company and site reference", "All fields cross-checked against business licence and PO beneficiary"],
+          ["Workforce figure", "Headcount drives interview sampling and the social insurance check", "Same role — the interview sample scales with the workforce on site", "Headcount reconciled against monthly output before the order is placed"],
+          ["Report language", "Issued in the working language of the audit", "English, Spanish or Mandarin; dual-language reports must include English", "An English copy so your own compliance team can read the findings"],
+          ["Headwear-specific coverage", "Performance Area 7 covers machine guarding on sewing and embroidery lines", "Health and safety pillar covers guarding plus worker interview evidence", "Photographs and records for needle control, guarding and extraction"],
+          ["Scale reference", "2,400+ members, 58,000+ suppliers, 40,000+ social audits in 2024", "Global site base; membership is a precondition for the audit to exist", "Two buyer references in your own product category"],
+          ["Capacity cross-check", "Reported workforce must plausibly support claimed output", "Same test applies to the audited site", "180 sewing operators at a 15-minute SMV ≈ 6,400 caps a day; 600 × 450 × 400 mm carton holds 100 caps at 0.108 CBM"]
+        ],
+        sections: [
+          {
+            heading: "1. Why the Word 'Certificate' Should End the Conversation",
+            paragraphs: [
+              "Both schemes publish the same correction, in plain language. amfori states that amfori BSCI is not a certification and that only its members and their audited suppliers can access and review full audit reports on the amfori Sustainability Platform (https://www.amfori.org/amfori-bsci/). Sedex describes SMETA as a continuous improvement methodology rather than a certification, and notes that only its named Affiliate Audit Companies are authorised to conduct one (https://www.sedex.com/solutions/smeta-audit/). Neither organisation issues a certificate, and neither awards a pass.",
+              "That single fact removes most of the ambiguity from a supplier conversation. A document titled 'BSCI Certificate' with a gold border is not a BSCI document — at best an unauthorised summary, at worst a template sold by a copy shop. What a genuine audit produces is a report: a scored assessment, a grade or a set of non-compliances, a corrective action plan and a site identity block. It reads like an inspection because that is what it is. The moment a seller forwards a sealed certificate instead of a report, you have learned something about the seller, and it is not about compliance.",
+              "The commercial logic explains the shape of the system. amfori BSCI pools audit data across more than 2,400 members and 58,000-plus suppliers so that one social audit serves many buyers, and it recorded more than 40,000 social audits in 2024 across 120-plus sourcing countries. SMETA runs on the same principle: one report, shared on the Sedex Platform, is meant to be reused rather than repeated. Both are shared-cost risk instruments, not licences. A supplier who cannot point to a record inside one of those platforms is not inside the system, however many pages of findings they can produce."
+            ]
+          },
+          {
+            heading: "2. Read the Identity Block Before a Single Finding",
+            paragraphs: [
+              "Seven fields decide whether the rest of the document is worth reading: legal entity name, site name and street address, site identifier, workforce headcount, audit window and type, auditor company, and the cycle position (full audit or follow-up). A finding means what it means only after those seven agree with each other and with your own paperwork. Buyers who jump to the findings section are reading a report about an anonymous building.",
+              "The most common substitution is not a forged PDF. It is a real report for the wrong site. A trading company quotes from one province and attaches the audit of a partner plant two thousand kilometres away, disclosed only if you ask. Nothing about that document is false; it simply describes a building your order may never enter. The countermeasure is contractual rather than forensic: name the audited site in the sales contract and on the purchase order, require written notice before any subcontracting, and inspect the address that appears on the report rather than the office that sent it.",
+              "Headcount is the cheapest forgery test available, because it is arithmetic. A finished cap passes through roughly 12 to 18 standard minutes of sewing across its operations; take 15 minutes as a planning value. A floor of 180 sewing operators working ten hours a day at 90% efficiency therefore turns out about 6,400 caps a day, or roughly 165,000 a month across 26 working days. A report listing 45 workers cannot support a claim of 300,000 caps a month. When the two numbers are that far apart, one of them belongs to a different site, and the burden of explaining which is on the seller.",
+              "The same test runs in reverse through the embroidery department. A 20-head machine running a 7,000-stitch front logo at 800 stitches per minute completes a cap in about 8.75 minutes of head time, so the machine yields roughly 135 caps an hour, or 1,350 in a ten-hour shift. Two such machines carry a 2,700-cap day. If the audit describes six sewing lines and no embroidery floor, then a puff-front programme is being subcontracted somewhere else — which is permitted, but must be declared, because the subcontractor sits outside the audit you were shown."
+            ]
+          },
+          {
+            heading: "3. The Paper Trail a Real Audit Leaves Behind",
+            paragraphs: [
+              "One PDF is never the whole file. For BSCI, the report lives on the amfori Sustainability Platform and carries a grade from A to E derived from 81 questions across 13 Performance Areas, inside a two-year cycle: a full audit, then a follow-up audit between two and twelve months if the grade lands below B, and the next full audit at the latest two years out for an A or B. For SMETA, the report is paired with a Corrective Action Plan Report, the auditee must be a Sedex member for the audit to exist on the platform at all, and SMETA 7 is the current version of the methodology.",
+              "Six forensic checks we run on any PDF before reading a single finding. First, file metadata: the producer field and creation timestamp rarely match the audit dates on the cover when a document has been assembled rather than issued. Second, the scoring annex: a BSCI report carries question-level results, not just a cover page with a letter. Third, the auditor's identity, checked against the official firm lists rather than against a logo. Fourth, reference reuse — the same report number appearing under two different suppliers is a copied file. Fifth, chronology: an audit dated before the auditee's business registration date, or a follow-up dated before the full audit. Sixth, language: a SMETA report issued in a language other than English must be dual-language and include English, so a Mandarin-only SMETA PDF is out of specification before you reach the findings.",
+              "Then run the corrective action arithmetic, which tells you more than the grade. A report carrying 40 non-compliances with a CAPR showing zero closures six months later describes a site that treats the audit as a document rather than a process. Ask for closure evidence on the three most severe findings — photographs, payroll corrections, revised shift records — and check the dates. A perfectly clean first full audit of a mid-size sewing site deserves more scepticism than a C with a credible closure plan, because a real floor of 180 operators almost always has something open.",
+              "The decisive test is access. If the supplier cannot invite your buying account to the report on the platform, the report is not theirs to share. That is not a formality to be waived for a friendly factory: it is the one step a copied file cannot survive, because it happens inside the system that issued the audit rather than in an email thread."
+            ]
+          },
+          {
+            heading: "4. The Admission Gates We Run Before a Purchase Order",
+            paragraphs: [
+              "We do not sew caps. As a sourcing and quality partner with twelve years of export work behind us, our job is to qualify sites, hold them to a written standard, inspect at fixed nodes and take responsibility for the export documents. Audit reports are the first filter in that sequence, not the last, and they are worth exactly as much as the independent checks placed around them. Five gates, each with a pass condition, are what turns a PDF into an admission decision.",
+              "Gate one is platform verification: the report is live, the site identifier matches the site we intend to use, and the auditor is on the official list. Gate two is entity matching: the business licence, the export licence, the bank beneficiary and the PO beneficiary name the same legal person, and the site address matches the address we will inspect. Gate three is scope matching: the assessment covers cut-and-sew and embroidery, because a social audit of a mixed-use industrial park tenant proves nothing about a headwear line.",
+              "Gate four is capacity arithmetic, the same calculation described above, run against the seller's monthly claim. Gate five is a physical spot check at the site that will actually sew, where four records matter more than any certificate: two unobstructed exits with the escape route posted; social insurance enrolment reconciled line by line against the headcount on the audit; wages, attendance and working-hour logs reconciled three ways, because unpaid hours are the finding that most often hides between those three documents; and needle-control and machine-guarding records on the embroidery floor, which is where a headwear site differs from a garment site.",
+              "The sixth gate is commercial and it is the one buyers skip: corrective action closure before bulk release. We sample the three most severe open findings, require evidence of closure, and re-inspect at the 30% production mark. Then we tie the audit file to the physical shipment — the same site sews the order, the same site appears on the packing list, and the carton specification quoted (600 × 450 × 400 mm, 100 caps, 0.108 CBM for a structured build) is the specification loaded. An audit that cannot be connected to the carton in front of you is background reading."
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "My supplier emailed a BSCI audit report as a PDF. Is that enough verification?",
+            a: "No, and the scheme says so itself. amfori restricts full audit report access to its members and their audited suppliers on the amfori Sustainability Platform, so a file in your inbox has no chain of custody. Ask for a platform invitation to your buying account, or verify the site identifier and the audit firm directly, then check the cycle: a full audit opens a two-year cycle and a grade below B requires a follow-up audit between two and twelve months. If the document is a 'certificate', it is not an amfori document at all — BSCI is explicitly not a certification."
+          },
+          {
+            q: "How do I know a SMETA report was carried out by a real auditor?",
+            a: "Check the auditing company against Sedex's published list of Affiliate Audit Companies before reading any finding. Only those companies and their auditors are approved to use the SMETA methodology, and Sedex states that non-AAC companies and unaffiliated individuals are not authorised to offer Sedex or SMETA-related services. Then confirm the site is a Sedex member, because the audit cannot be uploaded to the platform otherwise, ask for the Corrective Action Plan Report alongside the report, and check the version — SMETA 7 is current. Roughly 70% of SMETA audits today are 4-Pillar, so a 2-Pillar report leaves environment and business ethics unassessed."
+          },
+          {
+            q: "The report shows grade A. Can I skip the rest of the due diligence?",
+            a: "No. A grade describes an assessment at one point in time against 81 questions, and an A or B only buys you until the next full audit, which must happen at the latest two years after the previous one. Two things matter more than the letter: whether the audited entity and site are the ones that will sew your order, and whether the corrective actions from that audit were actually closed. An A carried by a site that is not on your purchase order, or an A whose open findings were never evidenced, does not transfer any risk away from you."
+          }
+        ],
+        interlinks: [
+          { href: "/custom-5-panel-caps-manufacturer", label: "Custom 5-Panel Caps", desc: "A-Frame and camp builds placed only with sites whose audit file passes the five gates above." },
+          { href: "/custom-dad-hats-manufacturer", label: "Custom Dad Hats", desc: "Unstructured washed-twill programmes where the audited site, not the sample, decides who runs the order." },
+          { href: "/custom-beanies-manufacturer", label: "Custom Beanies", desc: "Flat-knit and jacquard programmes with knit-site vetting and needle-control records on file." },
+          { href: "/top-hat-manufacturers-in-china", label: "Top Hat Manufacturers in China", desc: "How the Hebei, Guangdong and Zhejiang clusters differ on audit coverage, MOQ and export paperwork." },
+          { href: "/blog/vet-hat-manufacturer-checklist", label: "Vetting a Hat Manufacturer", desc: "The wider supplier checklist this audit module plugs into, from licence checks to sample approval." },
+          { href: "/guide/importing-custom-hats-from-china", label: "Importing Custom Hats from China", desc: "HS 6505.00 duty treatment and the documents that travel alongside the audit file." }
+        ]
       }
     },
     es: {
@@ -2044,6 +2140,102 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
           { href: "/custom-trucker-hats", label: "Gorras Trucker Personalizadas", desc: "Frentes de espuma de PU de 12 mm que dan rigidez sin buckram detrás del panel." },
           { href: "/compare/5-panel-vs-6-panel-caps", label: "Gorras de 5 vs 6 Paneles", desc: "Cómo el número de paneles cambia la geometría de costuras, la altura de copa y la colocación del logotipo." },
           { href: "/blog/8-wale-corduroy-caps-18-day-london-streetwear-run", label: "Pana: Entretela Antes que Estructura", desc: "Cuando el pelo de la tela, y no la entretela, decide qué bordado sobrevive." }
+        ]
+      },
+      "verify-bsci-sedex-audit-reports-china-supplier": {
+        slug: "verify-bsci-sedex-audit-reports-china-supplier",
+        category: "Factory Sourcing",
+        readTime: "13 min de lectura",
+        published: "2026-12-11",
+        updated: "2026-12-11",
+        heroBadge: "Selección de Proveedores · Peritaje Documental",
+        title: "Cómo Verificar Informes BSCI y Sedex de un Proveedor Chino",
+        subtitle:
+          "Los dos documentos más citados de un expediente de compra en China son también los dos que más se malinterpretan. amfori declara que BSCI no es una certificación; Sedex declara que SMETA no es una prueba de apto o no apto. Aun así, los compradores siguen aceptando un PDF con sello como prueba de una planta conforme. Aquí está cómo leer el bloque de identidad, cuadrar la plantilla declarada con la capacidad real de costura y cerrar el hueco por el que un intermediario le enseña la auditoría de otro.",
+        metaDesc:
+          "amfori BSCI y SMETA no son certificaciones. Cómo verificar un informe, cruzar el ID del sitio y el personal, y detectar una auditoría prestada.",
+        takeawaysTitle: "Cinco Controles que Separan una Auditoría Real de una Fotocopia",
+        takeaways: [
+          "Ninguno de los dos esquemas emite certificados. amfori afirma que amfori BSCI no es una certificación, y Sedex describe SMETA como una metodología de mejora continua y no como una prueba de apto o no apto — así que un PDF titulado 'Certificado BSCI' no es, por definición, un documento BSCI.",
+          "Los informes completos de amfori se alojan en la amfori Sustainability Platform y solo los ven los miembros y los proveedores auditados. Un archivo enviado por correo no es verificación: hace falta una invitación a la plataforma, o confirmar el ID del sitio y la firma auditora directamente.",
+          "Solo las Affiliate Audit Companies designadas por Sedex pueden realizar una auditoría SMETA, y el sitio debe ser miembro de Sedex para que el informe exista en la plataforma. Un documento con marca SMETA emitido por una consultora no listada no es un informe SMETA, diga lo que diga la portada.",
+          "Una auditoría se ata a una persona jurídica y a un sitio físico, no a una empresa comercial. Si la razón social y la dirección del informe no son las de su factura proforma, está viendo el documento de una fábrica asociada — legítimo solo si ese sitio queda nombrado por escrito en el pedido.",
+          "La aritmética del ciclo delata archivos vencidos: una auditoría completa BSCI abre un ciclo de dos años, con auditoría de seguimiento entre dos y doce meses cuando la nota queda por debajo de B. Un informe de hace tres años está fuera de ciclo, sin importar qué letra lleve impresa."
+        ],
+        tableTitle: "BSCI vs SMETA: Parámetros de Verificación y Qué Prueba Realmente Cada Uno",
+        tableHead: ["Punto de verificación", "amfori BSCI", "Sedex SMETA", "Qué pedir al proveedor"],
+        tableRows: [
+          ["Estatus legal", "No es una certificación — programa de auditoría social de adhesión, lanzado en 2003", "No es una certificación — metodología de mejora continua creada en 2004", "El informe de auditoría y su plan de acción correctiva; nunca un 'certificado'"],
+          ["Dónde vive el informe completo", "amfori Sustainability Platform; acceso limitado a miembros y proveedores auditados", "Sedex Platform; el sitio debe ser miembro para que la auditoría se suba", "Invitación a la plataforma para su cuenta de comprador, o referencia del informe más ID del sitio"],
+          ["Instrumento de evaluación", "81 preguntas calificadas Sí / No / Parcial en 13 Áreas de Desempeño", "Código Base de ETI, convenios de la OIT y ley local; 2 o 4 pilares", "El alcance declarado en el informe — 2 pilares omite medioambiente y ética empresarial"],
+          ["Formato del resultado", "Nota de A a E; sin veredicto de apto o no apto", "Sin nota; no conformidades registradas en el CAPR", "El CAPR con evidencia de cierre, no la letra de la portada"],
+          ["Aritmética de vigencia", "Ciclo de dos años; seguimiento entre 2 y 12 meses tras una auditoría completa con nota inferior a B", "Sin caducidad fija; SMETA 7 (2024) es la versión metodológica vigente", "Informe con fecha menor a 12 meses y versión metodológica estampada"],
+          ["Quién puede auditar", "Firmas aprobadas a través de amfori, contratadas por el miembro", "Solo Affiliate Audit Companies; consultoras no afiliadas no están autorizadas", "Nombre de la firma auditora, verificado en la lista oficial antes de leer hallazgos"],
+          ["Bloque de identidad del sitio", "Razón social, dirección del sitio e identificador del sitio en la cabecera", "Nombre, dirección y referencia de empresa y sitio de Sedex", "Todos los campos cruzados contra licencia comercial y beneficiario del pedido"],
+          ["Cifra de plantilla", "El personal define el muestreo de entrevistas y el control de seguridad social", "Mismo papel — la muestra de entrevistas escala con la plantilla en planta", "Plantilla cuadrada contra la producción mensual antes de colocar el pedido"],
+          ["Idioma del informe", "Emitido en el idioma de trabajo de la auditoría", "Inglés, español o mandarín; los informes bilingües deben incluir inglés", "Una copia en inglés para que su equipo de cumplimiento lea los hallazgos"],
+          ["Cobertura específica para sombrerería", "El Área de Desempeño 7 cubre protecciones de máquina en costura y bordado", "El pilar de salud y seguridad cubre protecciones y evidencia de entrevistas", "Fotografías y registros de control de agujas, protecciones y extracción"],
+          ["Referencia de escala", "Más de 2.400 miembros, 58.000 proveedores, más de 40.000 auditorías sociales en 2024", "Base global de sitios; la membresía es condición para que la auditoría exista", "Dos referencias de compradores de su misma categoría de producto"],
+          ["Cruce de capacidad", "La plantilla declarada debe sostener la producción reclamada", "La misma prueba aplica al sitio auditado", "180 operarios de costura con 15 minutos de SMV ≈ 6.400 gorras al día; caja máster de 600 × 450 × 400 mm con 100 gorras y 0,108 CBM"]
+        ],
+        sections: [
+          {
+            heading: "1. Por Qué la Palabra 'Certificado' Debería Terminar la Conversación",
+            paragraphs: [
+              "Ambos esquemas publican la misma corrección, en lenguaje llano. amfori afirma que amfori BSCI no es una certificación y que solo sus miembros y los proveedores auditados pueden acceder y revisar los informes completos en la amfori Sustainability Platform (https://www.amfori.org/amfori-bsci/). Sedex describe SMETA como una metodología de mejora continua y no como una certificación, y señala que solo sus Affiliate Audit Companies designadas están autorizadas para realizarla (https://www.sedex.com/solutions/smeta-audit/). Ninguna de las dos organizaciones emite certificados y ninguna otorga un aprobado.",
+              "Ese solo hecho elimina casi toda la ambigüedad de una conversación con proveedor. Un documento titulado 'Certificado BSCI' con orla dorada no es un documento BSCI: en el mejor caso, un resumen no autorizado; en el peor, una plantilla vendida en una copistería. Una auditoría real produce un informe: una evaluación puntuada, una nota o un conjunto de no conformidades, un plan de acción correctiva y un bloque de identidad del sitio. Se lee como una inspección porque eso es. En el momento en que un vendedor reenvía un certificado sellado en lugar de un informe, ya ha aprendido algo sobre el vendedor, y no tiene que ver con el cumplimiento.",
+              "La lógica comercial explica la forma del sistema. amfori BSCI comparte datos de auditoría entre más de 2.400 miembros y 58.000 proveedores para que una auditoría social sirva a muchos compradores, y registró más de 40.000 auditorías sociales en 2024 en más de 120 países de aprovisionamiento. SMETA funciona con el mismo principio: un informe, compartido en la Sedex Platform, está pensado para reutilizarse en lugar de repetirse. Ambos son instrumentos de riesgo de costo compartido, no licencias. Un proveedor que no puede señalar un registro dentro de esas plataformas no está dentro del sistema, por muchas páginas de hallazgos que pueda producir."
+            ]
+          },
+          {
+            heading: "2. Lea el Bloque de Identidad Antes de Cualquier Hallazgo",
+            paragraphs: [
+              "Siete campos deciden si el resto del documento merece leerse: razón social, nombre y dirección del sitio, identificador del sitio, plantilla declarada, ventana y tipo de auditoría, firma auditora y posición en el ciclo (auditoría completa o de seguimiento). Un hallazgo significa algo solo cuando esos siete campos concuerdan entre sí y con su propio expediente. Quien salta directo a la sección de hallazgos está leyendo el informe de un edificio anónimo.",
+              "La sustitución más común no es un PDF falsificado: es un informe real del sitio equivocado. Una comercial cotiza desde una provincia y adjunta la auditoría de una planta asociada a dos mil kilómetros, revelada solo si usted pregunta. Nada en ese documento es falso; simplemente describe un edificio al que su pedido puede no entrar nunca. La contramedida es contractual más que forense: nombre el sitio auditado en el contrato de compraventa y en el pedido, exija aviso escrito antes de cualquier subcontratación e inspeccione la dirección que figura en el informe, no la oficina que lo envió.",
+              "La plantilla es la prueba de falsificación más barata que existe, porque es aritmética. Una gorra terminada pasa por unos 12 a 18 minutos estándar de costura entre todas sus operaciones; tome 15 minutos como valor de planificación. Una planta de 180 operarios de costura trabajando diez horas al día con 90% de eficiencia produce unas 6.400 gorras diarias, o aproximadamente 165.000 al mes en 26 días laborables. Un informe que declara 45 trabajadores no puede sostener una promesa de 300.000 gorras mensuales. Cuando las dos cifras están tan lejos, una de ellas pertenece a otro sitio, y la carga de explicar cuál recae en el vendedor.",
+              "La misma prueba corre al revés en el departamento de bordado. Una máquina de 20 cabezas que borda un logo frontal de 7.000 puntadas a 800 puntadas por minuto termina una gorra en unos 8,75 minutos de tiempo de cabezal, así que rinde alrededor de 135 gorras por hora, o 1.350 en un turno de diez horas. Dos máquinas así sostienen 2.700 gorras al día. Si la auditoría describe seis líneas de costura y ningún piso de bordado, el programa de frente en relieve se está subcontratando en otro lugar — lo cual está permitido, pero debe declararse, porque el subcontratista queda fuera de la auditoría que le mostraron."
+            ]
+          },
+          {
+            heading: "3. El Rastro Documental que Deja una Auditoría Real",
+            paragraphs: [
+              "Un solo PDF nunca es el expediente completo. En BSCI, el informe vive en la amfori Sustainability Platform y lleva una nota de A a E derivada de 81 preguntas en 13 Áreas de Desempeño, dentro de un ciclo de dos años: auditoría completa, luego seguimiento entre dos y doce meses si la nota queda por debajo de B, y la siguiente auditoría completa como máximo a los dos años para una A o una B. En SMETA, el informe se acompaña de un Corrective Action Plan Report, el auditado debe ser miembro de Sedex para que la auditoría exista en la plataforma, y SMETA 7 es la versión vigente de la metodología.",
+              "Seis controles forenses que aplicamos a cualquier PDF antes de leer un solo hallazgo. Primero, metadatos del archivo: el campo de productor y la marca de creación rara vez coinciden con las fechas del informe cuando el documento se ha armado en lugar de emitirse. Segundo, el anexo de puntuación: un informe BSCI lleva resultados pregunta por pregunta, no solo una portada con una letra. Tercero, la identidad del auditor, verificada contra las listas oficiales de firmas y no contra un logotipo. Cuarto, reutilización de referencia: el mismo número de informe bajo dos proveedores distintos es un archivo copiado. Quinto, cronología: una auditoría fechada antes de la constitución del auditado, o un seguimiento fechado antes de la auditoría completa. Sexto, idioma: un informe SMETA emitido en un idioma distinto del inglés debe ser bilingüe e incluir inglés, así que un PDF SMETA solo en mandarín está fuera de especificación antes de llegar a los hallazgos.",
+              "Después haga la aritmética de la acción correctiva, que dice más que la nota. Un informe con 40 no conformidades y un CAPR con cero cierres seis meses después describe un sitio que trata la auditoría como un documento y no como un proceso. Pida evidencia de cierre de los tres hallazgos más graves — fotografías, correcciones de nómina, registros de turnos revisados — y verifique las fechas. Una primera auditoría completa impecable en un sitio de costura mediano merece más escepticismo que una C con un plan de cierre creíble, porque una planta real de 180 operarios casi siempre tiene algo abierto.",
+              "La prueba decisiva es el acceso. Si el proveedor no puede invitar a su cuenta de comprador al informe en la plataforma, el informe no es suyo para compartirlo. No es una formalidad que se pueda obviar por simpatía con la fábrica: es el único paso que un archivo copiado no puede superar, porque ocurre dentro del sistema que emitió la auditoría y no en una cadena de correos."
+            ]
+          },
+          {
+            heading: "4. Las Puertas de Admisión que Aplicamos Antes de un Pedido",
+            paragraphs: [
+              "Nosotros no cosemos gorras. Como socio de aprovisionamiento y calidad con doce años de trabajo de exportación, nuestra tarea es calificar sitios, sostenerlos contra un estándar escrito, inspeccionar en nodos fijos y responder por los documentos de exportación. Los informes de auditoría son el primer filtro de esa secuencia, no el último, y valen exactamente lo que valen los controles independientes que los rodean. Cinco puertas, cada una con condición de paso, son lo que convierte un PDF en una decisión de admisión.",
+              "La primera puerta es la verificación en plataforma: el informe está vivo, el identificador del sitio coincide con el que pensamos usar y el auditor figura en la lista oficial. La segunda es el cruce de entidades: licencia comercial, licencia de exportación, beneficiario bancario y beneficiario del pedido nombran a la misma persona jurídica, y la dirección del sitio coincide con la que vamos a inspeccionar. La tercera es el cruce de alcance: la evaluación cubre corte y confección y bordado, porque una auditoría social de un inquilino de parque industrial mixto no prueba nada sobre una línea de sombrerería.",
+              "La cuarta puerta es la aritmética de capacidad, el mismo cálculo descrito antes, aplicado contra la promesa mensual del vendedor. La quinta es una visita física al sitio que realmente va a coser, donde cuatro registros importan más que cualquier certificado: dos salidas despejadas con la ruta de evacuación publicada; afiliación a la seguridad social cuadrada línea por línea contra la plantilla del informe; salarios, asistencia y registros de horas cuadrados en tres vías, porque las horas no pagadas son el hallazgo que más suele esconderse entre esos tres documentos; y registros de control de agujas y protecciones de máquina en el piso de bordado, que es donde un sitio de sombrerería se diferencia de uno de confección.",
+              "La sexta puerta es comercial y es la que los compradores se saltan: el cierre de acciones correctivas antes de liberar producción. Muestreamos los tres hallazgos abiertos más graves, exigimos evidencia de cierre y reinspeccionamos al 30% de la producción. Después atamos el expediente de auditoría al embarque físico: el mismo sitio cose el pedido, el mismo sitio aparece en el packing list y la especificación de caja cotizada (600 × 450 × 400 mm, 100 gorras, 0,108 CBM en una construcción estructurada) es la que se carga. Una auditoría que no se puede conectar con la caja que tiene delante es lectura de contexto."
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "Mi proveedor me envió un informe BSCI en PDF. ¿Es verificación suficiente?",
+            a: "No, y el propio esquema lo dice. amfori restringe el acceso a los informes completos a sus miembros y a los proveedores auditados en la amfori Sustainability Platform, así que un archivo en su bandeja de entrada no tiene cadena de custodia. Pida una invitación a la plataforma para su cuenta de comprador, o verifique el identificador del sitio y la firma auditora directamente, y luego revise el ciclo: una auditoría completa abre un ciclo de dos años y una nota inferior a B exige seguimiento entre dos y doce meses. Si el documento es un 'certificado', no es un documento de amfori — BSCI no es una certificación, explícitamente."
+          },
+          {
+            q: "¿Cómo sé que un informe SMETA lo realizó un auditor real?",
+            a: "Verifique la firma auditora contra la lista publicada por Sedex de Affiliate Audit Companies antes de leer cualquier hallazgo. Solo esas empresas y sus auditores están aprobados para usar la metodología SMETA, y Sedex declara que las empresas no AAC y las personas no afiliadas no están autorizadas a ofrecer servicios relacionados con Sedex o SMETA. Después confirme que el sitio es miembro de Sedex, porque de lo contrario la auditoría no puede subirse a la plataforma, pida el Corrective Action Plan Report junto al informe y revise la versión: SMETA 7 es la vigente. Hoy cerca del 70% de las auditorías SMETA son de 4 pilares, así que un informe de 2 pilares deja medioambiente y ética empresarial sin evaluar."
+          },
+          {
+            q: "El informe muestra nota A. ¿Puedo saltarme el resto de la diligencia debida?",
+            a: "No. Una nota describe una evaluación en un momento del tiempo contra 81 preguntas, y una A o una B solo le cubre hasta la siguiente auditoría completa, que debe ocurrir como máximo dos años después de la anterior. Dos cosas importan más que la letra: si la entidad y el sitio auditados son los que van a coser su pedido, y si las acciones correctivas de esa auditoría se cerraron de verdad. Una A de un sitio que no figura en su pedido, o una A cuyos hallazgos abiertos nunca se evidenciaron, no traslada ningún riesgo fuera de usted."
+          }
+        ],
+        interlinks: [
+          { href: "/custom-5-panel-caps-manufacturer", label: "Gorras de 5 Paneles", desc: "Construcciones A-Frame y camp colocadas solo en sitios cuyo expediente de auditoría pasa las cinco puertas." },
+          { href: "/custom-dad-hats-manufacturer", label: "Gorras Dad Personalizadas", desc: "Programas en sarga lavada sin estructura, donde el sitio auditado, y no la muestra, decide quién corre el pedido." },
+          { href: "/custom-beanies-manufacturer", label: "Gorros de Punto Personalizados", desc: "Programas de tricot plano y jacquard con calificación del sitio de tricotaje y registros de control de agujas." },
+          { href: "/top-hat-manufacturers-in-china", label: "Fabricantes de Gorras en China", desc: "Cómo difieren los clústeres de Hebei, Guangdong y Zhejiang en cobertura de auditoría, MOQ y papeleo de exportación." },
+          { href: "/blog/vet-hat-manufacturer-checklist", label: "Evaluar un Fabricante de Gorras", desc: "La lista de verificación más amplia en la que encaja este módulo de auditoría, de licencias a aprobación de muestra." },
+          { href: "/guide/importing-custom-hats-from-china", label: "Importar Gorras Personalizadas de China", desc: "Tratamiento arancelario del HS 6505.00 y documentos que viajan junto al expediente de auditoría." }
         ]
       }
     }
