@@ -1138,7 +1138,99 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
           { href: "/blog/vet-hat-manufacturer-checklist", label: "Vetting a Hat Manufacturer", desc: "The wider supplier checklist this audit module plugs into, from licence checks to sample approval." },
           { href: "/guide/importing-custom-hats-from-china", label: "Importing Custom Hats from China", desc: "HS 6505.00 duty treatment and the documents that travel alongside the audit file." }
         ]
-      }
+      },
+      "5-panel-a-frame-caps-seam-free-3d-puff-engineering": {
+        slug: "5-panel-a-frame-caps-seam-free-3d-puff-engineering",
+        category: "Construction",
+        readTime: "12 min read",
+        published: "2026-12-14",
+        updated: "2026-12-14",
+        heroBadge: "Cap Engineering · A-Frame & 3D Puff",
+        title: "5-Panel A-Frame Caps: Seam-Free Fronts & 3D Puff Build",
+        subtitle:
+          "A five-panel A-frame front is not a styling preference. It is the only construction that hands a 90 mm 3D puff logo an uninterrupted plane, because a six-panel crown puts a vertical seam exactly where the embroidery has to lie flat. What follows is the panel geometry, the buckram and fusing window behind the silhouette, and the foam arithmetic that decides whether a 6 mm relief survives sampling, bulk and the carton.",
+        metaDesc:
+          "Why streetwear brands specify 5-panel A-frame caps: no centre seam under a 90 mm 3D puff logo, 120 g/m² buckram at 145 °C, and 4-6 mm foam relief.",
+        takeawaysTitle: "Five Engineering Facts That Decide an A-Frame Programme",
+        takeaways: [
+          "The centre front seam of a six-panel crown is a 1.5-2.5 mm ridge, and a foam block laid across it cannot sit level. The embroidery foot rides up on one side, satin borders drift, and the seam telegraphs through the foam as a visible step.",
+          "Measured on a surface plate with a straight edge, a six-panel front deviates 1.8-3.0 mm at the centre seam; a correctly fused A-frame front deviates under 0.8 mm. That number, not the silhouette, is what the 3D puff is actually sitting on.",
+          "Rigidity in an A-frame comes from a double layer of 120 g/m² HDPE-coated woven buckram in the front panel only, fused at 145 °C, 2.5 bar for 18 s. Under 130 °C the HDPE never fully wets out; over 160 °C it migrates into the twill face and leaves a permanent sheen.",
+          "Foam has to be die-cut 1.5 mm inside the artwork edge, not to it. An inset below 1 mm leaves raw EVA visible between satin stitches at the tightest curve, which is the single most common 3D puff defect in incoming samples.",
+          "A 90 x 55 mm puff logo runs 14,000-18,000 stitches. On a 20-head machine each additional 1,000 stitches adds roughly 40-60 seconds of head time, so relief height is a costing decision as much as a design one.",
+        ],
+        tableTitle: "A-Frame vs Six-Panel vs Camp: Construction Parameters That Change the Logo",
+        tableHead: ["Parameter", "5-Panel A-Frame", "6-Panel Structured", "5-Panel Camp"],
+        tableRows: [
+          ["Front panel pieces", "1 single cut, grain-aligned", "2 mirrored panels", "1 single cut, soft crown"],
+          ["Centre seam under logo", "None", "Present - 1.5-2.5 mm ridge", "None"],
+          ["Maximum 3D puff relief", "4-6 mm", "2.5-3.5 mm before seam intrusion", "3-4 mm, needs backing"],
+          ["Buckram specification", "120 g/m² HDPE-coated woven, 2 layers front only", "120 g/m², 2 layers front and 1 layer sides", "None - unstructured"],
+          ["Fusing window", "145 °C / 2.5 bar / 18 s", "145 °C / 2.5 bar / 18 s", "Not applicable"],
+          ["Front flatness (surface plate)", "Under 0.8 mm deviation", "1.8-3.0 mm at the seam", "Under 1.2 mm, no rigidity"],
+          ["Uninterrupted logo width", "Up to 90 mm", "55 mm before the seam intrudes", "80 mm, relief limited by crown collapse"],
+          ["Crown height, brim seam to apex", "95-105 mm", "100-110 mm", "85-95 mm"],
+          ["Shell fabric weight", "260-300 g/m² cotton twill", "280-320 g/m² cotton twill", "180-220 g/m² washed twill"],
+          ["Finished cap weight", "88-96 g", "95-105 g", "72-82 g"],
+          ["Export carton", "600 x 450 x 400 mm / 100 pcs / 0.108 CBM", "600 x 450 x 400 mm / 100 pcs / 0.108 CBM", "600 x 450 x 400 mm / 100 pcs / 0.108 CBM"],
+        ],
+        sections: [
+          {
+            heading: "1. The Centre Seam Is the Real Constraint on 3D Puff",
+            paragraphs: [
+              "A six-panel crown joins two mirrored front panels with a vertical seam running from the brim edge to the apex, straight through the centre front. That seam is not a cosmetic line: it is a 1.5-2.5 mm ridge of folded, doubled fabric plus its stitch row. Lay a 2-3 mm EVA foam block across it and the foam cannot sit level, because one half of the block is resting on a ridge. The embroidery foot rides up on one side, the satin border drifts off the artwork line, and the seam telegraphs through the finished relief as a visible step. Buyers see it as a quality failure; it is actually a construction mismatch decided long before the digitising file.",
+              "The measurement is easy to reproduce and it ends the argument faster than any sample photo. Lay the cap on a surface plate, press the crown down lightly so the brim sits flush, and run a straight edge across the front panel above the brim seam. On a six-panel front the gap peaks at the centre seam between 1.8 and 3.0 mm. On a correctly fused A-frame front the same gap stays under 0.8 mm across the full width. Ask for that number in the sample report, not a photo of the cap on a mannequin.",
+              "Six panels still work, and plenty of programmes should stay six-panel: a structured snapback with a 45 mm flat-embroidered mark, or a two-colour front where the design deliberately straddles the seam as a graphic device. The constraint appears above roughly 55 mm of logo width or 3.5 mm of relief. Beyond that point the seam wins, and no amount of digitising compensation fixes a physical ridge under the foot.",
+            ]
+          },
+          {
+            heading: "2. What the A Actually Describes",
+            paragraphs: [
+              "The A-frame front panel is a single piece cut as a shallow trapezoid: wider along the brim edge, narrower at the apex. That taper is the letter A, and it is also what lifts the crown. A typical adult front panel runs 190-200 mm along the base and 95-105 mm at the apex, giving a crown height of 95-105 mm measured from the brim seam to the highest point. Because the front is one piece, there is no seam allowance at the centre to absorb tension, so the panel must be cut with the fabric grain running true; a two-degree grain deviation that would be invisible on a six-panel front shows up after fusing as a crown that twists to one side.",
+              "Rigidity comes from the interlining, not the fabric. The specification we hold on A-frame programmes is a double layer of 120 g/m² HDPE-coated woven buckram in the front panel only, with a single layer in the side and back panels so the cap still collapses at the rear. Fusing runs at 145 °C, 2.5 bar for 18 s. That window is narrow for a reason: below 130 °C the HDPE coating does not fully wet out and the laminate delaminates after two or three steam settings, while above 160 °C the polymer migrates into the twill face and leaves a glossy patch that no amount of brushing removes. The measurable result of getting it right is a cantilever bending length of 4.6-5.2 cm on the fused laminate against 2.0-2.6 cm unfused.",
+              "Crown shape and panel count interact with the seam allowance in ways that only show up at bulk. A five-panel A-frame needs its side panels cut on the bias relative to the front so the crown curves back naturally; cut straight, the cap reads as a bucket. This is the kind of decision that belongs in the pre-production sample sign-off, together with the fused flatness figure and the crown height, because it cannot be corrected after the fabric is cut.",
+            ]
+          },
+          {
+            heading: "3. Foam Geometry: The Arithmetic Behind 4-6 mm",
+            paragraphs: [
+              "A 6 mm relief is not a single 6 mm foam sheet. It is two laminated layers, usually 3 mm plus 3 mm of EVA at 60-80 kg/m³, because a single thick sheet compresses unevenly at the edges and leaves the border looking chewed. The die-cut outline must be inset roughly 1.5 mm inside the artwork edge. That inset is what allows the satin border - a 4.5-5.5 mm wide column at 0.4 mm row spacing, run in two or three passes - to wrap the foam edge completely. Take the inset below 1 mm and raw EVA shows between stitches at the tightest curve of the outline, which is the defect that most often sends a first sample back.",
+              "Foam compresses under thread tension, so the digitising has to compensate rather than the machine operator. Fill stitching at 0.35 mm row spacing with a 40 wt polyester pulls the foam down by roughly 15-20% of its thickness; the file is therefore built with about 1.2x height compensation on the fill so the finished relief lands at the target 4-6 mm rather than 3 mm. A 0.05 mm water-soluble topping film goes over the foam before the satin runs, because without it the satin columns sink into the EVA and the border loses its edge entirely. The film is washed out afterwards, which is why the wash test belongs in the sample protocol and not only in the compliance file.",
+              "Stitch count is where relief becomes cost. A 90 x 55 mm puff logo runs 14,000-18,000 stitches depending on letterform density; a 4 mm relief version of the same artwork lands near the bottom of that range and a 6 mm version near the top, because the taller the foam, the wider the border and the more underlay the file needs to stop the foam shifting. On a 20-head machine every additional 1,000 stitches adds roughly 40-60 seconds of head time. Converting a 4 mm programme to 6 mm across a 5,000-piece order is therefore a real line-time change, and it should be quoted as one rather than absorbed silently.",
+            ]
+          },
+          {
+            heading: "4. The Five Gates We Run Before Bulk Release",
+            paragraphs: [
+              "We do not sew caps. As a sourcing and quality partner with twelve years of export work behind us, the job is to write the standard, qualify the site that will meet it, inspect at fixed nodes and carry the export documents. On an A-frame programme the standard is written in millimetres and bars, which makes it auditable in a way that a reference photo never is. Five gates, each with a pass condition, are what separate a signed-off sample from a bulk run that still looks like the sample.",
+              "Gate one is front flatness: under 0.8 mm deviation on a surface plate, measured on three caps per lot, not one. Gate two is relief: a depth gauge reading at four points across the logo, target 4-6 mm with a plus or minus 0.3 mm tolerance, and the same four points recorded on the approved sample so there is a physical reference. Gate three is foam edge coverage, inspected at 3x magnification around the full border for exposed EVA. Gate four is the wash protocol: three domestic cycles to ISO 6330 followed by perspiration colourfastness to ISO 105-E04, checking for foam migration, border fray and any halo the foam may bleed into pale twill. Gate five is the carton: 600 x 450 x 400 mm, 100 caps, 0.108 CBM, caps nested crown-to-crown with tissue between, because a stack of A-frame fronts loaded crown-down is how a 6 mm relief arrives flattened.",
+              "The equipment behind all of this belongs to the sites we place work with, not to us, and that distinction is the point of the audit. The embroidery floors we qualify run multi-head Barudan or Tajima machines, which we verify on site during the factory visit rather than assume from a brochure, and the same visit checks needle-control records, machine guarding and the steam setting equipment used to bring the crown back after fusing. A supplier who cannot show you the fusing press parameters and the last three lot inspection sheets is asking you to accept the silhouette as evidence. It is not evidence. The numbers are.",
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "Can a six-panel cap carry a 3D puff logo at all?",
+            a: "Yes, within limits. Below roughly 55 mm of logo width and 3.5 mm of relief, a six-panel crown handles puff acceptably, and the seam can even be used deliberately as a graphic split. The problem starts when the logo is wide enough that the seam ridge sits under a large flat area of foam: the foot rides up, the border drifts and the seam shows through the relief. If a brand wants a 90 mm front mark at 5-6 mm, the construction has to change to a single-piece front rather than the file being re-digitised harder.",
+          },
+          {
+            q: "Why is the foam die-cut smaller than the artwork?",
+            a: "Because the satin border has to wrap the foam edge. At a 1.5 mm inset, a 4.5-5.5 mm satin column covers the EVA edge completely and the outline reads as a clean raised shape. Reduce the inset below 1 mm and raw foam becomes visible between stitches at the tightest curves, which is the most common 3D puff defect in first samples. The inset is a fixed part of our A-frame standard because it is cheap to specify and expensive to fix after bulk.",
+          },
+          {
+            q: "Does a taller puff always mean a better logo?",
+            a: "No, and it is usually a costing question first. Going from 4 mm to 6 mm means a wider border, more underlay and a stitch count that moves from the low end of the 14,000-18,000 range to the high end for the same 90 x 55 mm artwork, which adds machine time on every piece. At 6 mm the relief also becomes more sensitive to carton packing, since crown-down stacking compresses foam that has no chance to recover. Specify the height the design actually needs, then hold it with a depth-gauge reading on the approved sample.",
+          }
+        ],
+        interlinks: [
+          { href: "/custom-5-panel-caps-manufacturer", label: "Custom 5-Panel A-Frame Caps", desc: "The full A-frame programme: single-piece fronts, 120 g/m² double-layer buckram and 3D puff placement held to a measured flatness standard." },
+          { href: "/custom-dad-hats-manufacturer", label: "Custom Dad Hats", desc: "Unstructured washed-twill builds where a soft crown changes which embroidery survives - and which relief heights are honest." },
+          { href: "/custom-beanies-manufacturer", label: "Custom Beanies", desc: "Flat-knit and jacquard programmes where patch and embroidery decisions follow a different set of thickness rules." },
+          { href: "/compare/5-panel-vs-6-panel-caps", label: "5-Panel vs 6-Panel Caps", desc: "Panel count, seam geometry and crown height compared across both constructions." },
+          { href: "/materials", label: "Cap Fabrics & Materials", desc: "Twill weights, buckram grades and foam specifications used across our headwear programmes." },
+          { href: "/blog/structured-vs-unstructured-caps-buckram-embroidery", label: "Buckram Rigidity & Stitch Maximums", desc: "The interlining and stitch-count engineering that sits underneath this A-frame specification." }
+        ]
+      },
     },
     es: {
     "hat-sample-approval-guide": {
@@ -2237,6 +2329,100 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
           { href: "/blog/vet-hat-manufacturer-checklist", label: "Evaluar un Fabricante de Gorras", desc: "La lista de verificación más amplia en la que encaja este módulo de auditoría, de licencias a aprobación de muestra." },
           { href: "/guide/importing-custom-hats-from-china", label: "Importar Gorras Personalizadas de China", desc: "Tratamiento arancelario del HS 6505.00 y documentos que viajan junto al expediente de auditoría." }
         ]
-      }
+      },
+      "5-panel-a-frame-caps-seam-free-3d-puff-engineering": {
+        slug: "5-panel-a-frame-caps-seam-free-3d-puff-engineering",
+        category: "Confección",
+        readTime: "12 min de lectura",
+        published: "2026-12-14",
+        updated: "2026-12-14",
+        heroBadge: "Ingeniería de Gorras · A-Frame y 3D Puff",
+        title: "Gorras 5 Paneles A-Frame: Frente sin Costura y 3D Puff",
+        subtitle:
+          "Un frente de cinco paneles tipo A-frame no es una preferencia estética. Es la única construcción que entrega a un logo 3D puff de 90 mm una superficie sin interrupciones, porque una copa de seis paneles coloca una costura vertical justo donde el bordado necesita quedar plano. A continuación, la geometría del panel, el buckram y la ventana de termofijado que sostienen la silueta, y la aritmética de la espuma que decide si un relieve de 6 mm sobrevive a la muestra, al volumen y a la caja.",
+        metaDesc:
+          "Por qué las marcas streetwear piden gorras A-Frame de 5 paneles: sin costura bajo un 3D puff de 90 mm, buckram de 120 g/m² a 145 °C y relieve de 4-6 mm.",
+        serpDesc:
+          "Por qué las marcas streetwear piden gorras A-Frame de 5 paneles: sin costura bajo un 3D puff de 90 mm, buckram de 120 g/m² a 145 °C y relieve de 4-6 mm.",
+        takeawaysTitle: "Cinco Datos de Ingeniería que Deciden un Programa A-Frame",
+        takeaways: [
+          "La costura central de una copa de seis paneles es una cresta de 1,5 a 2,5 mm, y un bloque de espuma colocado encima no puede quedar nivelado. El pie de bordado sube de un lado, el borde satén se desvía y la costura se transparenta en el relieve como un escalón visible.",
+          "Medido sobre mármol con regla de precisión, un frente de seis paneles se desvía entre 1,8 y 3,0 mm en la costura central; un frente A-frame correctamente termofijado se desvía menos de 0,8 mm. Ese número, no la silueta, es lo que realmente sostiene el 3D puff.",
+          "La rigidez del A-frame viene de dos capas de buckram tejido con recubrimiento HDPE de 120 g/m² solo en el panel frontal, termofijadas a 145 °C y 2,5 bar durante 18 s. Por debajo de 130 °C el HDPE no moja del todo; por encima de 160 °C migra a la cara del sarga y deja un brillo permanente.",
+          "La espuma debe troquelarse unos 1,5 mm por dentro del borde del diseño, no justo sobre él. Un margen inferior a 1 mm deja EVA crudo visible entre puntadas en la curva más cerrada, que es el defecto de 3D puff más frecuente en muestras entrantes.",
+          "Un logo puff de 90 x 55 mm consume entre 14.000 y 18.000 puntadas. En una máquina de 20 cabezas, cada 1.000 puntadas adicionales suman unos 40-60 segundos de tiempo de cabezal, así que la altura del relieve es una decisión de coste tanto como de diseño.",
+        ],
+        tableTitle: "A-Frame vs Seis Paneles vs Camp: Parámetros que Cambian el Logo",
+        tableHead: ["Parámetro", "5 Paneles A-Frame", "6 Paneles Estructurada", "5 Paneles Camp"],
+        tableRows: [
+          ["Piezas del panel frontal", "1 corte único, hilo alineado", "2 paneles espejados", "1 corte único, copa blanda"],
+          ["Costura central bajo el logo", "Ninguna", "Presente - cresta de 1,5-2,5 mm", "Ninguna"],
+          ["Relieve máximo de 3D puff", "4-6 mm", "2,5-3,5 mm antes de la intrusión", "3-4 mm, requiere refuerzo"],
+          ["Especificación de buckram", "120 g/m² tejido con HDPE, 2 capas solo al frente", "120 g/m², 2 capas al frente y 1 en laterales", "Ninguno - sin estructura"],
+          ["Ventana de termofijado", "145 °C / 2,5 bar / 18 s", "145 °C / 2,5 bar / 18 s", "No aplica"],
+          ["Planitud del frente (mármol)", "Menos de 0,8 mm de desviación", "1,8-3,0 mm en la costura", "Menos de 1,2 mm, sin rigidez"],
+          ["Ancho de logo sin interrupción", "Hasta 90 mm", "55 mm antes de la costura", "80 mm, relieve limitado por el colapso de copa"],
+          ["Altura de copa, costura a vértice", "95-105 mm", "100-110 mm", "85-95 mm"],
+          ["Peso del tejido exterior", "260-300 g/m² sarga de algodón", "280-320 g/m² sarga de algodón", "180-220 g/m² sarga lavada"],
+          ["Peso de la gorra terminada", "88-96 g", "95-105 g", "72-82 g"],
+          ["Caja de exportación", "600 x 450 x 400 mm / 100 uds / 0,108 CBM", "600 x 450 x 400 mm / 100 uds / 0,108 CBM", "600 x 450 x 400 mm / 100 uds / 0,108 CBM"],
+        ],
+        sections: [
+          {
+            heading: "1. La Costura Central es la Verdadera Restricción del 3D Puff",
+            paragraphs: [
+              "Una copa de seis paneles une dos paneles frontales espejados con una costura vertical que corre desde el borde de la visera hasta el vértice, justo por el centro del frente. Esa costura no es una línea estética: es una cresta de 1,5 a 2,5 mm de tejido doblado y duplicado más su hilera de puntadas. Coloque encima un bloque de EVA de 2-3 mm y la espuma no puede quedar nivelada, porque la mitad del bloque descansa sobre una cresta. El pie de bordado sube de un lado, el borde satén se sale de la línea del diseño y la costura se transparenta en el relieve terminado como un escalón visible. El comprador lo lee como fallo de calidad; en realidad es un desajuste de construcción decidido mucho antes del archivo de digitalizado.",
+              "La medición es fácil de reproducir y cierra la discusión más rápido que cualquier foto de muestra. Apoye la gorra sobre mármol, presione la copa ligeramente para que la visera asiente y pase una regla de precisión por el panel frontal sobre la costura de la visera. En un frente de seis paneles la holgura llega a su máximo en la costura central, entre 1,8 y 3,0 mm. En un frente A-frame bien termofijado esa misma holgura se mantiene por debajo de 0,8 mm en todo el ancho. Pida ese número en el informe de muestra, no una foto de la gorra en un maniquí.",
+              "Seis paneles siguen funcionando, y muchos programas deben quedarse ahí: un snapback estructurado con una marca bordada plana de 45 mm, o un frente a dos colores donde el diseño cruza la costura a propósito como recurso gráfico. La restricción aparece por encima de unos 55 mm de ancho de logo o 3,5 mm de relieve. Más allá de ese punto gana la costura, y ninguna compensación de digitalizado arregla una cresta física bajo el pie.",
+            ]
+          },
+          {
+            heading: "2. Qué Describe Realmente la A",
+            paragraphs: [
+              "El panel frontal A-frame es una pieza única cortada en trapecio suave: más ancho en el borde de la visera, más estrecho en el vértice. Ese estrechamiento es la letra A, y también es lo que eleva la copa. Un panel frontal adulto típico mide 190-200 mm en la base y 95-105 mm en el vértice, lo que da una altura de copa de 95-105 mm medida desde la costura de la visera hasta el punto más alto. Como el frente es una sola pieza, no hay margen de costura en el centro que absorba tensión, así que el panel debe cortarse con el hilo del tejido bien alineado; una desviación de dos grados que pasaría inadvertida en un frente de seis paneles se manifiesta tras el termofijado como una copa torcida hacia un lado.",
+              "La rigidez viene de la entretela, no del tejido. La especificación que sostenemos en programas A-frame es doble capa de buckram tejido con recubrimiento HDPE de 120 g/m² solo en el panel frontal, con una sola capa en laterales y trasera para que la gorra siga colapsando atrás. El termofijado corre a 145 °C, 2,5 bar durante 18 s. Esa ventana es estrecha por una razón: por debajo de 130 °C el recubrimiento HDPE no moja del todo y el laminado se despega tras dos o tres planchados con vapor, mientras que por encima de 160 °C el polímero migra a la cara del sarga y deja una mancha brillante que ningún cepillo elimina. El resultado medible de acertar es una longitud de flexión en voladizo de 4,6-5,2 cm en el laminado termofijado frente a 2,0-2,6 cm sin fijar.",
+              "La forma de la copa y el número de paneles interactúan con el margen de costura de maneras que solo aparecen en volumen. Un A-frame de cinco paneles necesita sus paneles laterales cortados al bies respecto al frontal para que la copa curve hacia atrás con naturalidad; cortados rectos, la gorra se lee como un cubo. Es el tipo de decisión que pertenece a la aprobación de la muestra de preproducción, junto con la cifra de planitud del laminado y la altura de copa, porque no se corrige después de cortar el tejido.",
+            ]
+          },
+          {
+            heading: "3. Geometría de la Espuma: la Aritmética Detrás de 4-6 mm",
+            paragraphs: [
+              "Un relieve de 6 mm no es una plancha de espuma de 6 mm. Son dos capas laminadas, normalmente 3 mm más 3 mm de EVA de 60-80 kg/m³, porque una sola plancha gruesa se comprime de forma desigual en los bordes y deja el contorno con aspecto mordido. El troquel debe quedar unos 1,5 mm por dentro del borde del diseño. Ese margen es lo que permite que el borde satén - una columna de 4,5-5,5 mm de ancho con 0,4 mm de paso entre hileras, en dos o tres pasadas - envuelva por completo el canto de la espuma. Baje el margen por debajo de 1 mm y el EVA crudo aparece entre puntadas en la curva más cerrada del contorno, que es el defecto que más devuelve una primera muestra.",
+              "La espuma se comprime bajo la tensión del hilo, así que la compensación va en el digitalizado y no en el operario. El relleno a 0,35 mm de paso con poliéster 40 wt hunde la espuma entre un 15% y un 20% de su espesor; el archivo se construye por tanto con una compensación de altura de aproximadamente 1,2x en el relleno, para que el relieve final llegue a los 4-6 mm objetivo y no a 3 mm. Sobre la espuma se coloca una película hidrosoluble de 0,05 mm antes de correr el satén, porque sin ella las columnas satén se hunden en el EVA y el borde pierde el filo por completo. La película se lava después, y por eso el protocolo de lavado pertenece a la aprobación de muestra y no solo al expediente de cumplimiento.",
+              "El número de puntadas es donde el relieve se convierte en coste. Un logo puff de 90 x 55 mm consume entre 14.000 y 18.000 puntadas según la densidad de las letras; la versión de 4 mm del mismo diseño queda cerca del extremo bajo del rango y la de 6 mm cerca del alto, porque cuanto más alta la espuma, más ancho el borde y más base necesita el archivo para que la espuma no se desplace. En una máquina de 20 cabezas, cada 1.000 puntadas adicionales suman unos 40-60 segundos de tiempo de cabezal. Pasar un programa de 4 mm a 6 mm en un pedido de 5.000 piezas es por tanto un cambio real de tiempo de línea, y debe cotizarse como tal en lugar de absorberse en silencio.",
+            ]
+          },
+          {
+            heading: "4. Las Cinco Puertas que Aplicamos Antes de Liberar Volumen",
+            paragraphs: [
+              "Nosotros no cosemos gorras. Como socio de aprovisionamiento y calidad con doce años de trabajo de exportación, la tarea es escribir el estándar, calificar el sitio que lo cumplirá, inspeccionar en nodos fijos y responder por los documentos de exportación. En un programa A-frame el estándar se escribe en milímetros y bares, lo que lo hace auditable de una forma que una foto de referencia nunca logra. Cinco puertas, cada una con condición de paso, son lo que separa una muestra aprobada de un volumen que todavía se parece a la muestra.",
+              "La primera puerta es la planitud del frente: menos de 0,8 mm de desviación sobre mármol, medida en tres gorras por lote, no en una. La segunda es el relieve: lectura con calibre de profundidad en cuatro puntos del logo, objetivo 4-6 mm con tolerancia de más menos 0,3 mm, y los mismos cuatro puntos registrados en la muestra aprobada para tener una referencia física. La tercera es la cobertura del canto de espuma, revisada a 3x de aumento en todo el contorno para detectar EVA expuesto. La cuarta es el protocolo de lavado: tres ciclos domésticos según ISO 6330 y después solidez al sudor según ISO 105-E04, buscando migración de espuma, deshilachado del borde y cualquier halo que la espuma pueda sangrar en sarga clara. La quinta es la caja: 600 x 450 x 400 mm, 100 gorras, 0,108 CBM, apiladas copa contra copa con papel entre piezas, porque una pila de frentes A-frame cargada con la copa hacia abajo es exactamente cómo llega aplanado un relieve de 6 mm.",
+              "El equipamiento detrás de todo esto pertenece a los sitios con los que colocamos trabajo, no a nosotros, y esa distinción es justamente el sentido de la auditoría. Los pisos de bordado que calificamos operan máquinas multicabezal Barudan o Tajima, que verificamos en la visita a planta en lugar de suponer a partir de un folleto, y la misma visita revisa registros de control de agujas, protecciones de máquina y el equipo de planchado con vapor que devuelve la forma a la copa tras el termofijado. Un proveedor que no puede mostrarle los parámetros de la prensa de termofijado y las últimas tres hojas de inspección por lote le está pidiendo que acepte la silueta como evidencia. No es evidencia. Los números sí.",
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "¿Puede una gorra de seis paneles llevar un logo 3D puff?",
+            a: "Sí, dentro de límites. Por debajo de unos 55 mm de ancho de logo y 3,5 mm de relieve, una copa de seis paneles admite puff de forma aceptable, e incluso la costura puede usarse a propósito como división gráfica. El problema empieza cuando el logo es lo bastante ancho para que la cresta quede bajo una superficie grande de espuma: el pie sube, el borde se desvía y la costura se transparenta. Si la marca quiere una marca frontal de 90 mm a 5-6 mm, hay que cambiar la construcción a un frente de una sola pieza, no re-digitalizar el archivo con más fuerza.",
+          },
+          {
+            q: "¿Por qué la espuma se troquela más pequeña que el diseño?",
+            a: "Porque el borde satén tiene que envolver el canto de la espuma. Con 1,5 mm de margen, una columna satén de 4,5-5,5 mm cubre por completo el canto del EVA y el contorno se lee como una forma realzada limpia. Si el margen baja de 1 mm, la espuma cruda se ve entre puntadas en las curvas más cerradas, el defecto de 3D puff más común en primeras muestras. El margen es parte fija de nuestro estándar A-frame porque es barato de especificar y caro de corregir tras el volumen.",
+          },
+          {
+            q: "¿Un puff más alto significa siempre un mejor logo?",
+            a: "No, y normalmente es primero una cuestión de coste. Pasar de 4 mm a 6 mm implica borde más ancho, más base y un número de puntadas que se mueve del extremo bajo del rango de 14.000-18.000 al alto para el mismo diseño de 90 x 55 mm, lo que suma tiempo de máquina en cada pieza. A 6 mm el relieve también se vuelve más sensible al embalaje, porque apilar copa abajo comprime una espuma que ya no tiene ocasión de recuperarse. Especifique la altura que el diseño realmente necesita y sostenla con una lectura de calibre en la muestra aprobada.",
+          }
+        ],
+        interlinks: [
+          { href: "/custom-5-panel-caps-manufacturer", label: "Gorras A-Frame de 5 Paneles", desc: "El programa A-frame completo: frente de una pieza, buckram doble de 120 g/m² y 3D puff sujeto a un estándar de planitud medido." },
+          { href: "/custom-dad-hats-manufacturer", label: "Gorras Dad Personalizadas", desc: "Construcciones en sarga lavada sin estructura, donde la copa blanda cambia qué bordado sobrevive y qué relieve es honesto." },
+          { href: "/custom-beanies-manufacturer", label: "Gorros de Punto Personalizados", desc: "Programas de tricot plano y jacquard donde las decisiones de parche y bordado siguen otras reglas de espesor." },
+          { href: "/compare/5-panel-vs-6-panel-caps", label: "5 Paneles vs 6 Paneles", desc: "Número de paneles, geometría de costura y altura de copa comparados entre ambas construcciones." },
+          { href: "/materials", label: "Tejidos y Materiales", desc: "Gramajes de sarga, grados de buckram y especificaciones de espuma usados en nuestros programas." },
+          { href: "/blog/structured-vs-unstructured-caps-buckram-embroidery", label: "Rigidez de Buckram y Máximos de Puntada", desc: "La ingeniería de entretela y puntadas que subyace a esta especificación A-frame." }
+        ]
+      },
     }
   };
