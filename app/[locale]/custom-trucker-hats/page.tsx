@@ -8,6 +8,8 @@ import { COMPARISON_LINKS } from "../../lib/comparison-links";
 import { NavCompareMenu } from "../../components/NavCompareMenu";
 import { NavProductsMenu } from "../../components/NavProductsMenu";
 import { ShippingCalculator } from "../../components/ShippingCalculator";
+import { DirectAnswer } from "../../components/FirstScreen";
+import { PLACEHOLDER_PRICES, referenceConfigLine } from "../../lib/pricing";
 
 const CONTENT = {
   en: {
@@ -245,6 +247,20 @@ export default function TruckerPage() {
           </div>
         </div>
       </section>
+
+      <DirectAnswer
+        verdict={lang === "es"
+          ? "¿Gorras trucker para promo o beverage? Frentes de espuma, malla trasera transpirable y su logo bien bordado. MOQ 200 uds, muestra en 7 días."
+          : "Promo or beverage trucker hats? Foam fronts, breathable mesh backs and your logo done right — up to $6.80 FOB at 200 pcs. MOQ 200, 7-day samples."}
+        detail={lang === "es"
+          ? `Desde ${PLACEHOLDER_PRICES.fobFrom} FOB · ${referenceConfigLine("es")}. Envíe su cantidad y artwork para una cotización por escrito en 2 h.`
+          : `From ${PLACEHOLDER_PRICES.fobFrom} FOB · ${referenceConfigLine("en")}. Send your qty and artwork for a written quote within 2 hours.`}
+        ctaLabel={lang === "es" ? "Cotizar por WhatsApp · 2h" : "Chat on WhatsApp · 2h quote"}
+        whatsappPrefill={lang === "es"
+          ? "¡Hola BD Hats! Quiero una cotización de trucker hats. Cantidad: [ ], bordado: [ ], destino: [ ]."
+          : "Hi BD Hats, I'd like a quote for custom trucker hats. Qty: [ ], embroidery: [ ], destination: [ ]."}
+        ctaPosition="landing_direct_answer"
+      />
 
       <section className="py-16 px-4">
         <div className="max-w-3xl mx-auto space-y-8">

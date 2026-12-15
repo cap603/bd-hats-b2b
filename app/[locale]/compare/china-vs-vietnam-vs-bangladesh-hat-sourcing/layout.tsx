@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       absolute:
         locale === "es"
           ? "China vs Vietnam vs Bangladés: Precios y MOQ | BD Hats"
-          : "China vs Vietnam vs Bangladesh: Hat Sourcing Rates | BD Hats",
+          : "China vs Vietnam vs Bangladesh: Where to Source Hats (2026) | BD Hats",
     },
     description:
       locale === "es"

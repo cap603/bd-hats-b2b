@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       absolute:
         locale === "es"
           ? "Gorras de 5 vs 6 Paneles: Cuál Elegir | BD Hats"
-          : "5-Panel vs 6-Panel Caps: Which to Choose | BD Hats",
+          : "5-Panel vs 6-Panel Caps: Which to Choose (2026) | BD Hats",
     },
     description:
       locale === "es"

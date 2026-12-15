@@ -193,6 +193,11 @@ export default function BulkHatsPage() {
       accent={c.hero.accent}
       subtitle={c.hero.subtitle}
       pills={c.hero.pills}
+      answer={{
+        verdict: lang === "es"
+          ? "¿Pedido grande de 10.000+ unidades? Producción a granel con líneas dedicadas, precios por volumen y control de calidad en cada etapa. Cotización por escrito en 2 h."
+          : "Ordering 10,000+ caps? Bulk production with dedicated lines, volume pricing and QC at every stage. Written itemised quote within 2 hours.",
+      }}
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 

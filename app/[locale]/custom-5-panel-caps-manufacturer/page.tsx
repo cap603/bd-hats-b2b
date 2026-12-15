@@ -189,6 +189,11 @@ export default function FivePanelPage() {
       accent={c.hero.accent}
       subtitle={c.hero.subtitle}
       pills={c.hero.pills}
+      answer={{
+        verdict: lang === "es"
+          ? "¿Bordado 3D estructurado? Elija la gorra 5-panel A-Frame: frente sin costura, ideal para logos 3D puff. MOQ 200 uds, muestra en 7 días."
+          : "Need structured 3D embroidery? Choose a 5-panel A-frame cap — seamless front panel, best for 3D puff logos. MOQ 200 pcs, 7-day samples.",
+      }}
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 

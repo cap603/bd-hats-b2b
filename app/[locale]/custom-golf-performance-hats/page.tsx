@@ -278,6 +278,11 @@ export default function GolfPerformancePage() {
           : "Pair tour-grade golf caps with outdoor waterproof campers and large-brim tournament hats."
       }
       products={RELATED_PRODUCTS}
+      answer={{
+        verdict: lang === "es"
+          ? "¿Gorras técnicas para golf o outdoor? Modelos performance con nailon DWR repelente, paneles perforados y banda CoolMax que absorbe la humedad. MOQ 200 uds, muestra en 7 días."
+          : "Tour-grade golf or outdoor caps? Performance hats with DWR water-repellent nylon, laser-perforated panels and moisture-wicking CoolMax sweatbands. MOQ 200 pcs, 7-day samples.",
+      }}
     />
   );
 }

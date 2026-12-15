@@ -7,6 +7,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { WhatsAppFloat } from "../components/WhatsAppFloat";
 import { LanguageNotice } from "../components/LanguageNotice";
 import { InquiryModal } from "../components/InquiryModal";
+import { AiReferralTracker } from "../components/AiReferralTracker";
 import "../globals.css";
 
 // Static rendering restored (2026-11-20): force-dynamic forced every request
@@ -185,6 +186,7 @@ export default async function LocaleLayout({
           <WhatsAppFloat />
           <LanguageNotice />
           <InquiryModal />
+          <AiReferralTracker />
         </I18nProvider>
         {/* Vercel Analytics — zero-config traffic & pageview tracking */}
         <Analytics />

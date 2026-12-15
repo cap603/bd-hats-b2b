@@ -11,13 +11,13 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Sarga vs Algodón Cepillado vs Lona: Guía | BD Hats"
-          : "Cotton Twill vs Brushed Cotton vs Canvas | BD Hats",
+          ? "Sarga vs Algodón Cepillado vs Lona: Cuál Elegir (2026) | BD Hats"
+          : "Cotton Twill vs Brushed vs Canvas: Which to Choose (2026) | BD Hats",
     },
     description:
       locale === "es"
-        ? "Guía de telas para gorras: precios FOB, gramajes GSM, tacto y durabilidad de sarga, algodón cepillado y canvas. MOQ 200 uds, sourcing verificado."
-        : "Cap fabric guide: FOB rates, GSM weights, hand feel and durability of cotton twill, brushed cotton and canvas compared. MOQ 200pcs via vetted partners.",
+        ? "¿Qué tela elegir para gorras personalizadas? Comparamos GSM, tacto, estructura y precio FOB de sarga, algodón cepillado y canvas, con una recomendación clara por estilo. MOQ 200 uds."
+        : "Which fabric for custom caps? We compare GSM, hand feel, structure and FOB cost of cotton twill vs brushed cotton vs canvas — with a clear pick for each style. MOQ 200pcs, quote in 2h.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",

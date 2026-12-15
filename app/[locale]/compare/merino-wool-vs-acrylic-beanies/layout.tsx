@@ -11,13 +11,13 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorros Lana Merina vs Acrílico: Guía | BD Hats"
-          : "Merino Wool vs Acrylic Beanies: Guide | BD Hats",
+          ? "Lana Merina vs Acrílico: Cuál Elegir (2026) | BD Hats"
+          : "Merino Wool vs Acrylic Beanies: Which to Choose (2026) | BD Hats",
     },
     description:
       locale === "es"
-        ? "Comparativa de gorros de lana merina vs acrílico: coste de hilo, calidez, lavado y MOQ. Guía para marcas de streetwear y outdoor."
-        : "Merino wool vs acrylic beanies compared: yarn cost, warmth, washability, and MOQ. Guide for winter streetwear and outdoor knitwear drops.",
+        ? "¿Lana merina o acrílico para tus gorros? Comparamos micrones, calidez, pilling, lavado y coste de hilo, con una recomendación por canal de retail. MOQ 200 uds."
+        : "Merino wool or acrylic for your beanies? Compare micron count, warmth, pilling, washability and yarn cost — with a pick per retail tier. MOQ 200pcs, quote in 2h.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",

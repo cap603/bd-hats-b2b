@@ -279,6 +279,11 @@ export default function CorduroyCapsPage() {
           : "Mix and match silhouettes within your bulk order. Shared dyeing and hardware options available."
       }
       products={RELATED_PRODUCTS}
+      answer={{
+        verdict: lang === "es"
+          ? "¿Gorras vintage de otoño/invierno? Corduroy a medida en 8W/14W/21W: textura cálida con bordado anti-hundimiento (Tatami). MOQ 200 uds, muestra en 7 días."
+          : "Autumn/winter vintage caps? Custom corduroy in 8W/14W/21W wale — warm texture with anti-sink Tatami embroidery underlay. MOQ 200 pcs, 7-day samples.",
+      }}
     />
   );
 }

@@ -8,6 +8,8 @@ import { useLang } from "../../lib/i18n";
 import { COMPARISON_LINKS } from "../../lib/comparison-links";
 import { NavCompareMenu } from "../../components/NavCompareMenu";
 import { NavProductsMenu } from "../../components/NavProductsMenu";
+import { DirectAnswer } from "../../components/FirstScreen";
+import { PLACEHOLDER_PRICES, referenceConfigLine } from "../../lib/pricing";
 
 const CONTENT = {
   en: {
@@ -127,6 +129,20 @@ export default function OemPage() {
           </div>
         </div>
       </section>
+
+      <DirectAnswer
+        verdict={lang === "es"
+          ? "¿Del boceto al envío con un solo socio? Fabricación OEM/ODM a medida: desarrollamos construcción, bordado y BOM contigo. MOQ 200 uds, muestra en 7 días, cotización en 2 h."
+          : "Sketch to shipped with one partner? Full OEM/ODM hat development — we build construction, digitizing and BOM with you. MOQ 200 pcs, 7-day samples, quote in 2 hours."}
+        detail={lang === "es"
+          ? `Desde ${PLACEHOLDER_PRICES.fobFrom} FOB · ${referenceConfigLine("es")}. Aprobas cada etapa antes de la producción en masa.`
+          : `From ${PLACEHOLDER_PRICES.fobFrom} FOB · ${referenceConfigLine("en")}. You approve every stage before bulk production.`}
+        ctaLabel={lang === "es" ? "Cotizar por WhatsApp · 2h" : "Chat on WhatsApp · 2h quote"}
+        whatsappPrefill={lang === "es"
+          ? "¡Hola BD Hats! Quiero desarrollar un modelo OEM/ODM. Cantidad: [ ], tipo: [ ], destino: [ ]."
+          : "Hi BD Hats, I'd like to develop an OEM/ODM cap. Qty: [ ], style: [ ], destination: [ ]."}
+        ctaPosition="landing_direct_answer"
+      />
 
       <section className="py-16 px-4">
         <div className="max-w-4xl mx-auto">

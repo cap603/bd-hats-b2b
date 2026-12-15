@@ -11,13 +11,13 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Bordado Plano vs 3D Puff en Gorras: Guía B2B"
-          : "Flat vs 3D Embroidery on Hats: B2B Sourcing Guide",
+          ? "Bordado Plano vs 3D Puff: Cuál Elegir (2026) | BD Hats"
+          : "Flat vs 3D Puff Embroidery: Which to Choose (2026) | BD Hats",
     },
     description:
       locale === "es"
-        ? "Comparativa de bordado plano vs 3D puff en gorras: límites de trazo (1mm vs 3mm), durabilidad del foam, costes FOB y pedido mínimo de fábrica de 200 uds."
-        : "Flat vs 3D embroidery on custom hats compared: stitch density, stroke limits (1mm vs 3mm), foam durability, and FOB cost impact. Factory MOQ 200 pcs.",
+        ? "¿Bordado plano o 3D puff para tu logo? Comparamos densidad de puntadas, límite de trazo (1mm vs 3mm), durabilidad y coste FOB, con una recomendación clara. MOQ 200 uds."
+        : "Flat or 3D puff embroidery for your logo? Compare stitch density, stroke limits (1mm vs 3mm), foam durability and FOB cost — with a clear pick per logo type. MOQ 200pcs, quote in 2h.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",

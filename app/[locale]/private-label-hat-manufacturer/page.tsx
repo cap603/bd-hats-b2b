@@ -250,6 +250,11 @@ export default function PrivateLabelPage() {
       accent={c.hero.accent}
       subtitle={c.hero.subtitle}
       pills={c.hero.pills}
+      answer={{
+        verdict: lang === "es"
+          ? "¿Su propia marca sin fábrica propia? Fabricación private label: etiquetas, cintas interiores y herrajes personalizados, su marca únicamente. MOQ 200 uds, muestra en 7 días."
+          : "Your own brand without owning a factory? Private label hats — custom woven labels, interior taping and branded hardware, your brand only. MOQ 200 pcs, 7-day samples.",
+      }}
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 

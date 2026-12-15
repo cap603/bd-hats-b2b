@@ -189,6 +189,11 @@ export default function DadHatsPage() {
       accent={c.hero.accent}
       subtitle={c.hero.subtitle}
       pills={c.hero.pills}
+      answer={{
+        verdict: lang === "es"
+          ? "¿Busca un ajuste relajado y vintage? Dad hats a medida: 6 paneles sin estructura, corona suave y cierre ajustable. MOQ 200 uds, muestra en 7 días."
+          : "Want a relaxed, vintage fit? Custom dad hats — unstructured 6-panel crown, soft front and adjustable back closure. MOQ 200 pcs, 7-day samples.",
+      }}
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 

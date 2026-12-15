@@ -44,9 +44,13 @@ export async function POST(req: NextRequest) {
     // Identify acquisition channel
     let channel = "直接访问 / 暗流量 (Direct)";
     if (referrer) {
-      if (/google\./i.test(referrer)) channel = "🔍 Google 自然搜索 (Organic)";
-      else if (/chatgpt\.com|openai\.com/i.test(referrer)) channel = "🤖 ChatGPT 问答推荐";
+      if (/chatgpt\.com|openai\.com|oaiusercontent/i.test(referrer)) channel = "🤖 ChatGPT 问答推荐";
+      else if (/perplexity\.ai/i.test(referrer)) channel = "🤖 Perplexity AI 推荐";
+      else if (/gemini\.google|bard\.google/i.test(referrer)) channel = "🤖 Gemini AI 推荐";
+      else if (/claude\.ai|anthropic\.com/i.test(referrer)) channel = "🤖 Claude AI 推荐";
+      else if (/copilot\.microsoft/i.test(referrer)) channel = "🤖 Copilot AI 推荐";
       else if (/doubao\.com/i.test(referrer)) channel = "🤖 豆包 AI 推荐";
+      else if (/google\./i.test(referrer)) channel = "🔍 Google 自然搜索 (Organic)";
       else if (/bing\.com/i.test(referrer)) channel = "🔍 Bing 必应搜索";
       else if (/linkedin\./i.test(referrer)) channel = "💼 LinkedIn 领英";
       else if (/instagram\.|facebook\.|fb\.com/i.test(referrer)) channel = "📱 社媒 (Meta/Insta)";
@@ -109,6 +113,24 @@ ${isSpanishLead ? `- **客群属性**：🇪🇸 **【西语拉美潜在客户 /
       await sendWebhookNotification({
         title: "【独立站 WhatsApp 询盘意向】",
         markdown,
+      });
+    }
+
+    if (type === "ai_referral_session") {
+      const source = String(body.source || "unknown");
+      console.log(`[AI REFERRAL SESSION] Source: ${source} | Page: ${page} | Country: ${countryCode}`);
+      await sendWebhookNotification({
+        title: "【AI 推荐引流到访】",
+        markdown: `### 🤖 【AI 助手推荐 · 访客到站】
+> 一位由 AI 助手引导的潜在买手刚打开了网站。
+
+- **AI 来源**：**${source.toUpperCase()}**
+- **引流渠道**：${channel}
+- **访问页面**：\`${page}\`
+- **买手国家**：**${countryText || "未知"}**
+- **发生时间**：${timeStr}
+
+> 这是 AI 渠道流量的实时信号。该访客意图较高，若随后点击 WhatsApp 或提交询盘，钉钉会再次提醒。`,
       });
     }
 

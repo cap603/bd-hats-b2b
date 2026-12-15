@@ -1053,6 +1053,8 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         title: "How to Verify a Chinese Supplier's BSCI & Sedex Reports",
         subtitle:
           "The two most-cited documents in a China sourcing file are also the two most commonly misread. amfori states that BSCI is not a certification; Sedex states that SMETA is not a pass-or-fail test. Yet buyers keep accepting a sealed PDF as proof of a compliant site. This is how to read the identity block, reconcile the reported headcount against real sewing capacity, and close the gap where a trader shows you somebody else's audit.",
+        serpDesc:
+          "Is a BSCI or Sedex report real? Neither scheme issues a certificate. Learn the 5 checks to verify site ID, headcount and audit authenticity in 13 min — before you place an order.",
         metaDesc:
           "amfori BSCI and SMETA are not certifications. How buyers verify report authenticity, match the site ID and headcount, and spot a borrowed audit.",
         takeawaysTitle: "Five Checks That Separate a Real Audit From a Photocopy",

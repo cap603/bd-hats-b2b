@@ -11,13 +11,13 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Snapback vs Strapback vs Hebilla: Costos y Ajuste | BD Hats"
-          : "Snapback vs Strapback vs Buckle: Cap Closures | BD Hats",
+          ? "Snapback vs Strapback vs Hebilla: Cuál Elegir (2026) | BD Hats"
+          : "Snapback vs Strapback vs Buckle: Which to Choose (2026) | BD Hats",
     },
     description:
       locale === "es"
-        ? "Comparativa de cierres para gorras: coste de herrajes, ajuste, durabilidad y riesgos de devoluciones entre snapback, strapback y hebilla. MOQ 200 uds."
-        : "Cap closure comparison: hardware cost, adjustment range, durability and return risks across snapback, strapback and metal buckle. MOQ 200pcs.",
+        ? "¿Qué cierre elegir para tus gorras? Comparamos snapback, strapback y hebilla por coste, rango de ajuste, durabilidad y riesgo de devolución, con una recomendación por mercado. MOQ 200 uds."
+        : "Which cap closure to choose? Snapback vs strapback vs buckle compared on cost, adjustment range, durability and return risk — with a pick per market. MOQ 200pcs, quote in 2h.",
     alternates: { canonical, languages },
     openGraph: {
       type: "article",

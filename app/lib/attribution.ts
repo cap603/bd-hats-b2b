@@ -95,6 +95,24 @@ export function getAttribution(): Attribution {
   return { path, page: pageLabel(path), channel, lang, time };
 }
 
+const AI_SOURCES: Array<[RegExp, string]> = [
+  [/chatgpt\.com|openai\.com|oaiusercontent/i, "chatgpt"],
+  [/perplexity\.ai/i, "perplexity"],
+  [/gemini\.google|bard\.google/i, "gemini"],
+  [/claude\.ai|anthropic\.com/i, "claude"],
+  [/copilot\.microsoft/i, "copilot"],
+  [/doubao\.com/i, "doubao"],
+];
+
+/** Returns a normalised AI source id when the visit came from an AI assistant. */
+export function getAiSource(): string | null {
+  if (typeof window === "undefined") return null;
+  const ref = document.referrer || "";
+  if (!ref) return null;
+  const hit = AI_SOURCES.find(([re]) => re.test(ref));
+  return hit ? hit[1] : null;
+}
+
 /** Multi-line block appended to full inquiry messages (form submissions). */
 export function attributionLines(): string[] {
   const a = getAttribution();

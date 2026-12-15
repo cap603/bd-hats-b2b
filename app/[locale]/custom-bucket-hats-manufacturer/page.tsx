@@ -211,6 +211,11 @@ export default function BucketHatsPage() {
       accent={c.hero.accent}
       subtitle={c.hero.subtitle}
       pills={c.hero.pills}
+      answer={{
+        verdict: lang === "es"
+          ? "¿Sombreros bucket para verano o festivales? Bucket hats a medida, reversibles y con bordado; protegen del sol y encajan con streetwear. MOQ 200 uds, muestra en 7 días."
+          : "Summer or festival headwear? Custom bucket hats — reversible options and embroidery, sun coverage with a streetwear fit. MOQ 200 pcs, 7-day samples.",
+      }}
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 

@@ -386,6 +386,11 @@ export default function BeaniesPage() {
       subtitle={c.hero.subtitle}
       pills={c.hero.pills}
       faqs={c.faqs}
+      answer={{
+        verdict: lang === "es"
+          ? "¿Gorras de invierno con tu marca? Beanies a medida en 3GG–12GG: ribete, jacquard y forro satinado. MOQ 200 uds, muestra en 7 días."
+          : "Winter knitwear with your brand? Custom beanies in 3GG–12GG gauges — ribbed cuffs, jacquard and satin linings. MOQ 200 pcs, 7-day samples.",
+      }}
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 

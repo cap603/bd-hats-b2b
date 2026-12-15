@@ -10,6 +10,8 @@ import { NavProductsMenu } from "./NavProductsMenu";
 import { MobileNav } from "./MobileNav";
 import { MobileStickyBar } from "./MobileStickyBar";
 import { trackWhatsAppClick } from "../lib/tracking";
+import { DirectAnswer } from "./FirstScreen";
+import { PLACEHOLDER_PRICES, referenceConfigLine } from "../lib/pricing";
 
 interface Faq {
   q: string;
@@ -106,6 +108,7 @@ export function LandingShell({
   productsTitle,
   productsIntro,
   products,
+  answer,
   children,
 }: {
   crumb: string;
@@ -128,6 +131,8 @@ export function LandingShell({
   productsTitle?: string;
   productsIntro?: string;
   products?: { href: string; name: string; tag?: string; badge?: string; price?: string; moq?: string; img: string; note?: string }[];
+  /** Optional first-300px direct answer block for AI extraction & on-page TL;DR. */
+  answer?: { verdict: string; detail?: string; prefill?: string };
   children?: React.ReactNode;
 }) {
   const lang = useLang();
@@ -199,6 +204,27 @@ export function LandingShell({
           </div>
         </div>
       </section>
+
+      {/* W4: first-300px direct answer — extractable fact block for AI answers. */}
+      {answer && (
+        <DirectAnswer
+          verdict={answer.verdict}
+          detail={
+            answer.detail ||
+            (lang === "es"
+              ? `Desde ${PLACEHOLDER_PRICES.fobFrom} FOB · ${referenceConfigLine("es")}. El precio final depende de modelo, bordado y cantidad — consulte la página de cada producto.`
+              : `From ${PLACEHOLDER_PRICES.fobFrom} FOB · ${referenceConfigLine("en")}. Final price varies by style, embroidery and quantity tier — see each product page for its own band.`)
+          }
+          ctaLabel={lang === "es" ? "Cotizar por WhatsApp · 2h" : "Chat on WhatsApp · 2h quote"}
+          whatsappPrefill={
+            answer.prefill ||
+            (lang === "es"
+              ? `¡Hola BD Hats! Quiero una cotización de ${title} (${crumb}). Cantidad: [ ], bordado: [ ], destino: [ ].`
+              : `Hi BD Hats, I'd like a quote for ${title} (${crumb}). Qty: [ ], embroidery: [ ], destination: [ ].`)
+          }
+          ctaPosition="landing_direct_answer"
+        />
+      )}
 
       {/* Production Specs / Stats Strip */}
       {stats && stats.length > 0 && (
