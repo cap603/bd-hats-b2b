@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
         : "Wholesale Snapback Hats | Custom Programs",
     description:
       locale === "es"
-        ? "Gorras snapback al por mayor con sourcing directo en China. Bordado 3D puff, MOQ 200uds, $3.50-$7.00 FOB, muestras en 7 días y cotización en 2h."
-        : "Custom snapbacks, direct sourcing with 3D puff embroidery. MOQ 200pcs, $3.50-$7.00 FOB, 7-day samples. Custom snapback programs — quote in 2h.",
+        ? "Gorras snapback al por mayor con sourcing directo en China. Bordado 3D puff, MOQ 200uds, $4.50–$7.90 FOB, muestras en 7 días y cotización en 2h."
+        : "Custom snapbacks, direct sourcing with 3D puff embroidery. MOQ 200pcs, $4.50–$7.90 FOB, 7-day samples. Custom snapback programs — quote in 2h.",
     alternates: { canonical, languages },
     openGraph: {
       type: "website",

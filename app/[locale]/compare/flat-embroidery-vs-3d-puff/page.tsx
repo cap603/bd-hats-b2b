@@ -91,16 +91,16 @@ const CONTENT = {
         },
         {
           label: "Factory price band (2026)",
-          values: ["$3.50 – $7.00 FOB", "$3.50 – $7.00 FOB"],
+          values: ["$4.50–$7.90 FOB", "$4.50–$7.90 FOB"],
         },
       ],
-      note: "MOQ, sample lead time and price band are identical for both decorations and reflect Baoding Junyang factory terms as of 2026. 3D puff usually quotes towards the upper part of the $3.50 – $7.00 FOB band because of the extra pass and the foam; final pricing depends on stitch count, decoration positions and order quantity.",
+      note: "MOQ, sample lead time and price band are identical for both decorations and reflect Baoding Junyang factory terms as of 2026. 3D puff usually quotes towards the upper part of the $4.50–$7.90 FOB band because of the extra pass and the foam; final pricing depends on stitch count, decoration positions and order quantity.",
     },
     cost: {
       title: "Does 3D puff embroidery cost more than flat embroidery?",
       body: [
         "Yes — the same logo costs more in 3D puff than in flat embroidery, and the reason is mechanical rather than commercial. Puff is a second pass: the machine stitches over a sheet of foam, so the artwork is embroidered twice, at higher density, with a border run that holds the foam edge. The foam is a consumable, and the digitised file has to be built differently, with its own underlay and outline, which takes our digitising team longer before a single cap is sewn.",
-        "Flat embroidery takes one pass and no extra material, which is why it remains the cheapest way to put a logo on a cap and why it can quote anywhere inside the $3.50 – $7.00 FOB band. It is also the only one of the two that holds fine lines, small lettering and three or more colours cleanly.",
+        "Flat embroidery takes one pass and no extra material, which is why it remains the cheapest way to put a logo on a cap and why it can quote anywhere inside the $4.50–$7.90 FOB band. It is also the only one of the two that holds fine lines, small lettering and three or more colours cleanly.",
         "The honest way to price this is to send us the artwork. Stitch count, logo width, the number of decoration positions (front, side, back, visor) and order quantity move the unit cost far more than the decoration type does, so we quote from the file instead of from a rule of thumb.",
       ],
     },
@@ -167,7 +167,7 @@ const CONTENT = {
         },
         {
           q: "Does 3D puff embroidery cost more?",
-          a: "Yes. Puff takes a second embroidery pass over a foam layer, plus the foam itself, and the digitised file takes longer to prepare, so it generally quotes towards the upper part of the $3.50 – $7.00 FOB band. Flat embroidery takes one pass and no extra material. Both carry the same MOQ of 200 pcs per style and colour.",
+          a: "Yes. Puff takes a second embroidery pass over a foam layer, plus the foam itself, and the digitised file takes longer to prepare, so it generally quotes towards the upper part of the $4.50–$7.90 FOB band. Flat embroidery takes one pass and no extra material. Both carry the same MOQ of 200 pcs per style and colour.",
         },
         {
           q: "What is the smallest text I can use in embroidery?",
@@ -275,16 +275,16 @@ const CONTENT = {
         },
         {
           label: "Banda de precio de fábrica (2026)",
-          values: ["$3.50 – $7.00 FOB", "$3.50 – $7.00 FOB"],
+          values: ["$4.50–$7.90 FOB", "$4.50–$7.90 FOB"],
         },
       ],
-      note: "El MOQ, el plazo de muestra y la banda de precio son idénticos para las dos decoraciones y reflejan las condiciones de fábrica de Baoding Junyang en 2026. El 3D puff suele cotizarse en la parte alta de la banda de $3.50 – $7.00 FOB por la pasada extra y el foam; el precio final depende del número de puntadas, las posiciones de decoración y la cantidad del pedido.",
+      note: "El MOQ, el plazo de muestra y la banda de precio son idénticos para las dos decoraciones y reflejan las condiciones de fábrica de Baoding Junyang en 2026. El 3D puff suele cotizarse en la parte alta de la banda de $4.50–$7.90 FOB por la pasada extra y el foam; el precio final depende del número de puntadas, las posiciones de decoración y la cantidad del pedido.",
     },
     cost: {
       title: "¿Cuesta más el bordado 3D puff que el bordado plano?",
       body: [
         "Sí: el mismo logo cuesta más en 3D puff que en bordado plano, y la razón es mecánica, no comercial. El puff es una segunda pasada: la máquina borda encima de una lámina de foam, así que el diseño se borda dos veces, con más densidad y con un contorno que fija el borde del foam. El foam es un consumible y el archivo digitalizado debe prepararse de otra forma, con entretela y contorno propios, lo que alarga el trabajo del equipo de digitalización antes de coser la primera gorra.",
-        "El bordado plano lleva una sola pasada y ningún material extra: por eso sigue siendo la forma más económica de poner un logo en una gorra y por eso puede cotizarse en cualquier punto de la banda de $3.50 – $7.00 FOB. Además es el único de los dos que mantiene con nitidez las líneas finas, las letras pequeñas y los diseños de tres o más colores.",
+        "El bordado plano lleva una sola pasada y ningún material extra: por eso sigue siendo la forma más económica de poner un logo en una gorra y por eso puede cotizarse en cualquier punto de la banda de $4.50–$7.90 FOB. Además es el único de los dos que mantiene con nitidez las líneas finas, las letras pequeñas y los diseños de tres o más colores.",
         "La forma honesta de poner precio es enviarnos el diseño. El número de puntadas, el ancho del logo, las posiciones de decoración (frente, lateral, espalda, visera) y la cantidad del pedido mueven el costo unitario mucho más que el tipo de decoración, así que cotizamos desde el archivo y no desde una regla general.",
       ],
     },
@@ -351,7 +351,7 @@ const CONTENT = {
         },
         {
           q: "¿El bordado 3D puff cuesta más?",
-          a: "Sí. El puff lleva una segunda pasada de bordado sobre una capa de foam, más el foam en sí, y el archivo digitalizado tarda más en prepararse, así que suele cotizarse en la parte alta de la banda de $3.50 – $7.00 FOB. El bordado plano lleva una pasada y ningún material extra. Ambos comparten el mismo MOQ de 200 uds por estilo y color.",
+          a: "Sí. El puff lleva una segunda pasada de bordado sobre una capa de foam, más el foam en sí, y el archivo digitalizado tarda más en prepararse, así que suele cotizarse en la parte alta de la banda de $4.50–$7.90 FOB. El bordado plano lleva una pasada y ningún material extra. Ambos comparten el mismo MOQ de 200 uds por estilo y color.",
         },
         {
           q: "¿Cuál es el texto más pequeño que puedo bordar?",

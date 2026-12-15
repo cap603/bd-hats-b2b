@@ -12,7 +12,7 @@ const CONTENT = {
       accent: "Blank Caps",
       subtitle:
         "Plain, undecorated caps in 50+ stock colors — the lowest-cost way to start a hat line. Ship blank or let us decorate later.",
-      pills: ["From $3.50 FOB", "MOQ 200 Pcs", "50+ Stock Colors", "7-Day Samples"],
+      pills: ["From $4.50 FOB", "MOQ 200 Pcs", "50+ Stock Colors", "7-Day Samples"],
     },
     featuresTitle: "Why Buy Blank Caps From BD Hats",
     featuresIntro:
@@ -20,7 +20,7 @@ const CONTENT = {
     features: [
       {
         title: "No-Logo Pricing, Direct Sourcing",
-        desc: "Blank caps skip embroidery, patches and label costs — which is why they are the cheapest way into a cap program. You buy the shell from us and decorate locally, or we decorate for you later. Pricing starts at $3.50 per unit FOB.",
+        desc: "Blank caps skip embroidery, patches and label costs — which is why they are the cheapest way into a cap program. You buy the shell from us and decorate locally, or we decorate for you later. Pricing starts at $4.50 per unit FOB.",
       },
       {
         title: "50+ Stock Colors",
@@ -50,7 +50,7 @@ const CONTENT = {
       { k: "Colors", v: "50+ stock colors · Pantone TPX matching on request" },
       { k: "Closure", v: "Plastic / metal snapback · strapback · velcro · elastic" },
       { k: "MOQ", v: "200 pcs per style / color" },
-      { k: "Pricing", v: "$3.50 – $7.00 per unit FOB" },
+      { k: "Pricing", v: "$4.50–$7.90 per unit FOB" },
       { k: "Lead time", v: "Samples 7 days · bulk 15-20 days" },
       { k: "Packing", v: "25 pcs / polybag / inner box · export cartons" },
     ],
@@ -111,7 +111,7 @@ const CONTENT = {
       accent: "al Mayoreo",
       subtitle:
         "Gorras lisas y sin decorar en más de 50 colores en stock: la forma más económica de arrancar una línea de gorras. Envíalas blank o deja que las decoremos después.",
-      pills: ["Desde $3.50 FOB", "MOQ 200 pcs", "50+ colores en stock", "Muestras en 7 días"],
+      pills: ["Desde $4.50 FOB", "MOQ 200 pcs", "50+ colores en stock", "Muestras en 7 días"],
     },
     featuresTitle: "Por qué comprar gorras blank a precio de fábrica",
     featuresIntro:
@@ -119,7 +119,7 @@ const CONTENT = {
     features: [
       {
         title: "Precio sin logo, sourcing directo",
-        desc: "Las gorras blank se ahorran el bordado, los parches y las etiquetas, por eso son la vía más económica para iniciar un programa de gorras. Compras la base con nosotros y la decoras localmente, o la decoramos nosotros después. El precio comienza en $3.50 por unidad FOB.",
+        desc: "Las gorras blank se ahorran el bordado, los parches y las etiquetas, por eso son la vía más económica para iniciar un programa de gorras. Compras la base con nosotros y la decoras localmente, o la decoramos nosotros después. El precio comienza en $4.50 por unidad FOB.",
       },
       {
         title: "Más de 50 colores en stock",
@@ -149,7 +149,7 @@ const CONTENT = {
       { k: "Colores", v: "Más de 50 colores en stock · igualación Pantone TPX a solicitud" },
       { k: "Cierre", v: "Snapback de plástico / metal · strapback · velcro · elástico" },
       { k: "MOQ", v: "200 pcs por estilo / color" },
-      { k: "Precio", v: "$3.50 – $7.00 por unidad FOB" },
+      { k: "Precio", v: "$4.50–$7.90 por unidad FOB" },
       { k: "Plazo de entrega", v: "Muestras 7 días · producción en masa 15-20 días" },
       { k: "Empaque", v: "25 pcs / bolsa de polietileno / caja interna · cartones de exportación" },
     ],
@@ -194,7 +194,7 @@ export default function BlankCapsPage() {
     "@type": "Article",
     headline: "Wholesale Blank Caps Supplier — Plain Hats China",
     description:
-      "Bulk blank caps direct from BD Hats: 50+ stock colors, 100% cotton twill, no-logo pricing from $3.50 FOB, MOQ 200pcs, 7-day samples.",
+      "Bulk blank caps direct from BD Hats: 50+ stock colors, 100% cotton twill, no-logo pricing from $4.50 FOB, MOQ 200pcs, 7-day samples.",
     author: { "@type": "Organization", name: "Baoding Junyang Import and Export Trade Co., Ltd." },
     publisher: { "@type": "Organization", name: "Baoding Junyang Import and Export Trade Co., Ltd." },
     datePublished: "2026-09-10",

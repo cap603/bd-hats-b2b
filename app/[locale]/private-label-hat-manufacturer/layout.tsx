@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     },
     description:
       locale === "es"
-        ? "Gorras de marca privada: etiquetas tejidas, colgantes y empaque retail. MOQ 200 uds, $3.50-$7.00 FOB, muestras en 7 días. Socio de sourcing en China."
-        : "Private label hats: woven labels, hang tags and retail packaging. MOQ 200pcs, $3.50-$7.00 FOB, 7-day samples. Custom hat sourcing partner in China.",
+        ? "Gorras de marca privada: etiquetas tejidas, colgantes y empaque retail. MOQ 200 uds, $4.50–$7.90 FOB, muestras en 7 días. Socio de sourcing en China."
+        : "Private label hats: woven labels, hang tags and retail packaging. MOQ 200pcs, $4.50–$7.90 FOB, 7-day samples. Custom hat sourcing partner in China.",
     alternates: { canonical, languages },
     openGraph: {
       type: "website",

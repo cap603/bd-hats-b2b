@@ -12,7 +12,7 @@ const CONTENT = {
       accent: "Hats Supplier",
       subtitle:
         "Logo caps for staff uniforms, launch events, client gifts and trade shows — produced to your brand standards and delivered on your deadline.",
-      pills: ["MOQ 200 Pcs", "From $3.50 FOB", "Pantone Matching", "7-Day Samples"],
+      pills: ["MOQ 200 Pcs", "From $4.50 FOB", "Pantone Matching", "7-Day Samples"],
     },
     featuresTitle: "Built for Procurement Teams",
     featuresIntro:
@@ -75,7 +75,7 @@ const CONTENT = {
       "Send us your logo file and we will recommend the method that reproduces it most faithfully — then quote every option so you can compare.",
     pricingTitle: "Pricing, MOQ & Lead Time",
     pricing: [
-      { value: "$3.50 – $7.00", label: "Per unit, FOB" },
+      { value: "$4.50–$7.90", label: "Per unit, FOB" },
       { value: "200 Pcs", label: "MOQ per style / colour" },
       { value: "7 / 15-20 Days", label: "Sample / bulk production" },
     ],
@@ -112,7 +112,7 @@ const CONTENT = {
       accent: "Corporativas Personalizadas",
       subtitle:
         "Gorras con logotipo para uniformes de personal, lanzamientos, regalos a clientes y ferias — fabricadas según los estándares de tu marca y entregadas en tu fecha límite.",
-      pills: ["MOQ 200 uds", "Desde $3.50 FOB", "Igualación Pantone", "Muestras en 7 días"],
+      pills: ["MOQ 200 uds", "Desde $4.50 FOB", "Igualación Pantone", "Muestras en 7 días"],
     },
     featuresTitle: "Diseñado para Equipos de Compras",
     featuresIntro:
@@ -175,7 +175,7 @@ const CONTENT = {
       "Envíanos tu archivo de logotipo y te recomendaremos el método que lo reproduzca con mayor fidelidad; después cotizamos cada opción para que puedas comparar.",
     pricingTitle: "Precio, MOQ y Plazo de Entrega",
     pricing: [
-      { value: "$3.50 – $7.00", label: "Por unidad, FOB" },
+      { value: "$4.50–$7.90", label: "Por unidad, FOB" },
       { value: "200 uds", label: "MOQ por estilo / color" },
       { value: "7 / 15-20 días", label: "Muestra / producción en masa" },
     ],

@@ -8,6 +8,8 @@ import { trackWhatsAppClick } from "../../lib/tracking";
 import { NavProductsMenu } from "../../components/NavProductsMenu";
 import { MobileNav } from "../../components/MobileNav";
 import { MobileStickyBar } from "../../components/MobileStickyBar";
+import { DirectAnswer, StickyToc, defaultToc } from "../../components/FirstScreen";
+import { PLACEHOLDER_PRICES } from "../../lib/pricing";
 
 const WHATSAPP_NUMBER = "8615933930830";
 
@@ -22,7 +24,7 @@ const CONTENT = {
       quickSummary: "In 2026, bulk custom hat manufacturing in China ranges between $5.20 and $7.80 per unit FOB for standard minimum orders of 200 pieces. Base cotton twill caps anchor the entry tier ($5.20 - $6.80), while textured 8-wale corduroy and laser-perforated performance golf hats sit in the upper tier ($4.50 - $7.80). Scaling order volume from 200 to 1,000 units reduces per-cap production costs by 22% to 28% due to fabric yield efficiency and setup amortization across automated precision embroidery lines."
     },
     stats: [
-      { value: "$3.50 - $7.80", label: "FOB Factory Price Range" },
+      { value: "$4.50–$7.90", label: "FOB Factory Price Range" },
       { value: "200 Pcs", label: "Strict Minimum Order (MOQ)" },
       { value: "7 Days", label: "Pre-Production Sample Turnaround" },
       { value: "15-20 Days", label: "Bulk Manufacturing Window" }
@@ -32,7 +34,7 @@ const CONTENT = {
     categories: [
       { name: "Classic 6-Panel Cotton Twill Dad Hat", range: "$5.20 - $6.80", moq: "200 pcs", fabric: "100% Chino Cotton Twill", features: "Soft unstructured crown, brass buckle strapback, curved visor" },
       { name: "Heavyweight Cotton 5-Panel A-Frame Cap", range: "$3.80 - $5.60", moq: "200 pcs", fabric: "280gsm Heavy Cotton", features: "High structured crown, buckram backing, plastic snapback" },
-      { name: "Classic 5-Panel Mesh Trucker Cap", range: "$3.50 - $5.20", moq: "200 pcs", fabric: "Cotton Front / Poly Mesh", features: "High-density nylon mesh, padded sweatband, snapback" },
+      { name: "Classic 5-Panel Mesh Trucker Cap", range: "$4.50–$5.20", moq: "200 pcs", fabric: "Cotton Front / Poly Mesh", features: "High-density nylon mesh, padded sweatband, snapback" },
       { name: "Vintage 8-Wale Corduroy Dad Hat", range: "$4.50 - $6.80", moq: "200 pcs", fabric: "100% Cotton 8-Wale Corduroy", features: "Heavy rib texture, Tatami anti-sink embroidery, brass tri-glide" },
       { name: "Laser-Perforated DWR Performance Golf Cap", range: "$5.20 - $7.80", moq: "200 pcs", fabric: "Waterproof Stretch Nylon", features: "Laser side ventilation, moisture-wicking sweatband, silicone closure" },
       { name: "Streetwear Flat-Brim Snapback Cap", range: "$3.90 - $5.80", moq: "200 pcs", fabric: "Acrylic / Wool Blend", features: "Rigid flat visor, green/grey undervisor, high-crown structure" },
@@ -94,7 +96,7 @@ const CONTENT = {
       quickSummary: "En 2026, la fabricación de gorras personalizadas al por mayor en China se sitúa entre $5.20 y $7.80 USD por unidad FOB para pedidos mínimos de 200 piezas. Las gorras básicas de sarga de algodón representan la escala de entrada ($5.20 - $6.80), mientras que el tejido de pana gruesa de 8 cordones y las gorras de golf con perforación láser se ubican en la escala superior ($4.50 - $7.80). Aumentar el volumen de 200 a 1,000 unidades reduce el costo por unidad entre un 22% y un 28% gracias a la optimización de corte y amortización en líneas de bordado computarizado."
     },
     stats: [
-      { value: "$3.50 - $7.80", label: "Rango de Precios FOB" },
+      { value: "$4.50–$7.90", label: "Rango de Precios FOB" },
       { value: "200 Uds", label: "Cantidad Mínima Estricta (MOQ)" },
       { value: "7 Días", label: "Tiempo de Muestra Física" },
       { value: "15-20 Días", label: "Plazo de Producción en Masa" }
@@ -104,7 +106,7 @@ const CONTENT = {
     categories: [
       { name: "Gorra Dad Hat Clásica de 6 Paneles", range: "$5.20 - $6.80", moq: "200 uds", fabric: "100% Sarga de Algodón Chino", features: "Corona suave no estructurada, hebilla de latón, visera curva" },
       { name: "Gorra A-Frame de 5 Paneles Pesada", range: "$3.80 - $5.60", moq: "200 uds", fabric: "Algodón Pesado 280gsm", features: "Corona alta estructurada con entretela, cierre snapback" },
-      { name: "Gorra Trucker Clásica con Malla", range: "$3.50 - $5.20", moq: "200 uds", fabric: "Frontal Algodón / Malla Poliéster", features: "Malla de nailon resistente, badana acolchada, snapback" },
+      { name: "Gorra Trucker Clásica con Malla", range: "$4.50–$5.20", moq: "200 uds", fabric: "Frontal Algodón / Malla Poliéster", features: "Malla de nailon resistente, badana acolchada, snapback" },
       { name: "Gorra de Pana Gruesa Vintage de 8 Cordones", range: "$4.50 - $6.80", moq: "200 uds", fabric: "100% Algodón Pana 8-Wale", features: "Textura gruesa, bordado reforzado Tatami, hebilla metálica" },
       { name: "Gorra de Golf de Rendimiento DWR Láser", range: "$5.20 - $7.80", moq: "200 uds", fabric: "Nailon Elástico Impermeable", features: "Ventilación lateral perforada a láser, banda antisudor, cierre de silicona" },
       { name: "Gorra Snapback Urbana Visera Plana", range: "$3.90 - $5.80", moq: "200 uds", fabric: "Mezcla Acrílico / Lana", features: "Visera plana rígida, bajo visera en contraste, corona alta" },
@@ -251,19 +253,44 @@ export default function CustomHatCostIndexPage() {
           </p>
 
           {/* Quick Summary / Answer Block for AEO / AI Quotes */}
-          <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-6 md:p-8 text-left max-w-4xl mx-auto shadow-2xl">
-            <div className="flex items-center gap-2 mb-3">
+          <details className="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 md:p-7 text-left max-w-4xl mx-auto shadow-2xl">
+            <summary className="flex cursor-pointer list-none items-center gap-2">
               <Award className="text-amber-400" size={20} />
-              <h2 className="text-amber-400 font-black text-sm uppercase tracking-wider">
+              <span className="text-amber-400 font-black text-sm uppercase tracking-wider">
                 {c.hero.quickSummaryTitle}
-              </h2>
-            </div>
-            <p className="text-slate-200 text-sm md:text-base leading-relaxed">
+              </span>
+              <span className="ml-auto text-xs font-bold text-slate-400">
+                {lang === "es" ? "Ver contexto" : "Show background"}
+              </span>
+            </summary>
+            <p className="mt-4 text-slate-200 text-sm md:text-base leading-relaxed">
               {c.hero.quickSummary}
             </p>
-          </div>
+          </details>
         </div>
       </section>
+
+      {/* W1: conclusion before the long benchmark tables. */}
+      <DirectAnswer
+        verdict={
+          lang === "es"
+            ? `Coste en 30 segundos: tejido 35–42 %, bordado 20–28 %, herrajes 10–15 %, mano de obra 15–20 % del coste unitario. Con MOQ 200, desde ${PLACEHOLDER_PRICES.fobFrom} FOB; a 1.000 uds el coste baja un 20–28 %.`
+            : `Cost in 30 seconds: fabric 35–42%, embroidery 20–28%, hardware 10–15%, labour 15–20% of unit cost. At MOQ 200, from ${PLACEHOLDER_PRICES.fobFrom} FOB; at 1,000 pcs unit cost drops 20–28%.`
+        }
+        detail={
+          lang === "es"
+            ? 'Todos los precios «Desde» usan la misma configuración: 6 paneles, sarga de algodón, bordado plano, 1.000 uds, FOB Tianjin. Cotización desglosada en 2 horas hábiles.'
+            : 'All "From" prices use the same reference configuration: 6-panel cotton twill, flat embroidery, 1,000 pcs, FOB Tianjin. Itemised quote within 2 working hours.'
+        }
+        ctaLabel={lang === "es" ? "Solicitar desglose · 2h" : "Get cost breakdown · 2h"}
+        whatsappPrefill={
+          lang === "es"
+            ? "¡Hola BD Hats! He leído el índice de costos y quiero un desglose para mi pedido. Cantidad: [ ], modelo: [ ], bordado: [ ], destino: [ ]."
+            : "Hi BD Hats, I read your cost index and would like a breakdown for my order. Qty: [ ], style: [ ], embroidery: [ ], destination: [ ]."
+        }
+        ctaPosition="cost_index_direct_answer"
+      />
+      <StickyToc items={defaultToc(lang)} />
 
       {/* Stats Bar */}
       <section className="bg-slate-900 border-b border-slate-800 py-6 px-4">
@@ -336,7 +363,7 @@ export default function CustomHatCostIndexPage() {
       </section>
 
       {/* Section 1: Category Pricing Matrix */}
-      <section className="py-20 px-4 bg-white">
+      <section id="cost" className="scroll-mt-32 py-20 px-4 bg-white">
         <div className="max-w-5xl mx-auto">
           <div className="mb-12">
             <h2 className="text-2xl md:text-4xl font-black text-black tracking-tight mb-3">
@@ -373,7 +400,7 @@ export default function CustomHatCostIndexPage() {
       </section>
 
       {/* Section 2: Bill of Materials Breakdown */}
-      <section className="py-20 px-4 bg-gray-50 border-t border-gray-100">
+      <section id="material" className="scroll-mt-32 py-20 px-4 bg-gray-50 border-t border-gray-100">
         <div className="max-w-5xl mx-auto">
           <div className="mb-12">
             <h2 className="text-2xl md:text-4xl font-black text-black tracking-tight mb-3">
@@ -397,7 +424,7 @@ export default function CustomHatCostIndexPage() {
       </section>
 
       {/* Section 3: Volume Discount Tiers */}
-      <section className="py-20 px-4 bg-white border-t border-gray-100">
+      <section id="moq" className="scroll-mt-32 py-20 px-4 bg-white border-t border-gray-100">
         <div className="max-w-5xl mx-auto">
           <div className="mb-12">
             <h2 className="text-2xl md:text-4xl font-black text-black tracking-tight mb-3">
@@ -479,7 +506,7 @@ export default function CustomHatCostIndexPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-20 px-4 bg-white border-t border-gray-100">
+      <section id="faq" className="scroll-mt-32 py-20 px-4 bg-white border-t border-gray-100">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-2xl md:text-4xl font-black text-black tracking-tight mb-10 text-center">
             {lang === "es" ? "Preguntas Frecuentes sobre Costos y Producción" : "Frequently Asked Questions About Hat Costs"}

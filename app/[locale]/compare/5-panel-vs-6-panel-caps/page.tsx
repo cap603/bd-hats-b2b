@@ -18,7 +18,7 @@ const CONTENT = {
         "These two constructions sit behind almost every custom cap program. The choice changes your usable logo area, your decoration options and how the finished cap reads on a shelf.",
       quickAnswerLabel: "Short answer",
       quickAnswer:
-        "Choose 6-panel for a structured, traditional baseball shape and the widest decoration options. Choose 5-panel when your logo is large or 3D puff: the front is one continuous panel with no centre seam cutting through the artwork. Both carry the same MOQ of 200 pcs and the same $3.50–$7.00 FOB band.",
+        "Choose 6-panel for a structured, traditional baseball shape and the widest decoration options. Choose 5-panel when your logo is large or 3D puff: the front is one continuous panel with no centre seam cutting through the artwork. Both carry the same MOQ of 200 pcs and the same $4.50–$7.90 FOB band.",
     },
     table: {
       caption: "Construction and commercial comparison",
@@ -71,7 +71,7 @@ const CONTENT = {
         },
         {
           label: "Factory price band (2026)",
-          values: ["$3.50 – $7.00 FOB", "$3.50 – $7.00 FOB"],
+          values: ["$4.50–$7.90 FOB", "$4.50–$7.90 FOB"],
         },
       ],
       note: "Price band and MOQ reflect Baoding Junyang factory terms as of 2026; both constructions sit in the same band because they use comparable fabric and machine time. Final pricing depends on fabric, decoration count and order quantity.",
@@ -128,7 +128,7 @@ const CONTENT = {
         },
         {
           q: "Do 5-panel and 6-panel caps cost the same?",
-          a: "They sit in the same $3.50–$7.00 FOB band. Construction alone rarely moves the price — fabric choice, the number of decoration positions (front, side, back, visor) and order quantity drive the final unit cost far more than panel count.",
+          a: "They sit in the same $4.50–$7.90 FOB band. Construction alone rarely moves the price — fabric choice, the number of decoration positions (front, side, back, visor) and order quantity drive the final unit cost far more than panel count.",
         },
         {
           q: "Which one is better if I want a structured front?",
@@ -152,7 +152,7 @@ const CONTENT = {
         "Estas dos construcciones están detrás de casi cualquier programa de gorras personalizadas. La elección cambia la superficie útil para tu logo, tus opciones de decoración y cómo se percibe la gorra terminada.",
       quickAnswerLabel: "Respuesta corta",
       quickAnswer:
-        "Elige 6 paneles para una forma estructurada y tradicional de gorra de béisbol, con más opciones de decoración. Elige 5 paneles si tu logo es grande o usa bordado 3D puff: el frente es un solo panel continuo, sin costura central que corte el diseño. Ambas tienen el mismo MOQ de 200 uds y la misma banda de $3.50–$7.00 FOB.",
+        "Elige 6 paneles para una forma estructurada y tradicional de gorra de béisbol, con más opciones de decoración. Elige 5 paneles si tu logo es grande o usa bordado 3D puff: el frente es un solo panel continuo, sin costura central que corte el diseño. Ambas tienen el mismo MOQ de 200 uds y la misma banda de $4.50–$7.90 FOB.",
     },
     table: {
       caption: "Comparativa de construcción y comercial",
@@ -205,7 +205,7 @@ const CONTENT = {
         },
         {
           label: "Banda de precio de fábrica (2026)",
-          values: ["$3.50 – $7.00 FOB", "$3.50 – $7.00 FOB"],
+          values: ["$4.50–$7.90 FOB", "$4.50–$7.90 FOB"],
         },
       ],
       note: "La banda de precio y el MOQ reflejan las condiciones de fábrica de Baoding Junyang en 2026; ambas construcciones comparten banda porque usan tela y tiempo de máquina comparables. El precio final depende de la tela, el número de decoraciones y la cantidad del pedido.",
@@ -262,7 +262,7 @@ const CONTENT = {
         },
         {
           q: "¿Cuestan lo mismo las gorras de 5 y 6 paneles?",
-          a: "Están en la misma banda de $3.50–$7.00 FOB. La construcción por sí sola rara vez mueve el precio: la tela, el número de posiciones de decoración (frente, lateral, espalda, visera) y la cantidad del pedido influyen mucho más que el número de paneles.",
+          a: "Están en la misma banda de $4.50–$7.90 FOB. La construcción por sí sola rara vez mueve el precio: la tela, el número de posiciones de decoración (frente, lateral, espalda, visera) y la cantidad del pedido influyen mucho más que el número de paneles.",
         },
         {
           q: "¿Cuál conviene si quiero el frente estructurado?",
@@ -285,13 +285,13 @@ const DECISION_GUIDE = {
     "The choice between 5-panel and 6-panel comes down to three questions: how large is your logo, what decoration technique will it use, and how should the cap sit on the head? If the artwork is large or three-dimensional, the 5-panel's single continuous front gives you an unbroken canvas — no centre seam cutting through a 3D puff crest is the difference between a clean retail shelf presence and a compromised design. If your logo is small to medium and you want the classic baseball silhouette that customers recognize instantly, the 6-panel is the safer default, with the added flexibility of structured or unstructured crowns within one construction family.",
     "Decoration technique interacts with panel count more than most buyers expect. High-density 3D puff on a 6-panel requires the digitizer to split the artwork around the centre seam, and any element that crosses the seam — a letter in the middle of a word, an animal's body — will show a visible break. On a 5-panel the same artwork runs uninterrupted edge to edge. For flat, small logos the seam is rarely visible once stitched, so either construction works; for combined techniques (puff plus laser cut, or embroidery plus a centre leather patch), the 5-panel removes an entire class of digitizing compromises.",
     "Fit and profile are the second axis. The 5-panel dominates streetwear and ski-camper silhouettes: a lower, flatter A-frame profile that sits close to the head. The 6-panel carries the rounder, taller classic baseball profile that team sport, corporate uniform and retail basics programs expect. Both constructions support flat or curved brims and every closure type we run — snapback, strapback, flexfit or buckle — so closure preference should not decide the panel count; the logo and the silhouette should.",
-    "Commercially, the two constructions sit in the same factory band: the same MOQ of 200 pieces per style and colour, and the same $3.50–$7.00 FOB range, because fabric usage and machine time are comparable. Where the budget moves is decoration, not panels — a dense 3D puff logo adds more to the unit cost than the panel count does. If you are deciding between the two for a launch, send us the artwork and we will return a written comparison: stitch plan for each construction, where the seam would fall on your logo, and a physical sample of whichever you approve, in 7 days, with the sample fee fully credited against the bulk order from 500 pieces.",
+    "Commercially, the two constructions sit in the same factory band: the same MOQ of 200 pieces per style and colour, and the same $4.50–$7.90 FOB range, because fabric usage and machine time are comparable. Where the budget moves is decoration, not panels — a dense 3D puff logo adds more to the unit cost than the panel count does. If you are deciding between the two for a launch, send us the artwork and we will return a written comparison: stitch plan for each construction, where the seam would fall on your logo, and a physical sample of whichever you approve, in 7 days, with the sample fee fully credited against the bulk order from 500 pieces.",
   ],
   es: [
     "La elección entre 5 paneles y 6 paneles se reduce a tres preguntas: ¿qué tan grande es tu logo, qué técnica de decoración usará y cómo debe quedar la gorra en la cabeza? Si el arte es grande o tridimensional, el panel frontal continuo del 5 paneles te da un lienzo sin interrupciones: que una cresta 3D puff no sea cortada por una costura central es la diferencia entre una presencia impecable en estante y un diseño comprometido. Si tu logo es pequeño o mediano y buscas la silueta clásica de béisbol que los clientes reconocen al instante, el 6 paneles es la opción segura, con la flexibilidad adicional de coronas estructuradas o no dentro de una misma familia constructiva.",
     "La técnica de decoración interactúa con el número de paneles más de lo que los compradores esperan. El 3D puff de alta densidad sobre un 6 paneles obliga al digitalizador a dividir el arte alrededor de la costura central, y cualquier elemento que la cruce —una letra en medio de una palabra, el cuerpo de un animal— mostrará un corte visible. En un 5 paneles el mismo arte corre de borde a borde sin interrupciones. Para logos pequeños y planos, la costura apenas se nota una vez bordada, así que cualquiera de las dos construcciones funciona; para técnicas combinadas (puff más corte láser, o bordado más parche central de cuero), el 5 paneles elimina una clase entera de compromisos de digitalización.",
     "El ajuste y el perfil son el segundo eje. El 5 paneles domina las siluetas streetwear y ski camper: un perfil A-frame más bajo y plano que queda cerca de la cabeza. El 6 paneles lleva el perfil clásico de béisbol, más redondeado y alto, que esperan los programas de deportes de equipo, uniformes corporativos y básicos de retail. Ambas construcciones soportan viseras planas o curvas y todos los cierres que operamos —snapback, strapback, flexfit o hebilla—, así que la preferencia de cierre no debería decidir el número de paneles: que decidan el logo y la silueta.",
-    "En lo comercial, ambas construcciones están en la misma banda de fábrica: el mismo MOQ de 200 unidades por estilo y color, y el mismo rango FOB de $3.50–$7.00, porque el uso de tela y el tiempo de máquina son comparables. Donde sí se mueve el presupuesto es en la decoración, no en los paneles: un logo 3D puff denso suma más al coste unitario que el número de paneles. Si estás decidiendo entre ambas para un lanzamiento, envíanos el arte y te devolveremos una comparación por escrito: plan de puntadas para cada construcción, dónde caería la costura sobre tu logo y una muestra física de la que apruebes, en 7 días, con el costo de la muestra descontado íntegro del pedido masivo a partir de 500 unidades.",
+    "En lo comercial, ambas construcciones están en la misma banda de fábrica: el mismo MOQ de 200 unidades por estilo y color, y el mismo rango FOB de $4.50–$7.90, porque el uso de tela y el tiempo de máquina son comparables. Donde sí se mueve el presupuesto es en la decoración, no en los paneles: un logo 3D puff denso suma más al coste unitario que el número de paneles. Si estás decidiendo entre ambas para un lanzamiento, envíanos el arte y te devolveremos una comparación por escrito: plan de puntadas para cada construcción, dónde caería la costura sobre tu logo y una muestra física de la que apruebes, en 7 días, con el costo de la muestra descontado íntegro del pedido masivo a partir de 500 unidades.",
   ],
 };
 

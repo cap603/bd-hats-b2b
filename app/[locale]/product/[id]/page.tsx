@@ -4,7 +4,9 @@ import Link from "next/link";
 import { useParams, notFound } from "next/navigation";
 import { useT, useLang } from "../../../lib/i18n";
 import { HATS, Product, CAP_FOB_TIERS } from "../../../lib/products";
-import { priceLabel, priceRange, hasNumericPrice } from "../../../lib/price";
+import { priceLabel, priceRange } from "../../../lib/price";
+import { PLACEHOLDER_PRICES, PRICES_CONFIRMED, priceFootnote } from "../../../lib/pricing";
+import { ProductPriceBlock } from "../../../components/FirstScreen";
 import { 
   MessageCircle, ArrowLeft, ShieldCheck, Zap, Globe, Cpu, 
   CheckCircle2, ChevronDown, ChevronUp, Image as ImageIcon, 
@@ -112,7 +114,9 @@ export default function ProductDetail() {
   // Quote-on-request products (non-numeric price) emit NO offers block: their
   // visible state is "Contact for pricing", so a fabricated low/high band would
   // mismatch the page content and risk a structured-data manual action.
-  const priceBand = priceRange(hat.price);
+  // While prices are placeholders, emit no numeric offers: structured data
+  // must match what the page actually displays.
+  const priceBand = PRICES_CONFIRMED ? priceRange(hat.price) : null;
   const productSchema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -189,13 +193,14 @@ export default function ProductDetail() {
           <div className="order-1 lg:order-none lg:col-start-1 lg:row-start-1">
             <span className="text-yellow-600 text-xs font-black uppercase tracking-widest mb-2 block">{hat.category || "Premium Headwear"}</span>
             <h1 className="text-4xl md:text-5xl font-black text-black leading-tight mb-4">{hat.name}</h1>
-            <div className="flex items-baseline gap-3 mb-4">
-              <span className="text-3xl font-black text-black">{hat.price}</span>
-              {/* "/ Unit (FOB)" only reads correctly next to a numeric price.
-                  Quote-on-request products show the MOQ instead. */}
-              <span className="text-gray-400 font-bold">
-                {hasNumericPrice(hat.price) ? t("unit") : `MOQ ${hat.moq} pcs`}
-              </span>
+            {/* W1: product-specific From price + shared reference configuration.
+                Price values come from the master table, never hardcoded here. */}
+            <div className="mb-4">
+              <ProductPriceBlock
+                from={priceBand ? `$${priceBand.low}` : PLACEHOLDER_PRICES.fobFrom}
+                tiers={PRICES_CONFIRMED && hat.fobTiers?.length ? hat.fobTiers : undefined}
+                name={hat.name}
+              />
             </div>
 
             {/* Urgency strip — production slot availability */}
@@ -601,7 +606,11 @@ export default function ProductDetail() {
                  {fobTiers.map((tier, i) => (
                    <tr key={tier.qty} className={i % 2 === 1 ? "bg-slate-800/60" : ""}>
                      <td className="p-3 font-black text-white">{tier.qty}</td>
-                     <td className="p-3 font-bold text-amber-300">{tier.price}</td>
+                     <td className="p-3 font-bold text-amber-300">
+                      {PRICES_CONFIRMED
+                        ? tier.price
+                        : PLACEHOLDER_PRICES.tiers[i]?.price || PLACEHOLDER_PRICES.fobFrom}
+                    </td>
                      <td className="p-3 text-slate-300">{tierNotes[i] || ""}</td>
                    </tr>
                  ))}
@@ -631,6 +640,7 @@ export default function ProductDetail() {
             {lang === "es"
               ? "*Precios de referencia FOB China para bordado frontal estándar; no incluyen flete internacional. El precio final por proyecto se confirma en la cotización desglosada en 2 horas."
               : "*Reference FOB China prices for standard front embroidery; international freight excluded. Final per-project pricing is confirmed in the itemised written quote within 2 hours."}
+            {" "}{priceFootnote(lang)}
           </p>
         </div>
       </section>
@@ -791,7 +801,11 @@ export default function ProductDetail() {
                   <div className="p-5">
                     <span className="text-[10px] font-bold uppercase tracking-wider text-yellow-600">{r.category}</span>
                     <h3 className="font-bold text-sm text-black mt-1 mb-2 group-hover:text-yellow-600 transition line-clamp-2">{r.name}</h3>
-                    <p className="text-xs font-black text-black">{priceLabel(r.price)}</p>
+                    <p className="text-xs font-black text-black">
+                      {PRICES_CONFIRMED
+                        ? priceLabel(r.price)
+                        : `${lang === "es" ? "Desde" : "From"} ${PLACEHOLDER_PRICES.fobFrom}`}
+                    </p>
                   </div>
                 </Link>
               ))}
@@ -839,7 +853,11 @@ export default function ProductDetail() {
           </div>
           <div className="text-[11px] text-slate-500 font-bold mt-0.5">
             <span className="text-emerald-600 font-black">
-              {hat.price.includes("-") ? `From ${hat.price.split("-")[0].trim()}` : hat.price}
+              {PRICES_CONFIRMED
+                ? hat.price.includes("-")
+                  ? `From ${hat.price.split("-")[0].trim()}`
+                  : hat.price
+                : `${lang === "es" ? "Desde" : "From"} ${PLACEHOLDER_PRICES.fobFrom}`}
             </span> · MOQ {hat.moq}
           </div>
         </div>

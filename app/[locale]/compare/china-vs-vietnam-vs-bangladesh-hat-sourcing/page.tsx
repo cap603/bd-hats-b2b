@@ -97,7 +97,7 @@ const CONTENT = {
         {
           label: "Factory price band (2026)",
           values: [
-            "$3.50 – $7.00 FOB (our own terms)",
+            "$4.50–$7.90 FOB (our own terms)",
             "Quoted by each supplier — request a quote for your brief",
             "Quoted by each supplier — request a quote for your brief",
           ],
@@ -119,7 +119,7 @@ const CONTENT = {
       title: "Does the sourcing country change your MOQ or price band?",
       body: [
         "Country is not the main price driver. Within headwear, unit cost is moved most by fabric, the number of decoration positions, the structure of the crown and the order quantity. Two factories in the same country can quote differently for the same cap, and two factories in different countries can land in a similar range when the brief is identical.",
-        "For transparency about our own position: Baoding Junyang is a China-based sourcing partner with an MOQ of 200 pcs per style and colour, a factory price band of $3.50–$7.00 FOB, physical samples in 7 days and bulk production in 15–20 days after sample approval. Those are our terms, not a claim about any other country.",
+        "For transparency about our own position: Baoding Junyang is a China-based sourcing partner with an MOQ of 200 pcs per style and colour, a factory price band of $4.50–$7.90 FOB, physical samples in 7 days and bulk production in 15–20 days after sample approval. Those are our terms, not a claim about any other country.",
         "What does change between suppliers is the shape of the minimum. A minimum counted per style and colour lets you build several colourways without multiplying the order; a minimum counted per order with a high volume requirement pushes you towards fewer, larger styles. That structure affects range planning far more than the headline unit price.",
         "The practical approach for a first order: send one brief — artwork, fabric, quantity, target market, delivery window — to each supplier you are considering, ask each of them for a physical sample, and compare the quote together with the sample. Request a quote and we will price the headwear part of your programme.",
       ],
@@ -280,7 +280,7 @@ const CONTENT = {
         {
           label: "Banda de precio de fábrica (2026)",
           values: [
-            "$3.50 – $7.00 FOB (nuestras condiciones)",
+            "$4.50–$7.90 FOB (nuestras condiciones)",
             "Cotizado por cada proveedor — solicita cotización con tu brief",
             "Cotizado por cada proveedor — solicita cotización con tu brief",
           ],
@@ -302,7 +302,7 @@ const CONTENT = {
       title: "¿El país de origen cambia tu MOQ o tu banda de precio?",
       body: [
         "El país no es el principal factor de precio. En gorras, el costo unitario lo mueven sobre todo la tela, el número de posiciones de decoración, la estructura de la corona y la cantidad del pedido. Dos fábricas del mismo país pueden cotizar distinto la misma gorra, y dos fábricas de países distintos pueden caer en un rango parecido si el brief es idéntico.",
-        "Para ser transparentes con nuestra propia posición: Baoding Junyang es un socio de sourcing con base en China y un MOQ de 200 uds por estilo y color, una banda de precio de fábrica de $3.50–$7.00 FOB, muestras físicas en 7 días y producción en masa de 15–20 días tras aprobar la muestra. Son nuestras condiciones, no una afirmación sobre ningún otro país.",
+        "Para ser transparentes con nuestra propia posición: Baoding Junyang es un socio de sourcing con base en China y un MOQ de 200 uds por estilo y color, una banda de precio de fábrica de $4.50–$7.90 FOB, muestras físicas en 7 días y producción en masa de 15–20 días tras aprobar la muestra. Son nuestras condiciones, no una afirmación sobre ningún otro país.",
         "Lo que sí cambia entre proveedores es la forma del mínimo. Un mínimo por estilo y color te permite construir varios colores sin multiplicar el pedido; un mínimo por pedido con volumen alto te empuja hacia menos estilos y más grandes. Esa estructura afecta la planificación de la colección mucho más que el precio unitario.",
         "El enfoque práctico para un primer pedido: envía un único brief — diseño, tela, cantidad, mercado objetivo y ventana de entrega — a cada proveedor que estés considerando, pide a cada uno una muestra física y compara la cotización junto con la muestra. Solicita una cotización y te cotizamos la parte de gorras de tu programa.",
       ],

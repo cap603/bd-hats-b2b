@@ -12,7 +12,7 @@ const CONTENT = {
       accent: "Bucket Hats",
       subtitle:
         "Soft-brim bucket hats in cotton twill, corduroy, ripstop and reversible builds — decorated with embroidery, patches or print at our partner lines.",
-      pills: ["MOQ 200 Pcs", "From $3.50 FOB", "Reversible Options", "7-Day Samples"],
+      pills: ["MOQ 200 Pcs", "From $4.50 FOB", "Reversible Options", "7-Day Samples"],
     },
     featuresTitle: "How a Bucket Hat Is Built",
     featuresIntro:
@@ -55,7 +55,7 @@ const CONTENT = {
       "Brim depth must be measured on the finished hat after the fabric relaxes — we confirm it on the pre-production sample, not on the pattern file.",
     pricingTitle: "Pricing, MOQ & Lead Time",
     pricing: [
-      { value: "$3.50 – $7.00", label: "Per unit, FOB" },
+      { value: "$4.50–$7.90", label: "Per unit, FOB" },
       { value: "200 Pcs", label: "MOQ per style / colour" },
       { value: "7 / 15-20 Days", label: "Sample / bulk production" },
     ],
@@ -102,7 +102,7 @@ const CONTENT = {
       accent: "Bucket Personalizados",
       subtitle:
         "Gorros bucket de ala suave en sarga de algodón, pana, ripstop y versiones reversibles, decorados con bordado, parches o impresión en nuestras líneas asociadas.",
-      pills: ["MOQ 200 uds", "Desde $3.50 FOB", "Opción reversible", "Muestras en 7 días"],
+      pills: ["MOQ 200 uds", "Desde $4.50 FOB", "Opción reversible", "Muestras en 7 días"],
     },
     featuresTitle: "Cómo se fabrica un gorro bucket",
     featuresIntro:
@@ -145,7 +145,7 @@ const CONTENT = {
       "La profundidad del ala debe medirse sobre el gorro terminado, una vez que la tela se relaja: lo confirmamos en la muestra de preproducción, no sobre el patrón.",
     pricingTitle: "Precio, MOQ y Plazo de Entrega",
     pricing: [
-      { value: "$3.50 – $7.00", label: "Por unidad, FOB" },
+      { value: "$4.50–$7.90", label: "Por unidad, FOB" },
       { value: "200 uds", label: "MOQ por estilo / color" },
       { value: "7 / 15-20 días", label: "Muestra / producción en masa" },
     ],

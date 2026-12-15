@@ -17,7 +17,7 @@ const CONTENT = {
       h1Highlight: "Trucker Hats",
       h1Post: ", Wholesale · Direct Sourcing",
       subtitle: "Foam fronts, breathable mesh backs, and your logo done right — custom trucker hats for promo, beverage, and outdoor brands, made by our vetted partner lines.",
-      pills: ["From $3.50 FOB", "MOQ 200 Pcs", "15-20 Day Production", "Written Quote in 2h"]
+      pills: ["From $4.50 FOB", "MOQ 200 Pcs", "15-20 Day Production", "Written Quote in 2h"]
     },
     sections: [
       {
@@ -34,7 +34,7 @@ const CONTENT = {
       },
       {
         title: "Pricing & Lead Time",
-        desc: "Custom trucker hats start from $3.50 FOB for basic two-tone programs and range up to $7.00 for premium 3D puff + patch combinations. Standard MOQ is 200 pieces per style and color, with discounts from 500 pcs. Sample production takes 7 days; bulk production 15-20 days."
+        desc: "Custom trucker hats start from $4.50 FOB for basic two-tone programs and range up to $6.80 for premium 3D puff + patch combinations. Standard MOQ is 200 pieces per style and color, with discounts from 500 pcs. Sample production takes 7 days; bulk production 15-20 days."
       }
     ],
     deepTitle: "Trucker Construction: Foam Front vs Cotton Front",
@@ -98,7 +98,7 @@ const CONTENT = {
       h1Highlight: "Gorras trucker personalizadas",
       h1Post: ", al por mayor · sourcing directo",
       subtitle: "Frentes de espuma, espaldas de malla transpirable y su logo bien hecho — gorras trucker personalizadas para marcas de promocionales, bebidas y actividades al aire libre, producidas por nuestras líneas asociadas.",
-      pills: ["Desde $3.50 FOB", "MOQ 200 pzs", "Producción en 15-20 días", "Cotización en 2h"]
+      pills: ["Desde $4.50 FOB", "MOQ 200 pzs", "Producción en 15-20 días", "Cotización en 2h"]
     },
     sections: [
       {
@@ -115,7 +115,7 @@ const CONTENT = {
       },
       {
         title: "Precios y plazo de entrega",
-        desc: "Las gorras trucker personalizadas comienzan en $3.50 FOB para programas bicolor básicos y llegan hasta $7.00 para combinaciones premium de bordado 3D puff + parche. El MOQ estándar es de 200 piezas por estilo y color, con descuentos desde 500 pzs. La producción de muestras toma 7 días; la producción en masa, 15-20 días."
+        desc: "Las gorras trucker personalizadas comienzan en $4.50 FOB para programas bicolor básicos y llegan hasta $6.80 para combinaciones premium de bordado 3D puff + parche. El MOQ estándar es de 200 piezas por estilo y color, con descuentos desde 500 pzs. La producción de muestras toma 7 días; la producción en masa, 15-20 días."
       }
     ],
     deepTitle: "Construcción trucker: frente de espuma vs frente de algodón",

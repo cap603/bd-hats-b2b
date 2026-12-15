@@ -1,86 +1,20 @@
 "use client";
 
 import Link from "next/link";
-import { CheckCircle2, ArrowRight, HelpCircle, ShieldCheck, Zap } from "lucide-react";
+import { ArrowRight, HelpCircle, ShieldCheck } from "lucide-react";
 import { Breadcrumb } from "../../components/Breadcrumb";
 import { useLang } from "../../lib/i18n";
 import { NavCompareMenu } from "../../components/NavCompareMenu";
 import { NavProductsMenu } from "../../components/NavProductsMenu";
 import { MobileNav } from "../../components/MobileNav";
 import { trackWhatsAppClick } from "../../lib/tracking";
-
-const TIERS = [
-  {
-    name: "Tier 1: Starter Batch",
-    range: "200 – 499 pcs",
-    basePrice: "$6.50 – $8.00",
-    premiumPrice: "$8.00 – $10.50",
-    leadTime: "10 – 12 Days",
-    badge: "MOQ Entry",
-    desc: "Ideal for streetwear brand launches, retail test batches, and boutique private-label runs.",
-    features: [
-      "Minimum order of 200 pcs per style/color",
-      "Free embroidery digitizing & mockups",
-      "Sample fee fully credited against bulk order",
-      "Standard individual polybag & 5-ply export carton",
-      "Standard air express / air freight ready"
-    ]
-  },
-  {
-    name: "Tier 2: Standard Wholesale",
-    range: "500 – 1,999 pcs",
-    basePrice: "$5.20 – $6.50",
-    premiumPrice: "$6.50 – $8.00",
-    leadTime: "14 – 16 Days",
-    badge: "Most Popular",
-    featured: true,
-    desc: "The sweet spot for established apparel brands, corporate merchandise, and seasonal restocking.",
-    features: [
-      "Custom woven sweatband labels & care tags",
-      "Free pre-production physical counter-sample",
-      "Fast-track cutting & embroidery line scheduling",
-      "Pantone color matching on stock twill fabrics",
-      "Flexible split-shipment options"
-    ]
-  },
-  {
-    name: "Tier 3: Volume Program",
-    range: "2,000 – 9,999 pcs",
-    basePrice: "$4.20 – $5.00",
-    premiumPrice: "$5.00 – $6.20",
-    leadTime: "18 – 22 Days",
-    badge: "High Efficiency",
-    desc: "Engineered for regional distributors, promotional uniform buyers, and chain store replenishment.",
-    features: [
-      "Custom fabric weaving & bespoke fabric dyeing",
-      "Dedicated QC video report during production",
-      "FOB Tianjin / Qingdao ocean cargo optimization",
-      "Custom branded retail hangtags & barcoding",
-      "Strict pre-shipment audit inspection report"
-    ]
-  },
-  {
-    name: "Tier 4: Container Bulk Scale",
-    range: "10,000+ pcs",
-    basePrice: "$3.50 – $4.00",
-    premiumPrice: "$4.00 – $4.80",
-    leadTime: "25 – 30 Days",
-    badge: "Direct Floor Pricing",
-    desc: "Direct container-load production programs for multinational brands and international procurement groups.",
-    features: [
-      "Direct floor price from $3.50/pc FOB",
-      "Dedicated multi-head precision line allocation",
-      "20GP (35,000+ pcs) & 40HQ (85,000+ pcs) container packing",
-      "Letter of Credit (L/C) & milestone payment support",
-      "Annual supply agreement & buffer stock reservation"
-    ]
-  }
-];
+import { DirectAnswer, StickyToc, defaultToc } from "../../components/FirstScreen";
+import { PLACEHOLDER_PRICES } from "../../lib/pricing";
 
 const FAQS = [
   {
     q: "How much does a custom baseball cap cost when ordering wholesale?",
-    a: "Prices range from $3.50 to $7.00 per cap FOB depending on material, embroidery complexity, decoration locations, and order quantity. Entry-level cotton twill caps start at $3.50. Premium 3D puff embroidered caps range from $3.50 to $7.00. Contact us for a detailed quote based on your specific requirements."
+    a: "Each cap style has its own FOB price band based on material, embroidery complexity, decoration locations and order quantity. Published From prices use one reference configuration: 6-panel cotton twill, flat embroidery, 1,000 pcs, FOB Tianjin — see each product page for its exact band. Contact us for a detailed quote based on your specific requirements."
   },
   {
     q: "What is the Minimum Order Quantity (MOQ) for custom caps?",
@@ -124,16 +58,16 @@ const FAQS = [
 // bundle rather than the RSC flight payload (lighter HTML per text char).
 const PRICING_GUIDE = {
   en: [
-    "The tiers above reflect real factory FOB bands for structured custom caps in 2026, and they exist because unit cost genuinely falls as quantity rises: fabric is cut with less waste, embroidery setups are amortized over more heads, and packing labor per unit drops. Within each tier the spread between the base and premium column is driven by construction — fabric weight and type, decoration technique and stitch count, closure and hardware — not by negotiation. When you send us your spec, we place it in the right column and itemize every layer, so the number you see is explainable line by line rather than a rounded figure.",
-    "A common mistake is comparing a tier-1 quote from one factory against a tier-3 quote from another and assuming the difference is efficiency. It usually is not: it is construction. A $4.20 cap and a $6.50 cap can look identical in a photo yet differ in twill count, stitch density, buckram quality and hardware. Our quotes list the bill of materials — fabric count, decoration, closure, packing — so you can compare like with like. If a competitor's price sits far below the band for the same construction, the difference will show up in your product, not in the invoice.",
+    "Factory FOB prices fall as quantity rises: fabric is cut with less waste, embroidery setups are amortized over more heads, and packing labor per unit drops. Within any order size the spread between a budget and a premium cap is driven by construction — fabric weight and type, decoration technique and stitch count, closure and hardware — not by negotiation. When you send us your spec, we itemize every layer, so the number you see is explainable line by line rather than a rounded figure.",
+    "A common mistake is comparing a tier-1 quote from one factory against a tier-3 quote from another and assuming the difference is efficiency. It usually is not: it is construction. A budget cap and a premium cap can look identical in a photo yet differ in twill count, stitch density, buckram quality and hardware. Our quotes list the bill of materials — fabric count, decoration, closure, packing — so you can compare like with like. If a competitor's price sits far below the band for the same construction, the difference will show up in your product, not in the invoice.",
     "Decoration is the biggest lever inside any tier. Flat embroidery on a simple logo keeps you at the base of the column; high-density 3D puff with foam underlay, laser-cut details, multiple colorways of thread or combined techniques (embroidery plus leather patch, plus foil) move you up. If your margin is tight, the most effective moves are usually reducing stitch count slightly, choosing a single-color thread scheme, or standardizing on our stock 108*56 twill instead of a bespoke weave — each of these saves real money without visibly degrading the finished cap.",
     "Beyond the unit price, three costs decide your landed economics: sampling, freight and duties. Our sampling fee is fully credited against the bulk order at 500 pieces or more, so for most programs it is a non-event. Freight is where planning pays off: ocean containers charge by CBM, and a 40HQ carries roughly double a 20GP at less than double the cost, which is why the container-scale floor exists at all. Air express at 5–8 days is worth its premium for samples and urgent replenishment only. Duties depend on your market, and the commercial invoice, packing list and certificates of origin we provide are exactly what your customs broker needs to classify the shipment correctly the first time.",
     "Payment structure affects your risk more than your price. First orders through Alibaba Trade Assurance carry platform payment protection on top of our own QC commitment: funds are held until you confirm the shipment matches the order. Established programs can move to T/T through verified business accounts, with milestone-based schedules if you prefer. We never request transfers to personal accounts, and we never ask for full payment before sampling — a factory confident in its production line does not need to.",
     "If your program is seasonal or recurring, the pricing conversation changes: repeat buyers hold their digitizing files and colorways on record, skip the sampling stage on reorders, and gain earlier access to container-scale pricing as the quarter's capacity is planned. Tell us your expected volumes per season and your launch dates, and we will show you where your program sits across the tiers — including whether splitting a large order into scheduled productions makes more economic sense than one container.",
   ],
   es: [
-    "Las tarifas anteriores reflejan bandas FOB reales de fábrica para gorras personalizadas estructuradas en 2026, y existen porque el coste unitario baja de verdad al subir la cantidad: la tela se corta con menos desperdicio, el ajuste de bordado se amortiza sobre más unidades y la mano de obra de embalaje por pieza desciende. Dentro de cada tarifa, la diferencia entre la columna base y la premium la marca la construcción —peso y tipo de tela, técnica de decoración y número de puntadas, cierre y herrajes—, no la negociación. Cuando nos envías tu especificación, la ubicamos en la columna correcta y desglosamos cada capa, para que el número que ves sea explicable línea por línea y no una cifra redondeada.",
-    "Un error habitual es comparar una cotización de tarifa 1 de una fábrica contra una de tarifa 3 de otra y asumir que la diferencia es eficiencia. Normalmente no lo es: es construcción. Una gorra de $4,20 y una de $6,50 pueden parecer idénticas en una foto y diferir en conteo de sarga, densidad de puntadas, calidad de cartulina y herrajes. Nuestras cotizaciones listan el listado de materiales —conteo de tela, decoración, cierre, embalaje— para que compares igual con igual. Si el precio de un competidor está muy por debajo de la banda para la misma construcción, la diferencia aparecerá en tu producto, no en la factura.",
+    "Los precios FOB de fábrica bajan al subir la cantidad: la tela se corta con menos desperdicio, el ajuste de bordado se amortiza sobre más unidades y la mano de obra de embalaje por pieza desciende. Dentro de cualquier tamaño de pedido, la diferencia entre una gorra económica y una premium la marca la construcción —peso y tipo de tela, técnica de decoración y número de puntadas, cierre y herrajes—, no la negociación. Cuando nos envías tu especificación, desglosamos cada capa, para que el número que ves sea explicable línea por línea y no una cifra redondeada.",
+    "Un error habitual es comparar una cotización de tarifa 1 de una fábrica contra una de tarifa 3 de otra y asumir que la diferencia es eficiencia. Normalmente no lo es: es construcción. Una gorra económica y una premium pueden parecer idénticas en una foto y diferir en conteo de sarga, densidad de puntadas, calidad de cartulina y herrajes. Nuestras cotizaciones listan el listado de materiales —conteo de tela, decoración, cierre, embalaje— para que compares igual con igual. Si el precio de un competidor está muy por debajo de la banda para la misma construcción, la diferencia aparecerá en tu producto, no en la factura.",
     "La decoración es la palanca más grande dentro de cualquier tarifa. El bordado plano sobre un logo sencillo te mantiene en la base de la columna; el 3D puff de alta densidad con base de espuma, los detalles de corte láser, los múltiples colores de hilo o las técnicas combinadas (bordado más parche de cuero, más foil) te suben. Si tu margen es ajustado, los movimientos más eficaces suelen ser reducir ligeramente el número de puntadas, elegir un esquema de hilo de un color o estandarizar nuestra sarga 108*56 de stock en lugar de un tejido a medida: cada uno ahorra dinero real sin degradar visiblemente la gorra terminada.",
     "Más allá del precio unitario, tres costes deciden tu economía de llegada: muestra, flete y derechos. Nuestro costo de muestra se descuenta íntegro del pedido masivo a partir de 500 unidades, así que para la mayoría de los programas no es un gasto neto. El flete es donde conviene planificar: los contenedores marítimos se cobran por CBM, y un 40HQ carga aproximadamente el doble que un 20GP por menos del doble del coste, que es la razón de ser del piso a escala de contenedor. El exprés aéreo de 5–8 días solo justifica su premium para muestras y repones urgentes. Los derechos dependen de tu mercado, y la factura comercial, la lista de embalaje y los certificados de origen que proporcionamos son exactamente lo que tu agente de aduana necesita para clasificar el envío correctamente a la primera.",
     "La estructura de pago afecta más a tu riesgo que a tu precio. Los primeros pedidos a través de Alibaba Trade Assurance suman protección de pago de la plataforma sobre nuestro propio compromiso de QC: los fondos quedan retenidos hasta que confirmas que el envío coincide con el pedido. Los programas consolidados pueden pasar a T/T mediante cuentas empresarias verificadas, con calendarios por hitos si lo prefieres. Nunca solicitamos transferencias a cuentas personales y nunca pedimos el pago completo antes de la muestra: una fábrica segura de su línea de producción no lo necesita.",
@@ -157,7 +91,7 @@ export default function PricingPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Custom Hat Pricing, MOQ & Shipping Guide — Complete Wholesale Cost Breakdown",
-    "description": "Transparent guide covering custom hat costs ($3.50-$7.00 FOB), MOQ requirements (200pcs), shipping methods and costs, FOB vs CIF, volume discounts, sample fees, and payment terms.",
+    "description": "Transparent guide covering how custom hat pricing is built from style, embroidery, quantity and trade terms, MOQ requirements (200pcs), shipping methods and costs, FOB vs CIF, volume discounts, sample fees, and payment terms.",
     "author": { "@type": "Organization", "name": "Baoding Junyang Import and Export Trade Co., Ltd." },
     "publisher": { "@type": "Organization", "name": "Baoding Junyang Import and Export Trade Co., Ltd." },
     "datePublished": "2026-07-31",
@@ -213,84 +147,101 @@ export default function PricingPage() {
         </div>
       </section>
 
-      {/* Tiered Wholesale Pricing Matrix */}
-      <section className="py-20 px-4 bg-gray-50 border-b border-gray-200">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-yellow-600 font-bold uppercase tracking-wider text-xs md:text-sm">Direct Wholesale Matrix</span>
+      {/* W1: conclusion first — moved above the volume matrix. */}
+      <DirectAnswer
+        verdict={
+          lang === "es"
+            ? `Gorras personalizadas desde ${PLACEHOLDER_PRICES.fobFrom} FOB · MOQ 200 · muestra en 7 días. El precio final depende de modelo, bordado y cantidad: consulte la página de cada producto.`
+            : `Custom caps from ${PLACEHOLDER_PRICES.fobFrom} FOB · MOQ 200 · 7-day samples. Final price depends on style, embroidery and quantity — see each product page for its own band.`
+        }
+        detail={
+          lang === "es"
+            ? 'Todos los precios «Desde» usan la misma configuración de referencia: 6 paneles, sarga de algodón, bordado plano, 1.000 uds, FOB Tianjin. Cotización escrita en 2 horas hábiles.'
+            : 'All "From" prices use the same reference configuration: 6-panel cotton twill, flat embroidery, 1,000 pcs, FOB Tianjin. Written quote within 2 working hours.'
+        }
+        ctaLabel={lang === "es" ? "Cotizar por WhatsApp · 2h" : "Chat on WhatsApp · 2h quote"}
+        whatsappPrefill={
+          lang === "es"
+            ? "¡Hola BD Hats! Quiero una cotización para gorras personalizadas. Cantidad: [ ], modelo: [ ], bordado: [ ], destino: [ ]."
+            : "Hi BD Hats, I'd like a quote for custom caps. Qty: [ ], style: [ ], embroidery: [ ], destination: [ ]."
+        }
+        ctaPosition="pricing_direct_answer"
+      />
+      <StickyToc items={defaultToc(lang)} />
+
+      {/* Decision C②: no public price matrix. Explain the pricing logic and
+          route buyers to each product page, where its own band is published. */}
+      <section id="cost" className="scroll-mt-32 py-20 px-4 bg-gray-50 border-b border-gray-200">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <span className="text-yellow-600 font-bold uppercase tracking-wider text-xs md:text-sm">
+              {lang === "es" ? "Cómo se fija el precio" : "How Pricing Works"}
+            </span>
             <h2 className="text-3xl md:text-5xl font-black tracking-tight text-gray-900 mt-2 mb-4">
-              Tiered Volume Pricing (FOB China)
+              {lang === "es" ? "Cuatro Factores Fijan su Precio" : "Four Factors Set Your Price"}
             </h2>
             <p className="text-gray-600 text-base md:text-lg">
-              Transparent, factory-floor pricing structured by volume. Strict MOQ of 200 pcs per style/color, with floor rates reaching $3.50/pc for container-scale programs.
+              {lang === "es"
+                ? "No publicamos una lista de precios única: cada modelo tiene su propia banda. El precio final se calcula con estos cuatro factores."
+                : "We do not publish one blanket price list — every style has its own band. Your final price is built from these four factors."}
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-            {TIERS.map((tier, idx) => (
-              <div
-                key={idx}
-                className={`rounded-2xl p-6 transition-all duration-300 flex flex-col justify-between ${
-                  tier.featured
-                    ? "bg-white border-2 border-yellow-500 shadow-xl relative scale-105 z-10"
-                    : "bg-white border border-gray-200 shadow-sm hover:shadow-md"
-                }`}
-              >
-                <div>
-                  <div className="flex items-center justify-between mb-3">
-                    <span className="text-xs font-bold uppercase tracking-wider text-gray-500">{tier.badge}</span>
-                    <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-gray-500 bg-gray-100 px-2.5 py-1 rounded-full">
-                      <Zap size={12} className="text-yellow-600" /> {tier.leadTime}
-                    </span>
-                  </div>
-                  <h3 className="text-xl font-black text-gray-900">{tier.name}</h3>
-                  <div className="text-sm font-bold text-yellow-600 mt-1 mb-4">{tier.range}</div>
-
-                  <div className="bg-gray-50 rounded-xl p-4 mb-4 border border-gray-100">
-                    <div className="text-xs text-gray-500 mb-1">Standard Twill / Flat:</div>
-                    <div className="text-2xl font-black text-gray-900">{tier.basePrice}</div>
-                    <div className="text-[11px] text-gray-500 mt-2 pt-2 border-t border-gray-200">
-                      3D Puff / High-Spec: <span className="font-bold text-gray-700">{tier.premiumPrice}</span>
-                    </div>
-                  </div>
-
-                  <p className="text-gray-600 text-xs leading-relaxed mb-6">{tier.desc}</p>
-
-                  <ul className="space-y-2.5 text-xs text-gray-700 mb-6">
-                    {tier.features.map((feat, fIdx) => (
-                      <li key={fIdx} className="flex items-start gap-2">
-                        <CheckCircle2 size={14} className="text-green-600 shrink-0 mt-0.5" />
-                        <span>{feat}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <a
-                  href={`https://wa.me/8615933930830?text=${encodeURIComponent(
-                    lang === "es"
-                      ? `¡Hola Baoding Junyang! Me gustaría solicitar cotización para ${tier.name} (${tier.range}). MOQ 200 uds.`
-                      : `Hi Baoding Junyang! I would like to get a quote for ${tier.name} (${tier.range}). MOQ 200pcs.`
-                  )}`}
-                  target="_blank"
-                  rel="nofollow noopener noreferrer"
-                  onClick={() =>
-                    trackWhatsAppClick({
-                      button: "pricing_tier_button",
-                      label: `Pricing Tier: ${tier.name}`,
-                    })
-                  }
-                  className={`w-full py-3 px-4 rounded-xl font-bold text-xs text-center transition flex items-center justify-center gap-2 ${
-                    tier.featured
-                      ? "bg-yellow-500 hover:bg-yellow-600 text-black shadow-md shadow-yellow-500/20"
-                      : "bg-gray-900 hover:bg-black text-white"
-                  }`}
-                >
-                  Inquire on WhatsApp <ArrowRight size={14} />
-                </a>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-10">
+            {[
+              {
+                n: "01",
+                en: ["Style & construction", "6-panel vs 5-panel, structured vs unstructured, fabric weight and crown profile change the base cost."],
+                es: ["Modelo y construcción", "6 paneles vs 5, estructurada vs informal, peso de tela y perfil de corona cambian el coste base."],
+              },
+              {
+                n: "02",
+                en: ["Embroidery & decoration", "Flat embroidery is the baseline; 3D puff, multiple thread colours or combined techniques add per-cap cost."],
+                es: ["Bordado y decoración", "El bordado plano es la base; el 3D puff, varios colores de hilo o técnicas combinadas añaden coste por pieza."],
+              },
+              {
+                n: "03",
+                en: ["Order quantity", "Setup is amortised across the run, so the unit price drops at 500, 1,000 and 5,000+ pieces."],
+                es: ["Cantidad pedida", "La preparación se amortiza en todo el lote, así que el precio por pieza baja en 500, 1.000 y 5.000+ unidades."],
+              },
+              {
+                n: "04",
+                en: ["Trade terms & destination", "All published From prices are FOB Tianjin; freight, insurance and duties depend on your destination."],
+                es: ["Términos comerciales y destino", "Todos los precios «Desde» son FOB Tianjin; el flete, seguro y aranceles dependen de tu destino."],
+              },
+            ].map((f) => (
+              <div key={f.n} className="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
+                <div className="text-yellow-600 font-black text-sm mb-2">{f.n}</div>
+                <h3 className="text-lg font-black text-gray-900 mb-2">
+                  {lang === "es" ? f.es[0] : f.en[0]}
+                </h3>
+                <p className="text-gray-600 text-sm leading-relaxed">
+                  {lang === "es" ? f.es[1] : f.en[1]}
+                </p>
               </div>
             ))}
           </div>
+
+          <div className="bg-black text-white rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div>
+              <h3 className="text-lg md:text-xl font-bold">
+                {lang === "es" ? "Vea el precio de cada modelo" : "See each style's own price"}
+              </h3>
+              <p className="text-gray-400 text-sm mt-2 max-w-xl">
+                {lang === "es"
+                  ? "Cada página de producto muestra su precio «Desde», su configuración de referencia y sus tramos por cantidad. Abra el catálogo y elija un modelo."
+                  : "Every product page shows its own From price, reference configuration and quantity tiers. Open the catalogue and pick a style."}
+              </p>
+            </div>
+            <Link
+              href={`/${lang}/#catalog`}
+              className="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-6 rounded-xl text-sm whitespace-nowrap transition flex items-center gap-2 shrink-0"
+            >
+              {lang === "es" ? "Ver catálogo" : "Browse catalogue"} <ArrowRight size={14} />
+            </Link>
+          </div>
+        </div>
+      </section>
 
           {/* Value inclusions card */}
           <div className="bg-white rounded-2xl p-6 md:p-8 border border-gray-200 shadow-sm max-w-4xl mx-auto">
@@ -331,7 +282,7 @@ export default function PricingPage() {
               <span className="text-yellow-400 text-xs font-black uppercase tracking-widest">Industry Benchmark Data</span>
               <h3 className="text-lg md:text-xl font-bold mt-1">2026 Custom Hat Cost Breakdown Index</h3>
               <p className="text-gray-400 text-xs md:text-sm mt-2 max-w-xl">
-                See exact line-item material, embroidery, labor and logistics cost models ($3.50 - $7.80 FOB) across 6 cap silhouettes.
+                See line-item material, embroidery, labor and logistics cost models across 6 cap silhouettes.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
@@ -349,10 +300,8 @@ export default function PricingPage() {
               </Link>
             </div>
           </div>
-        </div>
-      </section>
 
-      <section className="py-16 px-4 bg-white border-b border-gray-100">
+      <section id="material" className="scroll-mt-32 py-16 px-4 bg-white border-b border-gray-100">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-black tracking-tight mb-6">
             {lang === "es" ? "Cómo Funciona el Precio de Fábrica" : "How Factory Pricing Actually Works"}
@@ -367,7 +316,7 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="py-12 px-4 bg-gray-50 border-b border-gray-100">
+      <section id="moq" className="scroll-mt-32 py-12 px-4 bg-gray-50 border-b border-gray-100">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center gap-2 mb-6">
             <HelpCircle size={20} className="text-yellow-600" />
@@ -377,7 +326,7 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="py-16 px-4">
+      <section id="faq" className="scroll-mt-32 py-16 px-4">
         <div className="max-w-3xl mx-auto space-y-4">
           {FAQS.map((faq, i) => (
             <details key={i} className="bg-gray-50 rounded-2xl border border-gray-100 group" open={i === 0}>

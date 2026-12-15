@@ -17,7 +17,7 @@ const CONTENT = {
       h1Highlight: "Snapback Hats",
       h1Post: " — Custom, Direct Sourcing",
       subtitle: "Flat brims, 3D puff embroidery, and buckram-structured fronts — snapbacks built for streetwear and sports brands, shipped direct from our partner factories.",
-      pills: ["From $3.50 FOB", "MOQ 200 Pcs", "15-Day Production", "In-House QC"]
+      pills: ["From $4.50 FOB", "MOQ 200 Pcs", "15-Day Production", "In-House QC"]
     },
     features: [
       {
@@ -34,7 +34,7 @@ const CONTENT = {
       },
       {
         title: "Pricing & MOQ",
-        desc: "Wholesale snapbacks start at $3.50 FOB for standard cotton twill and range up to $7.00 for premium 3D puff programs. Standard MOQ is 200 pieces per style and color — with volume discounts at 500, 1,000 and 5,000+ tiers. Samples are produced in 7 days."
+        desc: "Wholesale snapbacks start at $4.50 FOB for standard cotton twill and range up to $7.20 for premium 3D puff programs. Standard MOQ is 200 pieces per style and color — with volume discounts at 500, 1,000 and 5,000+ tiers. Samples are produced in 7 days."
       }
     ],
     deepTitle: "Crown Profile: The Spec That Decides How Your Snapback Looks",
@@ -105,7 +105,7 @@ const CONTENT = {
       h1Highlight: "Snapbacks al por mayor",
       h1Post: " — personalizados, sourcing directo",
       subtitle: "Viseras planas, bordado 3D puff y frentes estructurados con buckram — snapbacks hechos para marcas de streetwear y deportivas, enviados directo de nuestras fábricas asociadas.",
-      pills: ["Desde $3.50 FOB", "MOQ 200 pzs", "Producción en 15 días", "QC interno"]
+      pills: ["Desde $4.50 FOB", "MOQ 200 pzs", "Producción en 15 días", "QC interno"]
     },
     features: [
       {
@@ -122,7 +122,7 @@ const CONTENT = {
       },
       {
         title: "Precios y MOQ",
-        desc: "Los snapbacks al por mayor comienzan en $3.50 FOB para sarga de algodón estándar y llegan hasta $7.00 para programas premium de bordado 3D puff. El MOQ estándar es de 200 piezas por estilo y color, con descuentos por volumen en niveles de 500, 1,000 y 5,000+. Las muestras se producen en 7 días."
+        desc: "Los snapbacks al por mayor comienzan en $4.50 FOB para sarga de algodón estándar y llegan hasta $7.20 para programas premium de bordado 3D puff. El MOQ estándar es de 200 piezas por estilo y color, con descuentos por volumen en niveles de 500, 1,000 y 5,000+. Las muestras se producen en 7 días."
       }
     ],
     deepTitle: "Perfil de copa: la especificación que define el aspecto de su snapback",

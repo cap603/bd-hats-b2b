@@ -112,7 +112,7 @@ const CONTENT = {
         },
         {
           label: "Factory price band (2026)",
-          values: ["$3.50 – $7.00 FOB", "$3.50 – $7.00 FOB", "$3.50 – $7.00 FOB"],
+          values: ["$4.50–$7.90 FOB", "$4.50–$7.90 FOB", "$4.50–$7.90 FOB"],
         },
       ],
       note: "Closure choice does not change our MOQ or our price band: minimums apply per style and colour, and hardware cost is small next to fabric, decoration count and order quantity. These are Baoding Junyang factory terms as of 2026.",
@@ -193,7 +193,7 @@ const CONTENT = {
         },
         {
           q: "Does the closure change the price?",
-          a: "Not within our terms. All three closures sit in the same $3.50–$7.00 FOB band and under the same 200 pcs per style and colour minimum. Fabric, the number of decoration positions and the order quantity move unit cost far more than the closure hardware does.",
+          a: "Not within our terms. All three closures sit in the same $4.50–$7.90 FOB band and under the same 200 pcs per style and colour minimum. Fabric, the number of decoration positions and the order quantity move unit cost far more than the closure hardware does.",
         },
         {
           q: "Which closure has the lowest return rate?",
@@ -310,7 +310,7 @@ const CONTENT = {
         },
         {
           label: "Banda de precio de fábrica (2026)",
-          values: ["$3.50 – $7.00 FOB", "$3.50 – $7.00 FOB", "$3.50 – $7.00 FOB"],
+          values: ["$4.50–$7.90 FOB", "$4.50–$7.90 FOB", "$4.50–$7.90 FOB"],
         },
       ],
       note: "El tipo de cierre no cambia nuestro MOQ ni nuestra banda de precio: los mínimos aplican por estilo y color, y el costo del herraje es pequeño frente a la tela, el número de decoraciones y la cantidad del pedido. Son condiciones de fábrica de Baoding Junyang en 2026.",
@@ -391,7 +391,7 @@ const CONTENT = {
         },
         {
           q: "¿El tipo de cierre cambia el precio?",
-          a: "No dentro de nuestras condiciones. Los tres cierres están en la misma banda de $3.50–$7.00 FOB y bajo el mismo mínimo de 200 uds por estilo y color. La tela, el número de posiciones de decoración y la cantidad del pedido mueven el costo unitario mucho más que el herraje del cierre.",
+          a: "No dentro de nuestras condiciones. Los tres cierres están en la misma banda de $4.50–$7.90 FOB y bajo el mismo mínimo de 200 uds por estilo y color. La tela, el número de posiciones de decoración y la cantidad del pedido mueven el costo unitario mucho más que el herraje del cierre.",
         },
         {
           q: "¿Qué cierre tiene menos devoluciones?",

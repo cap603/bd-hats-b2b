@@ -38,27 +38,130 @@ export interface Product {
 // constructions — the only published bands on the site. Products without a
 // confirmed band declare `fobTiers: []` and show the quote-on-request state.
 export const CAP_FOB_TIERS: { qty: string; price: string }[] = [
-  { qty: "200 Pcs", price: "$5.20 – $6.80 FOB" },
-  { qty: "500 Pcs", price: "$4.80 – $5.80 FOB" },
-  { qty: "1,000 Pcs", price: "$4.50 – $5.20 FOB" },
+  { qty: "200 Pcs", price: "$7.90" },
+  { qty: "500 Pcs", price: "$5.50" },
+  { qty: "1,000 Pcs", price: "$5.00" },
   { qty: "5,000+ Pcs", price: "Dedicated Quote" },
 ];
 
 export const BASIC_BEANIE_FOB_TIERS: { qty: string; price: string }[] = [
-  { qty: "200 Pcs", price: "$3.20 FOB" },
-  { qty: "500 Pcs", price: "$2.60 FOB" },
-  { qty: "1,000 Pcs", price: "$2.10 FOB" },
-  { qty: "5,000+ Pcs", price: "$1.90 FOB" },
+  { qty: "200 Pcs", price: "$3.20" },
+  { qty: "500 Pcs", price: "$2.60" },
+  { qty: "1,000 Pcs", price: "$2.10" },
+  { qty: "5,000+ Pcs", price: "Dedicated Quote" },
 ];
 
 export const PREMIUM_BEANIE_FOB_TIERS: { qty: string; price: string }[] = [
-  { qty: "200 Pcs", price: "$3.90 FOB" },
-  { qty: "500 Pcs", price: "$3.60 FOB" },
-  { qty: "1,000 Pcs", price: "$3.40 FOB" },
-  { qty: "5,000+ Pcs", price: "$3.20 FOB" },
+  { qty: "200 Pcs", price: "$3.90" },
+  { qty: "500 Pcs", price: "$3.60" },
+  { qty: "1,000 Pcs", price: "$3.40" },
+  { qty: "5,000+ Pcs", price: "Dedicated Quote" },
 ];
 
 export const BEANIE_FOB_TIERS = BASIC_BEANIE_FOB_TIERS;
+
+/**
+ * Per-product FOB volume tiers (decision B①). The two ends come from the
+ * factory-confirmed range entered for each style:
+ *   - 200 Pcs  = top of that style's published band
+ *   - 1,000 Pcs = bottom of the band = the style's published "From" price,
+ *                matching the global reference configuration (1,000 pcs FOB).
+ * The 500 Pcs column was reviewed and confirmed by the factory owner.
+ * 5,000+ stays "Dedicated Quote".
+ * Keeping all 15 ladders in one map makes review and replacement a single edit.
+ */
+export const CAP_TIERS_BY_ID: Record<string, { qty: string; price: string }[]> = {
+  "two-tone-3d-embroidery-a-frame-cap": [
+    { qty: "200 Pcs", price: "$7.90" },
+    { qty: "500 Pcs", price: "$5.50" },
+    { qty: "1,000 Pcs", price: "$4.70" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "custom-3d-embroidered-5-panel-gorras": [
+    { qty: "200 Pcs", price: "$7.90" },
+    { qty: "500 Pcs", price: "$5.50" },
+    { qty: "1,000 Pcs", price: "$4.70" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "vintage-acid-wash-6-panel-dad-hat": [
+    { qty: "200 Pcs", price: "$7.20" },
+    { qty: "500 Pcs", price: "$5.50" },
+    { qty: "1,000 Pcs", price: "$4.80" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "outdoor-performance-5-panel-cap": [
+    { qty: "200 Pcs", price: "$7.50" },
+    { qty: "500 Pcs", price: "$5.60" },
+    { qty: "1,000 Pcs", price: "$5.20" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "structured-multi-color-baseball-cap": [
+    { qty: "200 Pcs", price: "$7.50" },
+    { qty: "500 Pcs", price: "$5.60" },
+    { qty: "1,000 Pcs", price: "$5.20" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "ladies-plain-blank-cotton-sports-cap": [
+    { qty: "200 Pcs", price: "$6.80" },
+    { qty: "500 Pcs", price: "$5.50" },
+    { qty: "1,000 Pcs", price: "$5.20" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "personalised-two-tone-a-frame-cap": [
+    { qty: "200 Pcs", price: "$7.90" },
+    { qty: "500 Pcs", price: "$5.60" },
+    { qty: "1,000 Pcs", price: "$4.70" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "breathable-custom-embroidered-6-panel": [
+    { qty: "200 Pcs", price: "$6.80" },
+    { qty: "500 Pcs", price: "$5.00" },
+    { qty: "1,000 Pcs", price: "$4.60" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "custom-foam-front-trucker-hat": [
+    { qty: "200 Pcs", price: "$6.80" },
+    { qty: "500 Pcs", price: "$4.90" },
+    { qty: "1,000 Pcs", price: "$4.50" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "vintage-flat-brim-snapback-cap": [
+    { qty: "200 Pcs", price: "$7.20" },
+    { qty: "500 Pcs", price: "$5.50" },
+    { qty: "1,000 Pcs", price: "$4.80" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "nylon-large-brim-bucket-hat": [
+    { qty: "200 Pcs", price: "$6.80" },
+    { qty: "500 Pcs", price: "$4.90" },
+    { qty: "1,000 Pcs", price: "$4.50" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "two-tone-structured-5-panel-streetwear-cap": [
+    { qty: "200 Pcs", price: "$7.20" },
+    { qty: "500 Pcs", price: "$5.20" },
+    { qty: "1,000 Pcs", price: "$4.80" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "heavyweight-cotton-a-frame-5-panel-cap": [
+    { qty: "200 Pcs", price: "$7.90" },
+    { qty: "500 Pcs", price: "$5.50" },
+    { qty: "1,000 Pcs", price: "$4.80" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "streetwear-high-profile-5-panel-cap": [
+    { qty: "200 Pcs", price: "$6.60" },
+    { qty: "500 Pcs", price: "$5.50" },
+    { qty: "1,000 Pcs", price: "$4.60" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+  "nylon-waterproof-performance-golf-cap": [
+    { qty: "200 Pcs", price: "$7.80" },
+    { qty: "500 Pcs", price: "$5.30" },
+    { qty: "1,000 Pcs", price: "$4.70" },
+    { qty: "5,000+ Pcs", price: "Dedicated Quote" },
+  ],
+};
 
 export const HATS: Product[] = [
   { 
@@ -66,8 +169,9 @@ export const HATS: Product[] = [
     name: "Two-Tone 3D Embroidery A-Frame Cap", 
     desc: "Structured 5-panel design with high-density 3D embroidery. Contrast visor and crown for a striking street aesthetic.",
     fullDesc: "This premium A-Frame cap represents the pinnacle of street fashion manufacturing. Utilizing high-density foam for the front panel, it provides a perfectly structured profile that never collapses. The contrast visor adds a bold visual pop, making it a favorite for streetwear brands globally.",
-    price: "$4.50 - $6.50",
+    price: "$4.70 - $7.90",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["two-tone-3d-embroidery-a-frame-cap"],
     img: "/images/products/two-tone-3d-embroidery-a-frame-cap.webp",
     category: "Baseball Caps",
     specs: {
@@ -96,8 +200,9 @@ export const HATS: Product[] = [
     name: "Custom 3D Embroidered 5 Panel Gorras", 
     desc: "Top performing custom 5-panel cap featuring high-definition 3D embroidered logos. Professional sports quality.",
     fullDesc: "Our signature precision-engineered 5-panel silhouette, built with premium 108*56 heavy cotton twill for intricate 3D puff embroidery. The seamless front panel provides a large, clean canvas for bold branding without seam distortion.",
-    price: "$4.50 - $6.20",
+    price: "$4.70 - $7.90",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["custom-3d-embroidered-5-panel-gorras"],
     img: "/images/products/custom-3d-embroidered-5-panel-gorras.webp",
     badge: "bestseller",
     category: "Baseball Caps",
@@ -130,6 +235,7 @@ export const HATS: Product[] = [
     fullDesc: "One of our most requested vintage washed silhouettes by US and European lifestyle streetwear brands. This cap undergoes a rigorous washing and treatment process to achieve its unique distressed look. Features a soft, unstructured crown for the ultimate relaxed 'Dad Hat' fit with antique brass hardware.",
     price: "$4.80 - $7.20",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["vintage-acid-wash-6-panel-dad-hat"],
     img: "/images/products/vintage-acid-wash-6-panel-dad-hat.webp",
     badge: "trending",
     category: "Vintage Series",
@@ -160,6 +266,7 @@ export const HATS: Product[] = [
     fullDesc: "Engineered for high performance. This cap uses lightweight cotton-nylon blends for superior moisture management. The 5-panel construction ensures a sleek, streamlined look while providing maximum comfort during physical activity.",
     price: "$5.20 - $7.50",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["outdoor-performance-5-panel-cap"],
     img: "/images/products/outdoor-performance-5-panel-cap.webp",
     category: "Sports & Active",
     specs: {
@@ -184,8 +291,9 @@ export const HATS: Product[] = [
     name: "Structured Multi-Color Baseball Cap", 
     desc: "Classic high-profile structured cap available in over 30 vibrant colors. The workhorse of promotional and retail hat programs.",
     fullDesc: "A high-stability cap that maintains its shape. Built with heavy-duty buckram front panels, this cap is the industry standard for durability and classic fit. Perfect for corporate programs or brands requiring a consistent, high-impact retail presence.",
-    price: "$5.20 - $6.80",
+    price: "$5.20 - $7.50",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["structured-multi-color-baseball-cap"],
     img: "/images/products/structured-multi-color-baseball-cap.webp",
     category: "Baseball Caps",
     specs: {
@@ -203,6 +311,7 @@ export const HATS: Product[] = [
     fullDesc: "Designed with a smaller circumference and slightly shorter brim to provide a perfect fit for women's head shapes. This cap is a top choice for athleisure and boutique female fashion brands.",
     price: "$5.20 - $6.80",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["ladies-plain-blank-cotton-sports-cap"],
     img: "/images/products/ladies-plain-blank-cotton-sports-cap.webp",
     category: "Baseball Caps",
     specs: {
@@ -218,8 +327,9 @@ export const HATS: Product[] = [
     name: "Personalised Two-Tone A-Frame Cap", 
     desc: "High-impact two-tone contrast styling. A-frame construction for a bold, stand-out brand presence.",
     fullDesc: "Contrast visor and panels for maximum visual appeal. The A-frame crown provides a unique profile that's highly popular in the Australian and US streetwear markets. 100% customizable from colors to stitching thread.",
-    price: "$4.50 - $6.50",
+    price: "$4.70 - $7.90",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["personalised-two-tone-a-frame-cap"],
     img: "/images/products/personalised-two-tone-a-frame-cap.webp",
     category: "Baseball Caps",
     specs: {
@@ -237,6 +347,7 @@ export const HATS: Product[] = [
     fullDesc: "This cap features reinforced ventilation eyelets and a lightweight mesh-lined crown. Designed for heavy use in sports and outdoor events, it maintains a crisp, professional look while keeping the wearer cool.",
     price: "$4.60 - $6.80",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["breathable-custom-embroidered-6-panel"],
     img: "/images/products/breathable-custom-embroidered-6-panel.webp",
     category: "Baseball Caps",
     specs: {
@@ -252,7 +363,7 @@ export const HATS: Product[] = [
     name: "Custom Embroidery Knitted Beanie",
     desc: "Warm winter beanie knitted from 100% acrylic, finished with your embroidered or 3D puff logo. Unisex 56-58cm fit, 61 stock colours for bulk programs.",
     fullDesc: "A wholesale winter beanie built for logo programs. The acrylic rib knit holds its structure through repeated wear, and the front accepts flat embroidery, 3D puff or a woven patch. Unisex 56-58cm fit, 61 stock colours with custom yarn dyeing available on request. Samples dispatch from our Baoding production partners in 3-5 working days.",
-    price: "$1.90 - $3.20",
+    price: "$1.90 - $3.90",
     moq: 200,
     fobTiers: BASIC_BEANIE_FOB_TIERS,
     img: "/images/products/custom-embroidery-knitted-beanie.webp",
@@ -316,8 +427,9 @@ export const HATS: Product[] = [
     name: "Custom Foam Front 5 Panel Trucker Hat",
     desc: "Foam-front 5-panel trucker with a breathable mesh back and rope trim. Front, brim and side panels all accept your logo.",
     fullDesc: "A foam-front 5-panel trucker built for summer and outdoor programmes. The foam front holds its shape and takes 3D puff or flat embroidery, silk screen and heat-transfer printing without collapsing, while the mesh back keeps the cap light and breathable. Logo positions include the front panel, brim, side panels and back. Unisex 56-58cm head circumference. Custom design files are prepared in 3 days and a physical sample in 7 days.",
-    price: "$5.20 - $6.80",
+    price: "$4.50 - $6.80",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["custom-foam-front-trucker-hat"],
     img: "/images/products/custom-foam-front-trucker-hat.webp",
     images: [
       "/images/products/custom-foam-front-trucker-hat.webp",
@@ -354,8 +466,9 @@ export const HATS: Product[] = [
     name: "Vintage Flat Brim Snapback Cap",
     desc: "6-panel flat-brim snapback in polyester with an adjustable buckle closure. Heat-transfer print or embroidery across 14 stock colours.",
     fullDesc: "A 6-panel flat-brim snapback for streetwear, hip-hop and casual ranges. The polyester shell keeps the flat brim crisp, and the adjustable buckle closure fits a 56-60cm head. Heat-transfer printing suits full-colour graphics, while flat embroidery gives a raised logo; artwork can be placed on the front panel, brim, side panels and back. 14 stock colours are available for sampling and bulk. Custom design files are prepared in 3 days and a physical sample in 7 days.",
-    price: "$4.50 - $6.20",
+    price: "$4.80 - $7.20",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["vintage-flat-brim-snapback-cap"],
     img: "/images/products/vintage-flat-brim-snapback-cap.webp",
     images: [
       "/images/products/vintage-flat-brim-snapback-cap.webp",
@@ -395,6 +508,7 @@ export const HATS: Product[] = [
     fullDesc: "A nylon bucket hat designed for hiking, travel and outdoor programmes. The large brim shades the face and neck, and the nylon shell is waterproof and sun-protective. Head circumference options cover 56-58cm and 58-60cm plus an adjustable fit. Brand graphics can be applied by heat-transfer, digital or silk screen printing, with embroidery available on request. 7 stock colours are available for sampling and bulk. Custom design files are prepared in 3 days and a physical sample in 7 days.",
     price: "$4.50 - $6.80",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["nylon-large-brim-bucket-hat"],
     img: "/images/products/nylon-large-brim-bucket-hat.webp",
     images: [
       "/images/products/nylon-large-brim-bucket-hat.webp",
@@ -433,8 +547,9 @@ export const HATS: Product[] = [
     name: "Two-Tone Structured 5 Panel Streetwear Cap",
     desc: "Structured high-profile 5-panel in 100% cotton, with two-tone panelling and a 3D embroidered logo.",
     fullDesc: "A structured high-profile 5-panel in 100% cotton, built for streetwear drops that need a raised crown and a bold front graphic. The two-tone panelling separates the crown from the visor, and the seamless front panel takes 3D embroidery, silk screen or heat-transfer artwork without distortion. Adjustable buckle closure, 56-58cm head circumference. Logo positions include the front panel, brim, side panels and back.",
-    price: "$4.50 - $6.50",
+    price: "$4.80 - $7.20",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["two-tone-structured-5-panel-streetwear-cap"],
     img: "/images/products/two-tone-structured-5-panel-streetwear-cap.webp",
     images: [
       "/images/products/two-tone-structured-5-panel-streetwear-cap.webp",
@@ -511,8 +626,9 @@ export const HATS: Product[] = [
     name: "Heavyweight Cotton A-Frame 5 Panel Cap",
     desc: "A-frame 5-panel in heavyweight 100% cotton, with a clean front panel for custom 3D logo work.",
     fullDesc: "A heavyweight 100% cotton A-frame 5-panel with a clean, uninterrupted front panel. A-frame construction gives a distinctive crown profile that stays crisp because the fabric weight holds it, and the front takes 3D embroidery, heat-transfer or silk screen artwork. Adjustable buckle closure, 56-58cm head circumference, unisex.",
-    price: "$4.60 - $6.60",
+    price: "$4.80 - $7.90",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["heavyweight-cotton-a-frame-5-panel-cap"],
     img: "/images/products/heavyweight-cotton-a-frame-5-panel-cap.webp",
     images: [
       "/images/products/heavyweight-cotton-a-frame-5-panel-cap.webp",
@@ -551,6 +667,7 @@ export const HATS: Product[] = [
     fullDesc: "A structured high-profile 5-panel in 100% cotton, made for streetwear and skate programmes. The stiffened front holds a tall crown, and both the front panel and brim take 3D embroidery, so a raised logo can run across the visor as well. Adjustable closure with a one-size-fits-most fit for adults. Silk screen and heat-transfer decoration are also available.",
     price: "$4.60 - $6.60",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["streetwear-high-profile-5-panel-cap"],
     img: "/images/products/streetwear-high-profile-5-panel-cap.webp",
     images: [
       "/images/products/streetwear-high-profile-5-panel-cap.webp",
@@ -587,8 +704,9 @@ export const HATS: Product[] = [
     name: "Nylon Waterproof Performance Golf Cap",
     desc: "Water-repellent nylon 5-panel with laser-cut ventilation and rope trim, built for outdoor sport.",
     fullDesc: "A performance 5-panel in water-repellent nylon, designed for golf and outdoor sport. Laser-cut holes across the panels add ventilation without letting the shell lose its water-repellent finish, and a rope trim runs along the front seam. The cap takes silk screen, heat-transfer and sublimation printing, with logo positions on the front panel, brim, sides and back. Adjustable fit, 56-58cm.",
-    price: "$5.50 - $7.80",
+    price: "$4.70 - $7.80",
     moq: 200,
+    fobTiers: CAP_TIERS_BY_ID["nylon-waterproof-performance-golf-cap"],
     img: "/images/products/nylon-waterproof-performance-golf-cap.webp",
     images: [
       "/images/products/nylon-waterproof-performance-golf-cap.webp",
@@ -626,7 +744,7 @@ export const HATS: Product[] = [
     name: "Pompom Fur Ball Knitted Beanie",
     desc: "Thick cuffed acrylic beanie with a fur-ball pompom, knit for winter warmth and windproofing.",
     fullDesc: "A thick cuffed knitted beanie in 100% acrylic with a fur-ball pompom, built for winter and outdoor programmes. The dense rib knit holds warmth and the cuff keeps the fit snug; the front takes embroidery, printing or a woven patch. Available in kids and adult sizes with custom colours on request. Samples run 5-7 working days and bulk production 15-21 days after sample approval.",
-    price: "$3.20 - $3.90",
+    price: "$2.90 - $3.90",
     moq: 200,
     fobTiers: PREMIUM_BEANIE_FOB_TIERS,
     img: "/images/products/pompom-fur-ball-knitted-beanie.webp",
@@ -666,7 +784,7 @@ export const HATS: Product[] = [
     name: "Multi-Colour Satin Lined Winter Beanie",
     desc: "Unisex winter beanie with a satin lining and multi-colour yarns for autumn and winter ranges.",
     fullDesc: "A unisex knitted winter beanie with a satin lining that sits against the forehead and reduces the itch and friction of plain acrylic. The rib knit keeps warmth through autumn and winter, and the multi-colour yarn palette gives each colourway a different look. The front accepts embroidery or a woven patch. Available in a range of multi-colour combinations to your palette.",
-    price: "$3.20 - $3.90",
+    price: "$2.90 - $3.90",
     moq: 200,
     fobTiers: PREMIUM_BEANIE_FOB_TIERS,
     img: "/images/products/multi-colour-satin-lined-winter-beanie.webp",

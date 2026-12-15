@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Check, Minus, Facebook, Linkedin } from "lucide-react";
+import { ArrowRight, Check, Minus, Facebook, Linkedin, MessageCircle } from "lucide-react";
 import { Breadcrumb } from "./Breadcrumb";
 import { useLang } from "../lib/i18n";
 import { COMPARISON_LINKS } from "../lib/comparison-links";
@@ -9,6 +9,7 @@ import { NavCompareMenu } from "./NavCompareMenu";
 import { NavProductsMenu } from "./NavProductsMenu";
 import { MobileStickyBar } from "./MobileStickyBar";
 import { trackWhatsAppClick } from "../lib/tracking";
+import { PLACEHOLDER_PRICES, priceConfigLabel } from "../lib/pricing";
 
 /**
  * Shared shell for X-vs-Y comparison pages.
@@ -27,9 +28,34 @@ import { trackWhatsAppClick } from "../lib/tracking";
 export { COMPARISON_LINKS };
 
 /** 40–60 word direct-answer block. Rendered high on the page on purpose. */
-export function QuickAnswer({ label, children }: { label: string; children: React.ReactNode }) {
+export function QuickAnswer({
+  label,
+  children,
+  crumb = "",
+}: {
+  label: string;
+  children: React.ReactNode;
+  crumb?: string;
+}) {
+  const lang = useLang();
+
+  const handleWhatsApp = () => {
+    trackWhatsAppClick({
+      button: "compare_direct_answer",
+      label: `Comparison: ${crumb}`,
+    });
+    const prefill =
+      lang === "es"
+        ? `¡Hola BD Hats! Estoy comparando ${crumb}. Cantidad: [ ], destino: [ ], bordado: [ ]. ¿Me ayudan a elegir y envían una cotización en 2h?`
+        : `Hi BD Hats, I'm comparing ${crumb}. Qty: [ ], destination: [ ], embroidery: [ ]. Could you help me choose and send a 2h quote?`;
+    window.open(
+      `https://wa.me/8615933930830?text=${encodeURIComponent(prefill)}`,
+      "_blank"
+    );
+  };
+
   return (
-    <div className="max-w-3xl mx-auto -mt-10 relative z-10 px-4">
+    <section id="tldr" data-direct-answer="true" className="scroll-mt-32 max-w-3xl mx-auto -mt-10 relative z-10 px-4">
       <div className="bg-white border-l-4 border-yellow-400 rounded-r-xl shadow-lg p-6 md:p-8">
         <span className="text-[10px] font-black uppercase tracking-widest text-gray-400">
           {label}
@@ -37,8 +63,20 @@ export function QuickAnswer({ label, children }: { label: string; children: Reac
         <p className="mt-2 text-lg md:text-xl text-gray-900 leading-relaxed font-medium">
           {children}
         </p>
+        {/* W1: price, reference configuration and a real CTA inside first screen. */}
+        <p className="mt-4 text-xs font-bold leading-relaxed text-slate-500">
+          {lang === "es" ? "Desde" : "From"} {PLACEHOLDER_PRICES.fobFrom}/pc · {priceConfigLabel(lang)} · MOQ 200 · {lang === "es" ? "cotización en 2 h" : "2h quote"}
+        </p>
+        <button
+          type="button"
+          onClick={handleWhatsApp}
+          className="mt-5 inline-flex items-center gap-2 rounded-full bg-emerald-600 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-emerald-700"
+        >
+          <MessageCircle size={16} />
+          {lang === "es" ? "Elegir con ayuda · WhatsApp" : "Help me choose · WhatsApp"}
+        </button>
       </div>
-    </div>
+    </section>
   );
 }
 
@@ -213,7 +251,7 @@ export function ComparisonShell({
         </div>
       </section>
 
-      <QuickAnswer label={quickAnswerLabel}>{quickAnswer}</QuickAnswer>
+      <QuickAnswer label={quickAnswerLabel} crumb={crumb}>{quickAnswer}</QuickAnswer>
 
       {children}
 

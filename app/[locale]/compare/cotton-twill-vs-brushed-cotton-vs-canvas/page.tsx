@@ -81,7 +81,7 @@ const CONTENT = {
         {
           label: "Price position",
           values: [
-            "Sits inside the $3.50 – $7.00 FOB band; the baseline fabric for most custom programs",
+            "Sits inside the $4.50–$7.90 FOB band; the baseline fabric for most custom programs",
             "Usually quoted above a plain twill, because brushing and wash treatments add process steps",
             "Usually quoted above a plain twill of the same construction, because heavier fabric uses more material per cap",
           ],
@@ -119,7 +119,7 @@ const CONTENT = {
           ],
         },
       ],
-      note: "MOQ, sample lead time and price band are identical across all three fabrics under Baoding Junyang factory terms as of 2026. Where a fabric sits inside the $3.50 – $7.00 FOB band depends on fabric weight, the brushing or wash treatment and the decoration, so we quote per artwork rather than from a fixed table.",
+      note: "MOQ, sample lead time and price band are identical across all three fabrics under Baoding Junyang factory terms as of 2026. Where a fabric sits inside the $4.50–$7.90 FOB band depends on fabric weight, the brushing or wash treatment and the decoration, so we quote per artwork rather than from a fixed table.",
     },
     vintage: {
       title: "Is brushed cotton or canvas better for a vintage, washed look?",
@@ -301,7 +301,7 @@ const CONTENT = {
         {
           label: "Posición de precio",
           values: [
-            "Dentro de la banda de $3.50 – $7.00 FOB; es la tela base de la mayoría de los programas personalizados",
+            "Dentro de la banda de $4.50–$7.90 FOB; es la tela base de la mayoría de los programas personalizados",
             "Suele cotizarse por encima de una sarga lisa, porque el cepillado y los lavados añaden pasos de proceso",
             "Suele cotizarse por encima de una sarga lisa de la misma construcción, porque una tela más pesada usa más material por gorra",
           ],
@@ -339,7 +339,7 @@ const CONTENT = {
           ],
         },
       ],
-      note: "El MOQ, el plazo de muestra y la banda de precio son idénticos en las tres telas según las condiciones de fábrica de Baoding Junyang en 2026. El punto dentro de la banda de $3.50 – $7.00 FOB depende del peso de la tela, del tratamiento de cepillado o lavado y de la decoración, así que cotizamos por diseño y no con una tabla fija.",
+      note: "El MOQ, el plazo de muestra y la banda de precio son idénticos en las tres telas según las condiciones de fábrica de Baoding Junyang en 2026. El punto dentro de la banda de $4.50–$7.90 FOB depende del peso de la tela, del tratamiento de cepillado o lavado y de la decoración, así que cotizamos por diseño y no con una tabla fija.",
     },
     vintage: {
       title: "¿Qué va mejor para un look vintage lavado, el algodón cepillado o el canvas?",

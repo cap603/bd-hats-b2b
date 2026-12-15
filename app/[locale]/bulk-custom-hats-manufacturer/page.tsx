@@ -56,12 +56,12 @@ const CONTENT = {
       "Not sure which tier you land in? Send your target quantity and style mix — we will quote the exact tier and show what the next break would save you.",
     pricingTitle: "Pricing, MOQ & Lead Time",
     pricing: [
-      { value: "$3.50 – $7.00", label: "Per unit, FOB" },
+      { value: "$4.50–$7.90", label: "Per unit, FOB" },
       { value: "500 – 10,000+", label: "Volume discount tiers" },
       { value: "15-20 Days", label: "Bulk production" },
     ],
     pricingNote:
-      "The $3.50–$7.00 range covers standard configurations. Very large uniform orders on stock colours and simple decoration can be quoted below the published range — ask for a specific volume quotation rather than relying on the list price.",
+      "The $4.50–$7.90 range covers standard configurations. Very large uniform orders on stock colours and simple decoration can be quoted below the published range — ask for a specific volume quotation rather than relying on the list price.",
     productsTitle: "Styles Suited to Large Orders",
     productsNote: "Proven, repeatable construction",
     products: [
@@ -137,12 +137,12 @@ const CONTENT = {
       "¿No sabes en qué tramo te ubicas? Envíanos la cantidad objetivo y la mezcla de estilos: cotizaremos el tramo exacto y te mostraremos cuánto ahorrarías al alcanzar el siguiente.",
     pricingTitle: "Precio, MOQ y Plazo de Entrega",
     pricing: [
-      { value: "$3.50 – $7.00", label: "Por unidad, FOB" },
+      { value: "$4.50–$7.90", label: "Por unidad, FOB" },
       { value: "500 – 10.000+", label: "Tramos de descuento" },
       { value: "15-20 días", label: "Producción en masa" },
     ],
     pricingNote:
-      "El rango de $3.50 a $7.00 cubre configuraciones estándar. Los pedidos muy grandes de uniformes con colores de stock y decoración sencilla pueden cotizarse por debajo del rango publicado: solicita una cotización específica por volumen en lugar de guiarte por el precio de lista.",
+      "El rango de $4.50 a $7.90 cubre configuraciones estándar. Los pedidos muy grandes de uniformes con colores de stock y decoración sencilla pueden cotizarse por debajo del rango publicado: solicita una cotización específica por volumen en lugar de guiarte por el precio de lista.",
     productsTitle: "Estilos recomendados para pedidos grandes",
     productsNote: "Construcción probada y repetible",
     products: [

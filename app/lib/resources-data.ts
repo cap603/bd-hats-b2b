@@ -136,7 +136,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       tableTitle: "Vetted Sourcing Partner vs Opaque Trading Agent",
       tableHead: ["Audit Dimension", "Vetted Sourcing Partner (Baoding Junyang)", "Opaque Trading Agent"],
       tableRows: [
-        ["Pricing Structure", "Direct supply FOB rates ($3.50 – $7.00/pc)", "30% – 50% commission markup baked into unit price"],
+        ["Pricing Structure", "Direct supply FOB rates ($4.50–$7.90/pc)", "30% – 50% commission markup baked into unit price"],
         ["Machine & Floor Transparency", "Partner factory floors open to live video audits and on-site visits", "Cannot display live floor operations; relies on stock photos"],
         ["Sample Lead Time", "7 business days via dedicated partner sampling lines", "15–25 business days due to unmanaged third-party subcontracting"],
         ["Technical Resolution", "Direct access to our dedicated spec engineers and digitizers", "Account managers relay messages with technical friction"],
@@ -197,9 +197,9 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       subtitle:
         "Understanding factory minimum order quantities, fabric mill dyeing minimums, and how emerging streetwear brands can start with 1–5 samples before scaling to bulk production.",
       metaDesc:
-        "Demystifying custom hat MOQs: why 200 pcs is the factory threshold in China, how to run 1–5 prototype samples, and volume discount economics from $3.50 FOB.",
+        "Demystifying custom hat MOQs: why 200 pcs is the factory threshold in China, how to run 1–5 prototype samples, and volume discount economics from $4.50 FOB.",
       serpDesc:
-        "Custom hat MOQs explained: why 200 pcs is the China factory threshold, how to run 1–5 prototype samples, and volume discount economics from $3.50 FOB.",
+        "Custom hat MOQs explained: why 200 pcs is the China factory threshold, how to run 1–5 prototype samples, and volume discount economics from $4.50 FOB.",
       takeawaysTitle: "MOQ Economics at a Glance",
       takeaways: [
         "A 200-piece MOQ balances computer embroidery setup, fabric roll yields, and assembly line balancing.",
@@ -214,7 +214,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         ["1 – 5 pcs (Prototype Sample)", "Dedicated Sample Fee", "Covers custom digitizing & hand cutting", "Physical fit sign-off, lookbook photography, retail pitching"],
         ["200 pcs (Production Baseline)", "$4.50 – $6.50 / pc", "Baseline machine setup & tooling amortized", "Boutique streetwear drops, corporate events, initial retail rollout"],
         ["500 pcs (Volume Tier 1)", "$3.80 – $5.50 / pc", "Setup overhead fully absorbed", "Core replenishment programs, athletic brand seasonal collections"],
-        ["1,000 pcs (Volume Tier 2)", "$3.50 – $4.80 / pc", "Bulk textile roll pricing from dyeing mills", "Established retail apparel labels, nationwide distributor accounts"],
+        ["1,000 pcs (Volume Tier 2)", "$4.50–$5.20 / pc", "Bulk textile roll pricing from dyeing mills", "Established retail apparel labels, nationwide distributor accounts"],
         ["5,000+ pcs (Container Scale)", "$3.20 – $4.20 / pc", "Dedicated assembly line allocation", "FCL ocean container distribution, global uniform programs"]
       ],
       sections: [
@@ -1329,7 +1329,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       tableTitle: "Socio de Sourcing Seleccionado vs Intermediario Opaco",
       tableHead: ["Dimensión de Auditoría", "Socio de Sourcing Seleccionado (Baoding Junyang)", "Agente Comercial Opaco"],
       tableRows: [
-        ["Estructura de Precios", "Precios FOB de suministro directo ($3.50 – $7.00/ud)", "Comisión del 30% al 50% integrada en el precio unitario"],
+        ["Estructura de Precios", "Precios FOB de suministro directo ($4.50–$7.90/ud)", "Comisión del 30% al 50% integrada en el precio unitario"],
         ["Transparencia de Planta", "Fábricas colaboradoras abiertas a videollamada y visita in situ", "No puede mostrar taller en vivo; fotos genéricas"],
         ["Plazo de Muestras", "7 días laborables en líneas asociadas dedicadas", "15–25 días laborables por subcontratación opaca"],
         ["Soporte Técnico", "Contacto directo con ingenieros de patronaje y digitalizado", "Comerciales que trasladan mensajes con fricción técnica"],
@@ -1390,9 +1390,9 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       subtitle:
         "Comprenda los pedidos mínimos de fábrica, los tintes textiles y cómo las marcas pueden comenzar con muestras de 1 a 5 piezas antes de pasar a volumen.",
       metaDesc:
-        "Guía de MOQ en gorras personalizadas: por qué 200 unidades es el umbral de fábrica en China, muestras de 1 a 5 unidades y economía de escala desde $3.50 FOB.",
+        "Guía de MOQ en gorras personalizadas: por qué 200 unidades es el umbral de fábrica en China, muestras de 1 a 5 unidades y economía de escala desde $4.50 FOB.",
       serpDesc:
-        "Guía de MOQ en gorras: por qué 200 unidades es el umbral de fábrica en China, muestras de 1 a 5 unidades y economía de escala desde $3.50 FOB.",
+        "Guía de MOQ en gorras: por qué 200 unidades es el umbral de fábrica en China, muestras de 1 a 5 unidades y economía de escala desde $4.50 FOB.",
       takeawaysTitle: "El MOQ en Síntesis",
       takeaways: [
         "Un MOQ de 200 piezas equilibra la preparación de máquinas de bordado, el rendimiento de tela y el ensamblaje en cadena.",
@@ -1407,7 +1407,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
         ["1 – 5 uds (Muestra Prototipo)", "Tarifa de Prototipado", "Cubre digitalizado y corte manual", "Validación física, sesiones de fotos y preventa"],
         ["200 uds (Línea Base Producción)", "$4.50 – $6.50 / ud", "Costes de puesta a punto amortizados", "Lanzamientos de marcas streetwear y uniformes corporativos"],
         ["500 uds (Escalón 1)", "$3.80 – $5.50 / ud", "Costes de puesta a punto totalmente absorbidos", "Colecciones principales y reposiciones de temporada"],
-        ["1.000 uds (Escalón 2)", "$3.50 – $4.80 / ud", "Precios de tintorería por rollos de tela completos", "Marcas consolidadas y distribuidores mayoristas"],
+        ["1.000 uds (Escalón 2)", "$4.50–$5.20 / ud", "Precios de tintorería por rollos de tela completos", "Marcas consolidadas y distribuidores mayoristas"],
         ["5.000+ uds (Escala Contenedor)", "$3.20 – $4.20 / ud", "Asignación de línea de confección dedicada", "Carga completa de contenedor FCL y grandes cuentas"]
       ],
       sections: [

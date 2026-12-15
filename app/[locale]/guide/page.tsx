@@ -54,7 +54,7 @@ const SECTIONS_DATA = {
       id: "moq-pricing",
       title: "4. Understanding Wholesale MOQs & Tiered FOB Economics",
       content:
-        "Factory Minimum Order Quantities (MOQs) exist to balance computer embroidery machine setup times, fabric mill dyeing minimums, and manual assembly line balancing. Our standard production MOQ is 200 pieces per style and colorway. This allows automated embroidery lines to run cost-effectively while offering emerging brands direct access to factory-floor FOB rates ($3.50 – $7.00/pc).",
+        "Factory Minimum Order Quantities (MOQs) exist to balance computer embroidery machine setup times, fabric mill dyeing minimums, and manual assembly line balancing. Our standard production MOQ is 200 pieces per style and colorway. This allows automated embroidery lines to run cost-effectively while offering emerging brands direct access to factory-floor FOB rates ($4.50–$7.90/pc).",
       tips: [
         "Why 200 pcs: sets up multi-head computerized embroidery machines efficiently without excessive setup waste",
         "Trial Orders: prototype and promotional micro-runs of 1–5 pieces available via dedicated sample room lines",
@@ -123,7 +123,7 @@ const SECTIONS_DATA = {
       id: "moq-pricing",
       title: "4. Comprensión de MOQs al por Mayor y Precios Escalonados FOB",
       content:
-        "Los pedidos mínimos de fábrica (MOQ) existen para amortizar la preparación de máquinas de bordado, los tintes de tejido y el equilibrado de líneas de confección. Nuestro MOQ estándar es de 200 piezas por estilo y combinación de color. Esto permite operar con eficiencia industrial y ofrecer precios directos de fábrica ($3.50 – $7.00 FOB).",
+        "Los pedidos mínimos de fábrica (MOQ) existen para amortizar la preparación de máquinas de bordado, los tintes de tejido y el equilibrado de líneas de confección. Nuestro MOQ estándar es de 200 piezas por estilo y combinación de color. Esto permite operar con eficiencia industrial y ofrecer precios directos de fábrica ($4.50–$7.90 FOB).",
       tips: [
         "Por qué 200 piezas: permite programar líneas de bordado multicabezal eficientemente sin mermas desproporcionadas",
         "Series de Prueba: prototipos y pedidos de prueba de 1 a 5 piezas disponibles a través de nuestra sala de muestras",
@@ -206,7 +206,7 @@ export default function GuidePage() {
         "name": "What is the typical FOB price range for custom baseball caps and truckers?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Direct wholesale FOB prices generally range from $3.50 to $7.00 per unit, depending on fabric (heavy cotton twill, organic canvas, nylon ripstop, or vintage corduroy), panel construction, and embroidery complexity (flat vs 3D puff embroidery)."
+          "text": "Direct wholesale FOB prices generally range from $4.50 to $7.90 per unit, depending on fabric (heavy cotton twill, organic canvas, nylon ripstop, or vintage corduroy), panel construction, and embroidery complexity (flat vs 3D puff embroidery)."
         }
       },
       {
@@ -243,7 +243,7 @@ export default function GuidePage() {
     },
     {
       q: "What is the typical FOB price range for custom baseball caps and truckers?",
-      a: "Direct factory FOB prices generally range from $3.50 to $7.00 per unit, depending on fabric (heavy cotton twill, organic canvas, nylon ripstop, or vintage corduroy), panel construction, and embroidery complexity (flat vs 3D puff embroidery)."
+      a: "Direct factory FOB prices generally range from $4.50 to $7.90 per unit, depending on fabric (heavy cotton twill, organic canvas, nylon ripstop, or vintage corduroy), panel construction, and embroidery complexity (flat vs 3D puff embroidery)."
     },
     {
       q: "What closure options are available for custom wholesale caps?",

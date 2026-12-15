@@ -78,7 +78,7 @@ const CONTENT = {
       { n: "04", t: "Retail-ready shipment", d: "Barcodes applied, cartons labelled per size and color, packing list issued. Air express 5-8 days or sea freight 25-35 days." },
     ],
     stats: [
-      { value: "$3.50 – $7.00", label: "Per unit, FOB" },
+      { value: "$4.50–$7.90", label: "Per unit, FOB" },
       { value: "200 Pcs", label: "Per style / color" },
       { value: "No Tooling Fee", label: "On labels & tags" },
     ],
@@ -197,7 +197,7 @@ const CONTENT = {
       { n: "04", t: "Embarque listo para retail", d: "Códigos de barras aplicados, cartones etiquetados por talla y color, lista de empaque emitida. Envío aéreo exprés 5-8 días o marítimo 25-35 días." },
     ],
     stats: [
-      { value: "$3.50 – $7.00", label: "Por unidad, FOB" },
+      { value: "$4.50–$7.90", label: "Por unidad, FOB" },
       { value: "200 Pcs", label: "Por estilo / color" },
       { value: "Sin costo de herramienta", label: "En etiquetas y colgantes" },
     ],
