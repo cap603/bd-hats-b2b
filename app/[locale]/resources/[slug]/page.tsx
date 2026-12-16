@@ -72,9 +72,9 @@ export default function ResourceArticlePage({
             <Link href={`/${lang}/guide`} className="hover:text-black transition">Guide</Link>
             <NavCompareMenu />
             <Link href={`/${lang}/resources`} className="hover:text-black text-blue-600 transition">Resources</Link>
-            <Link href={`/${lang}/#inquiry`} className="hover:text-black transition">Inquiry</Link>
+            <Link href={`/${lang}#inquiry`} className="hover:text-black transition">Inquiry</Link>
           </nav>
-          <Link href={`/${lang}/#inquiry`} className="bg-green-500 hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-full text-xs md:text-sm transition">
+          <Link href={`/${lang}#inquiry`} className="bg-green-500 hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-full text-xs md:text-sm transition">
             Get Quote
           </Link>
         </div>
@@ -239,7 +239,7 @@ export default function ResourceArticlePage({
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link
-                href={`/${lang}/#inquiry`}
+                href={`/${lang}#inquiry`}
                 className="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-full text-sm transition"
               >
                 {lang === "es" ? "Solicitar Cotización FOB" : "Request FOB Quote"}

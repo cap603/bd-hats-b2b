@@ -222,12 +222,12 @@ export function ComparisonShell({
               Buyer&apos;s Guide
             </Link>
             <NavCompareMenu />
-            <Link href={`/${lang}/#inquiry`} className="hover:text-black transition">
+            <Link href={`/${lang}#inquiry`} className="hover:text-black transition">
               Inquiry
             </Link>
           </nav>
           <Link
-            href={`/${lang}/#inquiry`}
+            href={`/${lang}#inquiry`}
             className="bg-green-500 hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-full text-xs md:text-sm"
           >
             {ctaButton}
@@ -286,7 +286,7 @@ export function ComparisonShell({
           <h2 className="text-3xl md:text-4xl font-black tracking-tight mb-4">{ctaTitle}</h2>
           <p className="text-gray-300 text-lg mb-8">{ctaText}</p>
           <Link
-            href={`/${lang}/#inquiry`}
+            href={`/${lang}#inquiry`}
             className="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-10 rounded-full transition"
           >
             {ctaButton}

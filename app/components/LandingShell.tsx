@@ -154,11 +154,11 @@ export function LandingShell({
             <Link href={`/${lang}/about`} className="hover:text-black transition">About</Link>
             <Link href={`/${lang}/guide`} className="hover:text-black transition">Guide</Link>
             <NavCompareMenu />
-            <Link href={`/${lang}/#inquiry`} className="hover:text-black transition">Inquiry</Link>
+            <Link href={`/${lang}#inquiry`} className="hover:text-black transition">Inquiry</Link>
           </nav>
           <div className="flex items-center gap-2 sm:gap-3">
             <Link
-              href={`/${lang}/#inquiry`}
+              href={`/${lang}#inquiry`}
               className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 sm:py-2.5 px-3.5 sm:px-5 rounded-full text-xs md:text-sm shadow-xs"
             >
               Get Quote
@@ -442,7 +442,7 @@ export function LandingShell({
               {lang === "es" ? "Cotizar por WhatsApp (Rápido)" : "Chat on WhatsApp (Fast Quote)"}
             </a>
             <Link
-              href={`/${lang}/#inquiry`}
+              href={`/${lang}#inquiry`}
               className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-full text-lg transition border border-white/20"
             >
               <Mail size={22} />

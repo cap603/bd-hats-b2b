@@ -21,9 +21,27 @@ const LEGACY_PRODUCT_REDIRECTS: Record<string, string> = {
 // b2b.bdjunyang.com and www.bdjunyang.com → 301 to the apex domain (preserves path & query).
 const CANONICAL_HOST = "bdjunyang.com";
 
+// Only en/es are fully translated and indexable (matches app/lib/seo.ts +
+// sitemap + hreflang). Every other locale is retired: de/fr inner pages were
+// unindexed on 2026-11-24; ja/pt/it homepages still returned 200 with
+// localized UI but English body copy and 108 internal links each pointing at
+// inner URLs that 301 back to /en — a self-feeding redirect loop for crawlers.
+// 2026-12-16: all 5 non-active locales now 301 in ONE hop to the English copy.
+const ACTIVE_LOCALES = ["en", "es"] as const;
+const isActiveLocale = (locale: string) =>
+  (ACTIVE_LOCALES as readonly string[]).includes(locale);
+
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
-  const hostname = request.nextUrl.hostname;
+  // Prefer the Host header: nextUrl.hostname reflects the deployment URL on
+  // Vercel but the local listener in other environments.
+  const hostname = (
+    request.headers.get("host") ||
+    request.nextUrl.hostname ||
+    ""
+  )
+    .split(":")[0]
+    .toLowerCase();
 
   // Enforce canonical host (skip preview deployments like xxx.vercel.app)
   if (hostname !== CANONICAL_HOST && hostname.endsWith("bdjunyang.com")) {
@@ -56,11 +74,52 @@ export function middleware(request: NextRequest) {
     ? pathname.replace(`/${effectiveLocale}`, "") || "/"
     : pathname;
 
+  // Redirects always land on an ACTIVE locale, so retired URLs never chain
+  // through a second hop (e.g. /de/techpack → /en/guide, not → /de/guide → /en/guide).
+  const targetLocale = isActiveLocale(effectiveLocale)
+    ? effectiveLocale
+    : defaultLocale;
+
+  const redirect = (path: string, hash?: string) => {
+    const url = request.nextUrl.clone();
+    url.pathname = path;
+    if (hash) url.hash = hash;
+    return NextResponse.redirect(url, 301);
+  };
+
   // Shortcut alias /techpack -> guide hub (tech pack template page retired 2026-12-02)
   if (pathWithoutLocale === "/techpack") {
-    const url = request.nextUrl.clone();
-    url.pathname = `/${effectiveLocale}/guide`;
-    return NextResponse.redirect(url, 301);
+    return redirect(`/${targetLocale}/guide`);
+  }
+
+  // Tech pack template page retired (2026-12-02): 301 straight to the guide hub.
+  if (pathWithoutLocale === "/custom-hat-tech-pack-template") {
+    return redirect(`/${targetLocale}/guide`);
+  }
+
+  // Quote / contact entry points that previously returned 404 (GSC reported
+  // 4 not-found URLs; GA4 showed real visits to /en/quote). Send them to the
+  // inquiry form on the homepage instead of a dead end.
+  if (
+    pathWithoutLocale === "/quote" ||
+    pathWithoutLocale === "/quote/" ||
+    pathWithoutLocale === "/contact" ||
+    pathWithoutLocale === "/contact/"
+  ) {
+    return redirect(`/${targetLocale}`, "inquiry");
+  }
+
+  // /resources/<slug> retired 2026-12-08 (duplicate of /blog/<slug>).
+  // /resources hub retired 2026-12-16: it listed the same 14 articles as /blog
+  // and every card still linked to the 301'd /resources/<slug> URLs.
+  // /blog is the single article archive — hub and articles both land there in
+  // one hop.
+  const resourceArticle = pathWithoutLocale.match(/^\/resources\/([^/]+)\/?$/);
+  if (resourceArticle) {
+    return redirect(`/${targetLocale}/blog/${resourceArticle[1]}`);
+  }
+  if (pathWithoutLocale === "/resources" || pathWithoutLocale === "/resources/") {
+    return redirect(`/${targetLocale}/blog`);
   }
 
   // Legacy product URL redirect (301)
@@ -69,77 +128,23 @@ export function middleware(request: NextRequest) {
     const legacyId = legacyMatch[1];
     const newSlug = LEGACY_PRODUCT_REDIRECTS[legacyId];
     if (newSlug) {
-      const url = request.nextUrl.clone();
-      url.pathname = `/${effectiveLocale}/product/${newSlug}`;
-      return NextResponse.redirect(url, 301);
+      return redirect(`/${targetLocale}/product/${newSlug}`);
     }
     // Removed products (e.g. slides) → catalog
     if (/^\d+$/.test(legacyId)) {
-      const url = request.nextUrl.clone();
-      url.pathname = `/${effectiveLocale}`;
-      url.hash = "catalog";
-      return NextResponse.redirect(url, 301);
+      return redirect(`/${targetLocale}`, "catalog");
     }
   }
 
-  // Tech pack template page retired (2026-12-02): 301 straight to the guide hub.
-  // Runs before locale consolidation so de/fr/ja/pt/it copies land on /en/guide in
-  // one hop rather than chaining through the retired /en URL.
-  if (pathWithoutLocale === "/custom-hat-tech-pack-template") {
-    const retiredLocale = ["de", "fr", "ja", "pt", "it"].includes(effectiveLocale);
-    const url = request.nextUrl.clone();
-    url.pathname = `/${retiredLocale ? "en" : effectiveLocale}/guide`;
-    return NextResponse.redirect(url, 301);
-  }
-
-
-  // Duplicate article URLs retired (2026-12-08): the same 11 articles were built
-  // at BOTH /blog/<slug> and /resources/<slug>, each returning 200 with a
-  // self-referencing canonical pointing at itself (conflicting canonicals, no
-  // cross-canonicalisation). Evidence: live GET probe on 2026-12-08 —
-  // /en/blog/vet-hat-manufacturer-checklist and /en/resources/vet-hat-manufacturer-checklist
-  // both 200 with byte-identical title/description, plus 10 such pairs were being
-  // submitted together inside sitemap-en.xml / sitemap-es.xml. GSC already shows
-  // the split: /en/blog/vet-hat-manufacturer-checklist pos 6 vs /en/resources/... pos 16.
-  // /blog wins (31 impressions vs 10, better average positions). The /resources hub
-  // itself is untouched — only its article children redirect.
-  // Declared before locale consolidation so de/fr/ja/pt/it copies redirect in a
-  // single hop instead of chaining through /en/resources (same pattern as the
-  // tech-pack rule above).
-  const resourceArticle = pathWithoutLocale.match(/^\/resources\/([^/]+)\/?$/);
-  if (resourceArticle) {
-    const retiredLocale = ["de", "fr", "ja", "pt", "it"].includes(effectiveLocale);
-    const url = request.nextUrl.clone();
-    url.pathname = `/${retiredLocale ? "en" : effectiveLocale}/blog/${resourceArticle[1]}`;
-    return NextResponse.redirect(url, 301);
-  }
-
   if (!hasLocale) {
-    // Redirect to default locale (301 Permanent Redirect for SEO equity)
-    const url = request.nextUrl.clone();
-    url.pathname = `/${defaultLocale}${pathname === "/" ? "" : pathname}`;
-    return NextResponse.redirect(url, 301);
+    // Redirect to default locale (301 Permanent Redirect)
+    return redirect(`/${defaultLocale}${pathname === "/" ? "" : pathname}`);
   }
 
-  // Locale consolidation (2026-11-24), replacing the 11-20 noindex-header
-  // approach. Evidence: GSC 11-24 shows 23 canonical conflicts (22 of them
-  // de/fr/ja/pt/it copies) and 249 "discovered - not indexed" URLs whose first
-  // 42 sample entries are all /de/*. The noindex header left those URLs
-  // returning 200 with a self-canonical, so Google kept crawling them and
-  // reporting duplicates instead of dropping them.
-  //
-  // 301 to the English equivalent consolidates the signal, removes the
-  // duplicate URL from the crawl queue, and matches the site's en/es-only
-  // hreflang + sitemap policy. ja/pt/it homepages stay live (already indexed,
-  // localized UI) — only their inner pages redirect.
-  const frozenHomeLocale =
-    effectiveLocale === "ja" || effectiveLocale === "pt" ||
-    effectiveLocale === "it";
-  const retiredLocale = effectiveLocale === "de" || effectiveLocale === "fr";
-  if (retiredLocale || (frozenHomeLocale && pathWithoutLocale !== "/")) {
-    const url = request.nextUrl.clone();
-    url.pathname = `/en${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`;
-    return NextResponse.redirect(url, 301);
+  // Retired locales: de/fr (2026-11-24) + ja/pt/it (2026-12-16) → 301 to the
+  // English equivalent in a single hop.
+  if (!isActiveLocale(effectiveLocale)) {
+    return redirect(`/en${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`);
   }
 
   return NextResponse.next();

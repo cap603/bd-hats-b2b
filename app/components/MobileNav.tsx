@@ -161,7 +161,7 @@ export function MobileNav() {
                 </Link>
               ))}
               <Link
-                href={`/${lang}/#catalog`}
+                href={`/${lang}#catalog`}
                 onClick={() => setIsOpen(false)}
                 className="flex items-center justify-center p-2.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-900 font-black text-xs transition mt-1"
               >

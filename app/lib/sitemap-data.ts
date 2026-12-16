@@ -8,7 +8,10 @@ import { HATS } from "./products";
 // manifest is never emitted. Route handlers below build the index and shards
 // directly, so the entry point Google reads from robots.txt stays healthy.
 //
-// Scope: en/es full site + ja/pt/it homepages (2026-11-20 decision).
+// Scope (2026-12-16): en/es full site only. Every other locale (de/fr/pt/it/ja)
+// 301s to /en in middleware, and /resources (hub + articles) 301s to /blog, so
+// none of them may appear here — a sitemap must only list 200, self-canonical
+// URLs.
 //
 // lastmod discipline: each URL carries its last *real* content update
 // (CONTENT_UPDATED). Unlisted pages fall back to the 2026-11-20 baseline
@@ -17,21 +20,70 @@ import { HATS } from "./products";
 export const SITE = "https://bdjunyang.com";
 export const BASELINE = "2026-11-20";
 
+// Single date stamp for the latest site-wide content release (pricing tiers +
+// DirectAnswer blocks) and for the sitemap index <lastmod>.
+export const LATEST = "2026-12-15";
+
 export const CONTENT_UPDATED: Record<string, string> = {
-  "/en/compare/cotton-twill-vs-brushed-cotton-vs-canvas": "2026-11-23",
-  "/es/compare/cotton-twill-vs-brushed-cotton-vs-canvas": "2026-11-23",
-  "/en/guide": "2026-11-23",
-  "/es/guide": "2026-11-23",
-  "/en/pricing": "2026-11-23",
-  "/es/pricing": "2026-11-23",
-  "/en/top-hat-manufacturers-in-china": "2026-11-25",
-  "/es/top-hat-manufacturers-in-china": "2026-11-25",
-  "/en/compare/flat-embroidery-vs-3d-puff": "2026-11-25",
-  "/es/compare/flat-embroidery-vs-3d-puff": "2026-11-25",
+  // --- 2026-12-04 SEO P0 fix batch: meta description lengths, about title ---
+  // --- 2026-12-15 pricing tiers + DirectAnswer rollout (eb90177, 73fc0c4) ---
+  // Landing pages
+  "/en/custom-trucker-hats": LATEST,
+  "/es/custom-trucker-hats": LATEST,
+  "/en/oem-hat-manufacturer": LATEST,
+  "/es/oem-hat-manufacturer": LATEST,
+  "/en/custom-beanies-manufacturer": LATEST,
+  "/es/custom-beanies-manufacturer": LATEST,
+  "/en/custom-bucket-hats-manufacturer": LATEST,
+  "/es/custom-bucket-hats-manufacturer": LATEST,
+  "/en/custom-corduroy-caps-manufacturer": LATEST,
+  "/es/custom-corduroy-caps-manufacturer": LATEST,
+  "/en/custom-dad-hats-manufacturer": LATEST,
+  "/es/custom-dad-hats-manufacturer": LATEST,
+  "/en/custom-5-panel-caps-manufacturer": LATEST,
+  "/es/custom-5-panel-caps-manufacturer": LATEST,
+  "/en/custom-golf-performance-hats": LATEST,
+  "/es/custom-golf-performance-hats": LATEST,
+  "/en/corporate-custom-hats-supplier": LATEST,
+  "/es/corporate-custom-hats-supplier": LATEST,
+  "/en/bulk-custom-hats-manufacturer": LATEST,
+  "/es/bulk-custom-hats-manufacturer": LATEST,
+  "/en/wholesale-blank-caps-supplier": LATEST,
+  "/es/wholesale-blank-caps-supplier": LATEST,
+  "/en/private-label-hat-manufacturer": LATEST,
+  "/es/private-label-hat-manufacturer": LATEST,
+  "/en/wholesale-snapbacks": LATEST,
+  "/es/wholesale-snapbacks": LATEST,
+  // Pricing + cost index
+  "/en/pricing": LATEST,
+  "/es/pricing": LATEST,
+  "/en/custom-hat-cost-index-2026": LATEST,
+  "/es/custom-hat-cost-index-2026": LATEST,
+  // Comparison pages (titles/descriptions rewritten to question-led SERP copy)
+  "/en/compare/5-panel-vs-6-panel-caps": LATEST,
+  "/es/compare/5-panel-vs-6-panel-caps": LATEST,
+  "/en/compare/flat-embroidery-vs-3d-puff": LATEST,
+  "/es/compare/flat-embroidery-vs-3d-puff": LATEST,
+  "/en/compare/cotton-twill-vs-brushed-cotton-vs-canvas": LATEST,
+  "/es/compare/cotton-twill-vs-brushed-cotton-vs-canvas": LATEST,
+  "/en/compare/snapback-vs-strapback-vs-buckle": LATEST,
+  "/es/compare/snapback-vs-strapback-vs-buckle": LATEST,
+  "/en/compare/china-vs-vietnam-vs-bangladesh-hat-sourcing": LATEST,
+  "/es/compare/china-vs-vietnam-vs-bangladesh-hat-sourcing": LATEST,
+  "/en/compare/merino-wool-vs-acrylic-beanies": LATEST,
+  "/es/compare/merino-wool-vs-acrylic-beanies": LATEST,
+  // Guides + about
+  "/en/guide": LATEST,
+  "/es/guide": LATEST,
   "/en/guide/custom-hat-logo-size-placement-guide": "2026-11-25",
   "/es/guide/custom-hat-logo-size-placement-guide": "2026-11-25",
   "/en/guide/importing-custom-hats-from-china": "2026-11-25",
   "/es/guide/importing-custom-hats-from-china": "2026-11-25",
+  "/en/top-hat-manufacturers-in-china": "2026-11-25",
+  "/es/top-hat-manufacturers-in-china": "2026-11-25",
+  "/en/about": "2026-12-04",
+  "/es/about": "2026-12-04",
+  // Blog posts — publish/update dates
   "/en/blog/puff-foam-vs-silicone-heat-transfer-trucker-hats": "2026-11-26",
   "/es/blog/puff-foam-vs-silicone-heat-transfer-trucker-hats": "2026-11-26",
   "/en/blog/hat-sample-approval-guide": "2026-11-26",
@@ -60,27 +112,6 @@ export const CONTENT_UPDATED: Record<string, string> = {
   "/es/blog/verify-bsci-sedex-audit-reports-china-supplier": "2026-12-11",
   "/en/blog/5-panel-a-frame-caps-seam-free-3d-puff-engineering": "2026-12-14",
   "/es/blog/5-panel-a-frame-caps-seam-free-3d-puff-engineering": "2026-12-14",
-  // 2026-12-04 SEO P0 fix batch: meta description lengths (<=155) + about title.
-  "/en/compare/snapback-vs-strapback-vs-buckle": "2026-12-04",
-  "/es/compare/snapback-vs-strapback-vs-buckle": "2026-12-04",
-  "/en/compare/5-panel-vs-6-panel-caps": "2026-12-04",
-  "/es/compare/5-panel-vs-6-panel-caps": "2026-12-04",
-  "/en/pricing": "2026-12-04",
-  "/es/pricing": "2026-12-04",
-  "/en/about": "2026-12-04",
-  "/es/about": "2026-12-04",
-  "/en/compare/cotton-twill-vs-brushed-cotton-vs-canvas": "2026-12-04",
-  "/es/compare/cotton-twill-vs-brushed-cotton-vs-canvas": "2026-12-04",
-  "/en/compare/china-vs-vietnam-vs-bangladesh-hat-sourcing": "2026-12-04",
-  "/es/compare/china-vs-vietnam-vs-bangladesh-hat-sourcing": "2026-12-04",
-  "/en/custom-bucket-hats-manufacturer": "2026-12-04",
-  "/es/custom-bucket-hats-manufacturer": "2026-12-04",
-  "/en/oem-hat-manufacturer": "2026-12-04",
-  "/es/oem-hat-manufacturer": "2026-12-04",
-  "/en/private-label-hat-manufacturer": "2026-12-04",
-  "/es/private-label-hat-manufacturer": "2026-12-04",
-  "/en/guide": "2026-12-04",
-  "/es/guide": "2026-12-04",
 };
 
 const CORE_PAGES: Array<{
@@ -130,7 +161,8 @@ const CORE_PAGES: Array<{
   { path: "/blog/structured-vs-unstructured-caps-buckram-embroidery", priority: 0.85, freq: "monthly" },
   { path: "/blog/verify-bsci-sedex-audit-reports-china-supplier", priority: 0.85, freq: "monthly" },
   { path: "/blog/5-panel-a-frame-caps-seam-free-3d-puff-engineering", priority: 0.85, freq: "monthly" },
-  { path: "/resources", priority: 0.9, freq: "weekly" },
+  // Linked from 25 pages per locale but previously missing from the sitemap.
+  { path: "/tools/carton-calculator", priority: 0.7, freq: "monthly" },
   { path: "/privacy", priority: 0.3, freq: "monthly" },
   { path: "/terms", priority: 0.3, freq: "monthly" },
 ];
@@ -145,7 +177,7 @@ export interface SitemapUrl {
 export function localeUrls(locale: "en" | "es"): SitemapUrl[] {
   const updated = (path: string) => CONTENT_UPDATED[`/${locale}${path}`] ?? BASELINE;
   const urls: SitemapUrl[] = [
-    { loc: `${SITE}/${locale}`, lastmod: BASELINE, changefreq: "weekly", priority: 1 },
+    { loc: `${SITE}/${locale}`, lastmod: LATEST, changefreq: "weekly", priority: 1 },
   ];
   for (const p of CORE_PAGES) {
     urls.push({
@@ -158,7 +190,9 @@ export function localeUrls(locale: "en" | "es"): SitemapUrl[] {
   for (const hat of HATS) {
     urls.push({
       loc: `${SITE}/${locale}/product/${hat.id}`,
-      lastmod: updated(`/product/${hat.id}`),
+      // All product pages got per-product FOB tiers + DirectAnswer block on
+      // 2026-12-15 (eb90177 / 73fc0c4).
+      lastmod: updated(`/product/${hat.id}`) === BASELINE ? LATEST : updated(`/product/${hat.id}`),
       changefreq: "monthly",
       priority: 0.9,
     });

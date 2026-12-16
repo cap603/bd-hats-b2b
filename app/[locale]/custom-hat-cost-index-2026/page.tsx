@@ -542,7 +542,7 @@ export default function CustomHatCostIndexPage() {
               <span>{lang === "es" ? "Consultar por WhatsApp (Rápido)" : "Chat on WhatsApp (Fast Quote)"}</span>
             </button>
             <Link
-              href={`/${lang}/#inquiry`}
+              href={`/${lang}#inquiry`}
               className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-full text-base transition border border-white/20"
             >
               <Mail size={20} />

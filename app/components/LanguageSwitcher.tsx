@@ -12,18 +12,11 @@ interface LanguageOption {
   flag: string;
 }
 
-// 2026-11-24: de/fr retired (English body copy, now 301 to /en). ja/pt/it keep
-// only their localized homepages — inner pages 301 to /en — so they are not
-// offered on inner pages, otherwise the switcher would create redirect chains
-// and re-seed the duplicate URLs Google is already reporting.
+// Only en/es are live (2026-12-16: de/fr/pt/it/ja all 301 to /en), so the
+// switcher offers en/es only — every target is a 200, self-canonical URL.
 const CORE_LANGUAGES: LanguageOption[] = [
   { code: "en", label: "EN", name: "English", flag: "🇺🇸" },
   { code: "es", label: "ES", name: "Español", flag: "🇪🇸" },
-];
-const HOME_ONLY_LANGUAGES: LanguageOption[] = [
-  { code: "pt", label: "PT", name: "Português", flag: "🇵🇹" },
-  { code: "it", label: "IT", name: "Italiano", flag: "🇮🇹" },
-  { code: "ja", label: "JA", name: "日本語", flag: "🇯🇵" },
 ];
 
 export function LanguageSwitcher() {
@@ -34,13 +27,9 @@ export function LanguageSwitcher() {
   const [isPending, startTransition] = useTransition();
   const dropdownRef = useRef<HTMLDivElement>(null);
 
-  const ALL_LANGUAGES = [...CORE_LANGUAGES, ...HOME_ONLY_LANGUAGES];
-  // Home-only locales are offered on the homepage only; on inner pages their
-  // URLs would 301 straight back to /en.
-  const isHome = pathname === `/${currentLocale}` || pathname === `/${currentLocale}/`;
-  const options = isHome ? ALL_LANGUAGES : CORE_LANGUAGES;
+  const options = CORE_LANGUAGES;
   const current =
-    ALL_LANGUAGES.find((l) => l.code === currentLocale) || CORE_LANGUAGES[0];
+    CORE_LANGUAGES.find((l) => l.code === currentLocale) || CORE_LANGUAGES[0];
 
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
@@ -62,9 +51,9 @@ export function LanguageSwitcher() {
       return;
     }
 
-    // Replace the first locale segment e.g. /en/... -> /de/...
+    // Replace the first locale segment e.g. /en/... -> /es/...
     const segments = pathname.split("/");
-    if (segments.length > 1 && ALL_LANGUAGES.some((l) => l.code === segments[1])) {
+    if (segments.length > 1 && CORE_LANGUAGES.some((l) => l.code === segments[1])) {
       segments[1] = targetCode;
     } else {
       segments.splice(1, 0, targetCode);

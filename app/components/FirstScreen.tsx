@@ -71,7 +71,7 @@ export function DirectAnswer({
             </button>
           ) : (
             <Link
-              href={ctaHref || `/${lang}/#inquiry`}
+              href={ctaHref || `/${lang}#inquiry`}
               className="inline-flex items-center justify-center gap-2 rounded-full bg-slate-900 px-6 py-3 text-sm font-bold text-white transition hover:bg-slate-800"
             >
               {ctaLabel}

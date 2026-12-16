@@ -116,11 +116,11 @@ export default function PricingPage() {
             <Link href={`/${lang}/guide`} className="hover:text-black transition">Guide</Link>
             <Link href={`/${lang}/pricing`} className="text-black border-b-2 border-black pb-1">Pricing</Link>
             <NavCompareMenu />
-            <Link href={`/${lang}/#inquiry`} className="hover:text-black transition">Inquiry</Link>
+            <Link href={`/${lang}#inquiry`} className="hover:text-black transition">Inquiry</Link>
           </nav>
           <div className="flex items-center gap-2 sm:gap-3">
             <Link
-              href={`/${lang}/#inquiry`}
+              href={`/${lang}#inquiry`}
               className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 sm:py-2.5 px-3.5 sm:px-5 rounded-full text-xs md:text-sm shadow-xs"
             >
               Get Quote
@@ -234,7 +234,7 @@ export default function PricingPage() {
               </p>
             </div>
             <Link
-              href={`/${lang}/#catalog`}
+              href={`/${lang}#catalog`}
               className="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-6 rounded-xl text-sm whitespace-nowrap transition flex items-center gap-2 shrink-0"
             >
               {lang === "es" ? "Ver catálogo" : "Browse catalogue"} <ArrowRight size={14} />
@@ -350,10 +350,10 @@ export default function PricingPage() {
           <h2 className="text-2xl md:text-4xl font-black tracking-tight mb-4">Get Your Custom Quote — Free in 12 Hours</h2>
           <p className="text-gray-600 text-lg mb-8">Send us your cap requirements. Our sales team will provide a detailed quotation with exact pricing and shipping costs.</p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <Link href={`/${lang}/#inquiry`} className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-full text-lg transition shadow-lg shadow-green-500/20">
+            <Link href={`/${lang}#inquiry`} className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-full text-lg transition shadow-lg shadow-green-500/20">
               Request Quote <ArrowRight size={20} />
             </Link>
-            <Link href={`/${lang}/#catalog`} className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-black font-bold px-8 py-4 rounded-full text-lg transition border-2 border-gray-200">
+            <Link href={`/${lang}#catalog`} className="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-black font-bold px-8 py-4 rounded-full text-lg transition border-2 border-gray-200">
               Browse Products
             </Link>
           </div>

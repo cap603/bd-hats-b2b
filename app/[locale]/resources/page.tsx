@@ -36,9 +36,9 @@ export default function ResourcesHubPage() {
             <Link href={`/${lang}/about`} className="hover:text-black transition">About</Link>
             <Link href={`/${lang}/guide`} className="hover:text-black transition">Guide</Link>
             <NavCompareMenu />
-            <Link href={`/${lang}/#inquiry`} className="hover:text-black transition">Inquiry</Link>
+            <Link href={`/${lang}#inquiry`} className="hover:text-black transition">Inquiry</Link>
           </nav>
-          <Link href={`/${lang}/#inquiry`} className="bg-green-500 hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-full text-xs md:text-sm transition">
+          <Link href={`/${lang}#inquiry`} className="bg-green-500 hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-full text-xs md:text-sm transition">
             Get Quote
           </Link>
         </div>
@@ -81,7 +81,7 @@ export default function ResourcesHubPage() {
                     <span>{art.readTime}</span>
                   </div>
                   <h2 className="text-xl md:text-2xl font-black text-gray-950 mb-3 tracking-tight leading-snug">
-                    <Link href={`/${lang}/resources/${art.slug}`} className="hover:text-blue-600 transition">
+                    <Link href={`/${lang}/blog/${art.slug}`} className="hover:text-blue-600 transition">
                       {art.title}
                     </Link>
                   </h2>
@@ -95,7 +95,7 @@ export default function ResourcesHubPage() {
                     {art.updated}
                   </span>
                   <Link
-                    href={`/${lang}/resources/${art.slug}`}
+                    href={`/${lang}/blog/${art.slug}`}
                     className="inline-flex items-center gap-1.5 text-sm font-bold text-black hover:text-blue-600 transition"
                   >
                     <span>{meta.readGuide}</span>

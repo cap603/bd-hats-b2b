@@ -87,7 +87,7 @@ export function IntentPopup() {
           </button>
 
           <a
-            href={`/${lang}/#inquiry`}
+            href={`/${lang}#inquiry`}
             onClick={close}
             className="w-full inline-flex items-center justify-center gap-2 bg-black hover:bg-gray-800 text-white font-bold py-4 rounded-2xl transition text-sm uppercase tracking-widest"
           >

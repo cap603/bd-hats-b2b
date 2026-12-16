@@ -3,6 +3,7 @@ import Script from "next/script";
 import { I18nProvider } from "../lib/i18n";
 import { notFound } from "next/navigation";
 import { locales } from "../../i18n";
+import { indexableLocales } from "../lib/seo";
 import { Analytics } from "@vercel/analytics/react";
 import { WhatsAppFloat } from "../components/WhatsAppFloat";
 import { LanguageNotice } from "../components/LanguageNotice";
@@ -14,7 +15,8 @@ import "../globals.css";
 // through Serverless re-computation, causing TTFB variance, cold starts and the
 // 2 GSC 5xx records. generateStaticParams below pre-renders all locale shells.
 export function generateStaticParams() {
-  return locales.map((locale) => ({ locale }));
+  // Only en/es are served (middleware 301s every other locale to /en).
+  return indexableLocales.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
@@ -54,33 +56,18 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     },
     alternates: {
       canonical: `https://bdjunyang.com/${locale}`,
-      // de/fr are retired (301 to /en as of 2026-11-24) — omitted here.
-      // ja/pt/it homepages are indexed with localized UI — kept.
+      // en/es only — matches getAlternateLanguages() (app/lib/seo.ts).
+      // de/fr/pt/it/ja all 301 to /en (middleware), so they must not be
+      // declared here: hreflang must never point at a redirecting URL.
       languages: {
         en: "https://bdjunyang.com/en",
         es: "https://bdjunyang.com/es",
-        pt: "https://bdjunyang.com/pt",
-        it: "https://bdjunyang.com/it",
-        ja: "https://bdjunyang.com/ja",
         "x-default": "https://bdjunyang.com/en",
       },
     },
     openGraph: {
       type: "website",
-      locale:
-        locale === "es"
-          ? "es_ES"
-          : locale === "de"
-          ? "de_DE"
-          : locale === "fr"
-          ? "fr_FR"
-          : locale === "pt"
-          ? "pt_PT"
-          : locale === "it"
-          ? "it_IT"
-          : locale === "ja"
-          ? "ja_JP"
-          : "en_US",
+      locale: locale === "es" ? "es_ES" : "en_US",
       url: `https://bdjunyang.com/${locale}`,
       siteName: "BD Hats Sourcing & Quality Partner",
       title: messages.meta?.homeTitle || "BD Hats | Custom Hat Sourcing Partner",

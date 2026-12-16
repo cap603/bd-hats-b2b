@@ -11,10 +11,11 @@ export function urlsetXml(urls: SitemapUrl[]): string {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
 }
 
-export function indexXml(shards: string[]): string {
-  const today = new Date().toISOString().slice(0, 10);
+// lastmod must be the last real content change, not build/request date —
+// using today's date on every deploy trains crawlers to ignore the signal.
+export function indexXml(shards: string[], lastmod: string): string {
   const body = shards
-    .map((s) => `  <sitemap>\n    <loc>${s}</loc>\n    <lastmod>${today}</lastmod>\n  </sitemap>`)
+    .map((s) => `  <sitemap>\n    <loc>${s}</loc>\n    <lastmod>${lastmod}</lastmod>\n  </sitemap>`)
     .join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</sitemapindex>\n`;
 }

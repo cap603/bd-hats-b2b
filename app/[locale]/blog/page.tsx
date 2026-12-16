@@ -280,7 +280,7 @@ export default function BlogHubPage() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
-              href={`/${lang}/#inquiry`}
+              href={`/${lang}#inquiry`}
               className="w-full sm:w-auto bg-yellow-400 hover:bg-yellow-500 text-black font-extrabold py-3.5 px-8 rounded-full text-xs transition"
             >
               {meta.ctaPrimary}

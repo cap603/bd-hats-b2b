@@ -1,12 +1,11 @@
 export const SITE_URL = "https://bdjunyang.com";
 
 /**
- * Locales with fully translated, indexable content (2026-11-20 containment).
- * de/fr/pt/it/ja landing & comparison pages currently serve English body copy
- * (pseudo-localization). GSC confirmed 22 canonical conflicts and 249
- * discovered-but-never-crawled URLs from this. Until human translation lands,
- * only en/es are declared as hreflang alternates and submitted in the sitemap.
- * ja/pt/it homepages remain indexable (already indexed, localized UI strings).
+ * Locales with fully translated, indexable content.
+ * Only en/es are served with 200; de/fr/pt/it/ja all 301 to the English copy
+ * (see middleware.ts). This list is the single source for hreflang alternates
+ * and sitemap scope — the homepage metadata, sitemap shards and hreflang must
+ * never declare a locale that is not in here.
  */
 export const indexableLocales = ["en", "es"] as const;
 

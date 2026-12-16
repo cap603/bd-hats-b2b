@@ -141,9 +141,9 @@ export default function MaterialsPage() {
             <Link href={`/${lang}/guide`} className="hover:text-black transition">Guide</Link>
             <Link href={`/${lang}/materials`} className="text-black border-b-2 border-black pb-1">Materials</Link>
             <NavCompareMenu />
-            <Link href={`/${lang}/#inquiry`} className="hover:text-black transition">Inquiry</Link>
+            <Link href={`/${lang}#inquiry`} className="hover:text-black transition">Inquiry</Link>
           </nav>
-          <Link href={`/${lang}/#inquiry`} className="bg-green-500 hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-full text-xs md:text-sm">Get Quote</Link>
+          <Link href={`/${lang}#inquiry`} className="bg-green-500 hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-full text-xs md:text-sm">Get Quote</Link>
         </div>
       </header>
 
@@ -238,10 +238,10 @@ export default function MaterialsPage() {
           <h2 className="text-3xl md:text-5xl font-black tracking-tight mb-4">Ready to Choose Your Materials?</h2>
           <p className="text-gray-400 text-lg mb-8">Tell us your fabric and closure preferences — get a factory quote with your exact specifications.</p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <Link href={`/${lang}/#inquiry`} className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-full text-lg transition">
+            <Link href={`/${lang}#inquiry`} className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-full text-lg transition">
               Request Quote <ArrowRight size={20} />
             </Link>
-            <Link href={`/${lang}/#catalog`} className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-full text-lg transition border border-white/20">
+            <Link href={`/${lang}#catalog`} className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-full text-lg transition border border-white/20">
               Browse Products
             </Link>
           </div>

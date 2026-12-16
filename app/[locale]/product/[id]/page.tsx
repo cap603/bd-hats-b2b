@@ -178,7 +178,7 @@ export default function ProductDetail() {
       {/* Breadcrumb */}
       <Breadcrumb items={[
         { label: "Home", href: `/${lang}` },
-        { label: hat.category || "Products", href: `/${lang}${CATEGORY_LANDING[hat.category || "Baseball Caps"] ?? "/#catalog"}` },
+        { label: hat.category || "Products", href: CATEGORY_LANDING[hat.category || "Baseball Caps"] ? `/${lang}${CATEGORY_LANDING[hat.category || "Baseball Caps"]}` : `/${lang}#catalog` },
         { label: hat.name }
       ]} />
 
@@ -250,7 +250,7 @@ export default function ProductDetail() {
               >
                 <MessageCircle size={20} /> {t("getQuote")}
               </button>
-              <Link href={`/${lang}/#inquiry?intent=sample`} className="flex-1 inline-flex items-center justify-center gap-2 bg-white border-2 border-gray-200 hover:border-black text-black font-bold py-4 rounded-2xl transition text-sm uppercase tracking-widest">
+              <Link href={`/${lang}#inquiry?intent=sample`} className="flex-1 inline-flex items-center justify-center gap-2 bg-white border-2 border-gray-200 hover:border-black text-black font-bold py-4 rounded-2xl transition text-sm uppercase tracking-widest">
                 {t("orderSample")}
               </Link>
             </div>

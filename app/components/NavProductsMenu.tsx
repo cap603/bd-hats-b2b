@@ -70,7 +70,7 @@ export function NavProductsMenu({ label = "Products" }: { label?: string }) {
 
           <div className="border-t border-gray-100 mt-2 pt-2 px-3 pb-1">
             <Link
-              href={`/${lang}/#catalog`}
+              href={`/${lang}#catalog`}
               onClick={() => setOpen(false)}
               className="block text-xs font-bold text-gray-500 hover:text-black transition py-1"
             >

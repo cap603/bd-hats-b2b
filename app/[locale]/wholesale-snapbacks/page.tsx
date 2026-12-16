@@ -234,10 +234,10 @@ export default function SnapbacksPage() {
             <Link href={`/${lang}/about`} className="hover:text-black transition">About</Link>
             <Link href={`/${lang}/guide`} className="hover:text-black transition">Guide</Link>
             <NavCompareMenu />
-            <Link href={`/${lang}/#inquiry`} className="hover:text-black transition">Inquiry</Link>
+            <Link href={`/${lang}#inquiry`} className="hover:text-black transition">Inquiry</Link>
           </nav>
           <Link
-            href={`/${lang}/#inquiry`}
+            href={`/${lang}#inquiry`}
             className="bg-green-500 hover:bg-green-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-300 focus-visible:ring-offset-2 focus-visible:ring-offset-white text-white font-bold py-2.5 px-5 rounded-full text-xs md:text-sm transition"
             aria-label="Get a factory quote"
           >
@@ -407,10 +407,10 @@ export default function SnapbacksPage() {
           <h2 className="text-3xl md:text-5xl font-black tracking-tight mb-4">{c.ctaTitle}</h2>
           <p className="text-gray-400 text-lg mb-8">{c.ctaDesc}</p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
-            <Link href={`/${lang}/#inquiry`} className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-full text-lg transition">
+            <Link href={`/${lang}#inquiry`} className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-full text-lg transition">
               {c.ctaPrimary} <ArrowRight size={20} />
             </Link>
-            <Link href={`/${lang}/#catalog`} className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-full text-lg transition border border-white/20">
+            <Link href={`/${lang}#catalog`} className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-full text-lg transition border border-white/20">
               {c.ctaSecondary}
             </Link>
           </div>

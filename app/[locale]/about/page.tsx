@@ -211,14 +211,14 @@ export default function AboutPage() {
             </div>
           </a>
           <nav className="hidden md:flex items-center gap-8 text-sm font-semibold">
-            <a href={`/${lang}/#advantages`} className="hover:text-black transition">{c.nav.advantages}</a>
+            <a href={`/${lang}#advantages`} className="hover:text-black transition">{c.nav.advantages}</a>
             <NavProductsMenu />
             <a href={`/${lang}/about`} className="text-black border-b-2 border-black pb-1">{c.nav.about}</a>
             <NavGuideMenu />
-            <a href={`/${lang}/#inquiry`} className="hover:text-black transition">{c.nav.inquiry}</a>
+            <a href={`/${lang}#inquiry`} className="hover:text-black transition">{c.nav.inquiry}</a>
           </nav>
           <a
-            href={`/${lang}/#inquiry`}
+            href={`/${lang}#inquiry`}
             className="bg-green-500 hover:bg-green-600 text-white font-bold py-2.5 px-5 rounded-full text-xs md:text-sm transition"
           >
             {c.nav.getQuote}
@@ -394,7 +394,7 @@ export default function AboutPage() {
           <h2 className="text-3xl md:text-5xl font-black tracking-tight mb-4">{c.ctaTitle}</h2>
           <p className="text-gray-400 text-lg mb-8">{c.ctaSub}</p>
           <a
-            href={`/${lang}/#inquiry`}
+            href={`/${lang}#inquiry`}
             className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-full text-lg transition"
           >
             {c.ctaButton} <ArrowRight size={20} />
@@ -420,8 +420,8 @@ export default function AboutPage() {
               <ul className="space-y-2 text-sm">
                 <li><a href={`/${lang}`} className="hover:text-white">{c.footerHome}</a></li>
                 <li><a href={`/${lang}/about`} className="hover:text-white">{c.footerAboutLink}</a></li>
-                <li><a href={`/${lang}/#catalog`} className="hover:text-white">{c.footerProducts}</a></li>
-                <li><a href={`/${lang}/#inquiry`} className="hover:text-white">{c.footerQuote}</a></li>
+                <li><a href={`/${lang}#catalog`} className="hover:text-white">{c.footerProducts}</a></li>
+                <li><a href={`/${lang}#inquiry`} className="hover:text-white">{c.footerQuote}</a></li>
               </ul>
             </div>
             <div>
