@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Centro de Recursos y Guías Técnicas | BD Hats"
-          : "B2B Headwear Engineering & Sourcing Hub | BD Hats",
+          ? "Centro de Recursos y Guías Técnicas | JUNYANG"
+          : "B2B Headwear Engineering & Sourcing Hub | JUNYANG",
       description:
         locale === "es"
           ? "Recursos técnicos y estándares de fabricación para marcas de gorras."

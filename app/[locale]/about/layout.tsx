@@ -10,8 +10,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   return {
     title:
       locale === "es"
-        ? "Acerca de BD Hats | Sourcing y Calidad en China"
-        : "About BD Hats | Sourcing & Quality Partner",
+        ? "Acerca de JUNYANG | Sourcing y Calidad en China"
+        : "About JUNYANG | Sourcing & Quality Partner",
     description:
       locale === "es"
         ? "Baoding Junyang Import and Export Trade Co., Ltd.: socio de sourcing de gorras desde 2014, red de fábricas verificadas y QC pre-embarque."
@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Acerca de BD Hats | Historia y Compromiso de Calidad"
-          : "About BD Hats | Sourcing Partner Story & Quality Mission",
+          ? "Acerca de JUNYANG | Historia y Compromiso de Calidad"
+          : "About JUNYANG | Sourcing Partner Story & Quality Mission",
       description:
         locale === "es"
           ? "Socio integral de abastecimiento de gorras personalizadas desde 2014. Más de 300 marcas atendidas en 50+ países con control de calidad riguroso."

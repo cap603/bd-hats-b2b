@@ -285,8 +285,8 @@ export default function CustomHatCostIndexPage() {
         ctaLabel={lang === "es" ? "Solicitar desglose · 2h" : "Get cost breakdown · 2h"}
         whatsappPrefill={
           lang === "es"
-            ? "¡Hola BD Hats! He leído el índice de costos y quiero un desglose para mi pedido. Cantidad: [ ], modelo: [ ], bordado: [ ], destino: [ ]."
-            : "Hi BD Hats, I read your cost index and would like a breakdown for my order. Qty: [ ], style: [ ], embroidery: [ ], destination: [ ]."
+            ? "¡Hola JUNYANG! He leído el índice de costos y quiero un desglose para mi pedido. Cantidad: [ ], modelo: [ ], bordado: [ ], destino: [ ]."
+            : "Hi JUNYANG, I read your cost index and would like a breakdown for my order. Qty: [ ], style: [ ], embroidery: [ ], destination: [ ]."
         }
         ctaPosition="cost_index_direct_answer"
       />
@@ -555,7 +555,7 @@ export default function CustomHatCostIndexPage() {
       {/* Footer */}
       <footer className="bg-black text-gray-500 py-12 px-4 border-t border-gray-900 text-center text-xs">
         <p className="font-bold text-gray-400 mb-2">Baoding Junyang Import and Export Trade Co., Ltd.</p>
-        <p>© 2026 BD Hats. All rights reserved.</p>
+        <p>© 2026 JUNYANG. All rights reserved.</p>
       </footer>
 
       {/* Mobile Sticky Bar */}

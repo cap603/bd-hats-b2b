@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Lana Merina vs Acrílico: Cuál Elegir (2026) | BD Hats"
-          : "Merino Wool vs Acrylic Beanies: Which to Choose (2026) | BD Hats",
+          ? "Lana Merina vs Acrílico: Cuál Elegir (2026) | JUNYANG"
+          : "Merino Wool vs Acrylic Beanies: Which to Choose (2026) | JUNYANG",
     },
     description:
       locale === "es"
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     openGraph: {
       type: "article",
       url: canonical,
-      title: "Merino Wool vs Acrylic Beanies | BD Hats Sourcing Guide",
+      title: "Merino Wool vs Acrylic Beanies | JUNYANG Sourcing Guide",
       description: "Yarn cost, thermal performance, and factory MOQ comparison for custom knit beanies.",
     },
   };

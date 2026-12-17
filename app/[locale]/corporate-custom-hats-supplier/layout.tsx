@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorras Corporativas Personalizadas | BD Hats"
-          : "Corporate Custom Hats Supplier for Brands | BD Hats",
+          ? "Gorras Corporativas Personalizadas | JUNYANG"
+          : "Corporate Custom Hats Supplier for Brands | JUNYANG",
     },
     description:
       locale === "es"
@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Gorras Corporativas Personalizadas — Sourcing Directo | BD Hats"
-          : "Corporate Custom Hats — Direct Sourcing | BD Hats",
+          ? "Gorras Corporativas Personalizadas — Sourcing Directo | JUNYANG"
+          : "Corporate Custom Hats — Direct Sourcing | JUNYANG",
       description:
         locale === "es"
           ? "Gorras con logotipo para uniformes, eventos y regalos corporativos. Bordado o parche, empaque individual."

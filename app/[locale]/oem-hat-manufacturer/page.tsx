@@ -139,8 +139,8 @@ export default function OemPage() {
           : `From ${PLACEHOLDER_PRICES.fobFrom} FOB · ${referenceConfigLine("en")}. You approve every stage before bulk production.`}
         ctaLabel={lang === "es" ? "Cotizar por WhatsApp · 2h" : "Chat on WhatsApp · 2h quote"}
         whatsappPrefill={lang === "es"
-          ? "¡Hola BD Hats! Quiero desarrollar un modelo OEM/ODM. Cantidad: [ ], tipo: [ ], destino: [ ]."
-          : "Hi BD Hats, I'd like to develop an OEM/ODM cap. Qty: [ ], style: [ ], destination: [ ]."}
+          ? "¡Hola JUNYANG! Quiero desarrollar un modelo OEM/ODM. Cantidad: [ ], tipo: [ ], destino: [ ]."
+          : "Hi JUNYANG, I'd like to develop an OEM/ODM cap. Qty: [ ], style: [ ], destination: [ ]."}
         ctaPosition="landing_direct_answer"
       />
 

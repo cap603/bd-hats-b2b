@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Guía de Tamaños y Ubicación de Logos en Gorras | BD Hats"
+          ? "Guía de Tamaños y Ubicación de Logos en Gorras | JUNYANG"
           : "Hat Logo Size & Placement Guide: Specs for Custom Caps",
     },
     description:
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Guía de Tamaños y Ubicación de Logos en Gorras | BD Hats"
+          ? "Guía de Tamaños y Ubicación de Logos en Gorras | JUNYANG"
           : "Hat Logo Size & Placement Guide: Specs for Custom Caps",
       description:
         locale === "es"

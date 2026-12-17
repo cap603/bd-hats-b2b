@@ -14,7 +14,7 @@ const CONTENT = {
         "Plain, undecorated caps in 50+ stock colors — the lowest-cost way to start a hat line. Ship blank or let us decorate later.",
       pills: ["From $4.50 FOB", "MOQ 200 Pcs", "50+ Stock Colors", "7-Day Samples"],
     },
-    featuresTitle: "Why Buy Blank Caps From BD Hats",
+    featuresTitle: "Why Buy Blank Caps From JUNYANG",
     featuresIntro:
       "Dealers, decorators and private-label brands buy blanks for one reason: the shell is cheap, and the decoration happens on your side. Here is what we control for you.",
     features: [
@@ -194,7 +194,7 @@ export default function BlankCapsPage() {
     "@type": "Article",
     headline: "Wholesale Blank Caps Supplier — Plain Hats China",
     description:
-      "Bulk blank caps direct from BD Hats: 50+ stock colors, 100% cotton twill, no-logo pricing from $4.50 FOB, MOQ 200pcs, 7-day samples.",
+      "Bulk blank caps direct from JUNYANG: 50+ stock colors, 100% cotton twill, no-logo pricing from $4.50 FOB, MOQ 200pcs, 7-day samples.",
     author: { "@type": "Organization", name: "Baoding Junyang Import and Export Trade Co., Ltd." },
     publisher: { "@type": "Organization", name: "Baoding Junyang Import and Export Trade Co., Ltd." },
     datePublished: "2026-09-10",

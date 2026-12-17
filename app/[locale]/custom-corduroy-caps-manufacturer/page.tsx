@@ -22,7 +22,7 @@ const CONTENT = {
         "Custom Leather Straps",
       ],
     },
-    featuresTitle: "Why Brands Choose BD Hats for Custom Corduroy Caps",
+    featuresTitle: "Why Brands Choose JUNYANG for Custom Corduroy Caps",
     featuresIntro:
       "Corduroy requires specialized fabric stabilization and cutting techniques to prevent rib distortion and thread sinking. Here is how our team engineers every corduroy order:",
     features: [
@@ -124,7 +124,7 @@ const CONTENT = {
         "Correas de cuero personalizadas",
       ],
     },
-    featuresTitle: "Por qué las Marcas Eligen BD Hats para Gorras de Pana",
+    featuresTitle: "Por qué las Marcas Eligen JUNYANG para Gorras de Pana",
     featuresIntro:
       "La pana requiere técnicas especiales de corte y estabilización para evitar la deformación de las nervaduras. Así es como nuestro equipo desarrolla cada pedido de pana:",
     features: [

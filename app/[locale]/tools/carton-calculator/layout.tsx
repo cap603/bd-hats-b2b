@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Calculadora de Cajas y CBM para Gorras | BD Hats"
-          : "Hat Master Carton & CBM Shipping Calculator | BD Hats",
+          ? "Calculadora de Cajas y CBM para Gorras | JUNYANG"
+          : "Hat Master Carton & CBM Shipping Calculator | JUNYANG",
       description:
         locale === "es"
           ? "Planificación logística y cubicaje de contenedores para importación de gorras personalizadas."

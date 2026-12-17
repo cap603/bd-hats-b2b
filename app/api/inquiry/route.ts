@@ -170,7 +170,7 @@ export async function POST(req: NextRequest) {
         });
 
         await transporter.sendMail({
-          from: `"${process.env.SMTP_FROM_NAME || "BD Junyang Inquiries"}" <${process.env.SMTP_USER || "admin@bdjunyang.com"}>`,
+          from: `"${process.env.SMTP_FROM_NAME || "JUNYANG Inquiries"}" <${process.env.SMTP_USER || "admin@bdjunyang.com"}>`,
           to: recipientEmail,
           replyTo: `"${name}" <${email}>`,
           subject: emailSubject,
@@ -188,7 +188,7 @@ export async function POST(req: NextRequest) {
     const resendApiKey = process.env.RESEND_API_KEY;
     if (!emailSent && resendApiKey) {
       try {
-        const defaultFrom = process.env.RESEND_FROM || "BD Junyang Inquiries <onboarding@resend.dev>";
+        const defaultFrom = process.env.RESEND_FROM || "JUNYANG Inquiries <onboarding@resend.dev>";
         let res = await fetch("https://api.resend.com/emails", {
           method: "POST",
           headers: {
@@ -215,7 +215,7 @@ export async function POST(req: NextRequest) {
               "Content-Type": "application/json",
             },
             body: JSON.stringify({
-              from: "BD Junyang Inquiries <onboarding@resend.dev>",
+              from: "JUNYANG Inquiries <onboarding@resend.dev>",
               to: [recipientEmail],
               reply_to: email,
               subject: emailSubject,

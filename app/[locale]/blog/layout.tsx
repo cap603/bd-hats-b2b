@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Blog de Fabricación de Gorras B2B | BD Hats"
-          : "Headwear Sourcing & Manufacturing Blog | BD Hats",
+          ? "Blog de Fabricación de Gorras B2B | JUNYANG"
+          : "Headwear Sourcing & Manufacturing Blog | JUNYANG",
     },
     description:
       locale === "es"
@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Blog de Fabricación de Gorras B2B | BD Hats"
-          : "Headwear Sourcing & Manufacturing Blog | BD Hats",
+          ? "Blog de Fabricación de Gorras B2B | JUNYANG"
+          : "Headwear Sourcing & Manufacturing Blog | JUNYANG",
       description:
         locale === "es"
           ? "Artículos técnicos, guías de abastecimiento, análisis de costes FOB y normativas de importación de gorras desde China."

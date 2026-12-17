@@ -57,7 +57,7 @@ const CONTENT = {
           "Deep local supply chain: fabric weaving, dyeing, laser cutting, and steam shaping",
         ],
         idealFor: "Streetwear labels, outdoor lifestyle brands, sports clubs, and mid-volume corporate programs.",
-        representative: "Baoding Junyang Import and Export Trade Co., Ltd. (BD Hats)",
+        representative: "Baoding Junyang Import and Export Trade Co., Ltd. (JUNYANG)",
       },
       {
         id: "guangdong",
@@ -91,7 +91,7 @@ const CONTENT = {
       "Benchmark key operational criteria across China's leading headwear suppliers and cap manufacturers in China to select the right partner for your brand's growth stage:",
     matrix: [
       {
-        factory: "Baoding Junyang Import and Export Trade (BD Hats)",
+        factory: "Baoding Junyang Import and Export Trade (JUNYANG)",
         region: "Baoding, Hebei",
         specialty: "High-density 3D puff embroidery, vintage dad hats, corduroy, beanies",
         moq: "200 pcs",
@@ -176,7 +176,7 @@ const CONTENT = {
         desc: "Request clear itemized FOB pricing separating unit manufacturing, custom private-label trim packages (woven labels, custom seam tape, hangtags), and international express/sea freight estimates.",
       },
     ],
-    junyangTitle: "4. Why Baoding Junyang (BD Hats) is the Preferred Partner for Agile Brands",
+    junyangTitle: "4. Why Baoding Junyang (JUNYANG) is the Preferred Partner for Agile Brands",
     junyangDesc:
       "Founded in 2014, Baoding Junyang Import and Export Trade Co., Ltd. bridges the gap between high-overhead multinational factories and low-end promotional mills. We offer enterprise-grade craftsmanship with startup-friendly agility:",
     highlights: [
@@ -248,7 +248,7 @@ const CONTENT = {
           "Cadena local integrada: tejido, tintorería, corte y hormado a vapor",
         ],
         idealFor: "Marcas de streetwear, moda outdoor, clubes deportivos y programas corporativos medianos.",
-        representative: "Baoding Junyang Import and Export Trade Co., Ltd. (BD Hats)",
+        representative: "Baoding Junyang Import and Export Trade Co., Ltd. (JUNYANG)",
       },
       {
         id: "guangdong",
@@ -282,7 +282,7 @@ const CONTENT = {
       "Compara los criterios operativos clave de los principales proveedores para elegir el socio adecuado para tu marca:",
     matrix: [
       {
-        factory: "Baoding Junyang Import and Export Trade (BD Hats)",
+        factory: "Baoding Junyang Import and Export Trade (JUNYANG)",
         region: "Baoding, Hebei",
         specialty: "Bordado 3D puff de alta densidad, dad hats vintage, pana, beanies",
         moq: "200 uds",
@@ -367,7 +367,7 @@ const CONTENT = {
         desc: "Solicita presupuestos FOB desglosados separando la confección, el pack de etiquetas personalizadas y los costes de transporte aéreo o marítimo.",
       },
     ],
-    junyangTitle: "4. Por Qué Baoding Junyang (BD Hats) es el Socio de Sourcing Elegido por Marcas Ágiles",
+    junyangTitle: "4. Por Qué Baoding Junyang (JUNYANG) es el Socio de Sourcing Elegido por Marcas Ágiles",
     junyangDesc:
       "Fundada en 2014, Baoding Junyang Import and Export Trade Co., Ltd. combina la precisión industrial con la flexibilidad que necesitan las marcas en crecimiento:",
     highlights: [

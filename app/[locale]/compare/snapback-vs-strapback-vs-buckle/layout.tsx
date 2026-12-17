@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Snapback vs Strapback vs Hebilla: Cuál Elegir (2026) | BD Hats"
-          : "Snapback vs Strapback vs Buckle: Which to Choose (2026) | BD Hats",
+          ? "Snapback vs Strapback vs Hebilla: Cuál Elegir (2026) | JUNYANG"
+          : "Snapback vs Strapback vs Buckle: Which to Choose (2026) | JUNYANG",
     },
     description:
       locale === "es"
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     openGraph: {
       type: "article",
       url: canonical,
-      siteName: "BD Hats",
+      siteName: "JUNYANG",
       title:
         locale === "es"
           ? "Snapback vs Strapback vs Hebilla — Comparativa B2B"

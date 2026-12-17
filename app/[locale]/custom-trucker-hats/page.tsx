@@ -257,8 +257,8 @@ export default function TruckerPage() {
           : `From ${PLACEHOLDER_PRICES.fobFrom} FOB · ${referenceConfigLine("en")}. Send your qty and artwork for a written quote within 2 hours.`}
         ctaLabel={lang === "es" ? "Cotizar por WhatsApp · 2h" : "Chat on WhatsApp · 2h quote"}
         whatsappPrefill={lang === "es"
-          ? "¡Hola BD Hats! Quiero una cotización de trucker hats. Cantidad: [ ], bordado: [ ], destino: [ ]."
-          : "Hi BD Hats, I'd like a quote for custom trucker hats. Qty: [ ], embroidery: [ ], destination: [ ]."}
+          ? "¡Hola JUNYANG! Quiero una cotización de trucker hats. Cantidad: [ ], bordado: [ ], destino: [ ]."
+          : "Hi JUNYANG, I'd like a quote for custom trucker hats. Qty: [ ], embroidery: [ ], destination: [ ]."}
         ctaPosition="landing_direct_answer"
       />
 

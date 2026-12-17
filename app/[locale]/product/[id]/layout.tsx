@@ -14,7 +14,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: { locale: string; id: string } }): Promise<Metadata> {
   const { locale, id } = await params;
   const hat = HATS.find((h) => String(h.id) === String(id));
-  if (!hat) return { title: "Product Not Found | BD Hats" };
+  if (!hat) return { title: "Product Not Found | JUNYANG" };
 
   const isEs = locale === "es";
   const path = `/product/${hat.id}`;
@@ -27,8 +27,8 @@ export async function generateMetadata({ params }: { params: { locale: string; i
     ? `Gorras personalizadas al por mayor: ${hat.name}. Bordado 3D, MOQ ${hat.moq} uds, ${priceLabel(hat.price)}. Muestras en 7 días y QC antes del envío.`
     : `Custom wholesale ${hat.name}. High-density 3D embroidery, MOQ ${hat.moq}pcs, ${priceLabel(hat.price)}. 7-day samples & pre-shipment QC.`;
   // Full product name (the old 36-char hard cut produced titles like
-  // "Breathable Custom Embroidered 6 Pane | BD Hats").
-  const title = isEs ? `${hat.name} | Gorras BD Hats` : `${hat.name} | BD Hats`;
+  // "Breathable Custom Embroidered 6 Pane | JUNYANG").
+  const title = isEs ? `${hat.name} | Gorras JUNYANG` : `${hat.name} | JUNYANG`;
   const ogDescription = isEs
     ? `Gorras personalizadas al por mayor: ${hat.name}. ${priceLabel(hat.price)} · MOQ ${hat.moq} uds · Abastecimiento directo por Baoding Junyang.`
     : `Custom wholesale ${hat.name}. ${priceLabel(hat.price)} · MOQ ${hat.moq}pcs · Direct sourcing by Baoding Junyang.`;

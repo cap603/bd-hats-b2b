@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Proveedor de Gorras Lisas al por Mayor | BD Hats"
-          : "Wholesale Blank Caps Supplier & Plain Hats | BD Hats",
+          ? "Proveedor de Gorras Lisas al por Mayor | JUNYANG"
+          : "Wholesale Blank Caps Supplier & Plain Hats | JUNYANG",
     },
     description:
       locale === "es"
@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Gorras Lisas al por Mayor — Sourcing Directo | BD Hats"
-          : "Wholesale Blank Caps — Direct Sourcing | BD Hats",
+          ? "Gorras Lisas al por Mayor — Sourcing Directo | JUNYANG"
+          : "Wholesale Blank Caps — Direct Sourcing | JUNYANG",
       description:
         locale === "es"
           ? "Gorras lisas en sarga de algodón, más de 50 colores, listas para bordar o imprimir. MOQ 200uds."

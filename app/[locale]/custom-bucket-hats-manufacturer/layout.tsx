@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorros Bucket al por Mayor | BD Hats"
-          : "Custom Bucket Hats & Wholesale | BD Hats",
+          ? "Gorros Bucket al por Mayor | JUNYANG"
+          : "Custom Bucket Hats & Wholesale | JUNYANG",
     },
     description:
       locale === "es"
@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Gorros Bucket Personalizados al por Mayor | BD Hats"
-          : "Custom Bucket Hats Wholesale — Direct Sourcing | BD Hats",
+          ? "Gorros Bucket Personalizados al por Mayor | JUNYANG"
+          : "Custom Bucket Hats Wholesale — Direct Sourcing | JUNYANG",
       description:
         locale === "es"
           ? "Sombreros de pescador con tu marca: varias telas, ala reversible y bordado 3D. MOQ 200uds."

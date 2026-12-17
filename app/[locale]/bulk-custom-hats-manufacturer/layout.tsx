@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorras al por Mayor en Grandes Volúmenes | BD Hats"
-          : "Bulk Custom Hats & Wholesale | BD Hats",
+          ? "Gorras al por Mayor en Grandes Volúmenes | JUNYANG"
+          : "Bulk Custom Hats & Wholesale | JUNYANG",
     },
     description:
       locale === "es"
@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Gorras Personalizadas al por Mayor — Grandes Volúmenes | BD Hats"
-          : "Bulk Custom Hats — Large Volume Production | BD Hats",
+          ? "Gorras Personalizadas al por Mayor — Grandes Volúmenes | JUNYANG"
+          : "Bulk Custom Hats — Large Volume Production | JUNYANG",
       description:
         locale === "es"
           ? "Capacidad industrial con control de calidad pre-envío y escalones de precio por volumen."

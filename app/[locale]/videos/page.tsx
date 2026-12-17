@@ -16,7 +16,7 @@ const COPY = {
     nav: { cost: "2026 Cost Index", guide: "Guide", about: "About Us" },
     breadcrumb: "Videos",
     wa: "Get a quote on WhatsApp",
-    eyebrow: "Inside BD Hats · Factory & Production",
+    eyebrow: "Inside JUNYANG · Factory & Production",
     h1: "See how your custom caps",
     h1em: " actually get made",
     sub: "A look behind the scenes at our vetted partner-factory network — from embroidery digitizing to pre-shipment QC. MOQ 200 pcs, written quote in 2 hours.",
@@ -46,13 +46,13 @@ const COPY = {
     ctaPrimary: "Request a quote",
     ctaWhatsapp: "Chat on WhatsApp",
     quoteText:
-      "Hi BD Hats, I watched your factory video and would like a custom cap quote. Style: [ ], quantity: [ ], destination: [ ].",
+      "Hi JUNYANG, I watched your factory video and would like a custom cap quote. Style: [ ], quantity: [ ], destination: [ ].",
   },
   es: {
     nav: { cost: "Índice de Costes 2026", guide: "Guía", about: "Nosotros" },
     breadcrumb: "Vídeos",
     wa: "Cotizar por WhatsApp",
-    eyebrow: "Dentro de BD Hats · Fábrica y Producción",
+    eyebrow: "Dentro de JUNYANG · Fábrica y Producción",
     h1: "Mira cómo se fabrican",
     h1em: " tus gorras personalizadas",
     sub: "Un vistazo detrás de cámaras de nuestra red verificada de fábricas asociadas — desde la digitalización del bordado hasta el QC antes del envío. MOQ 200 uds, cotización escrita en 2 horas.",
@@ -82,7 +82,7 @@ const COPY = {
     ctaPrimary: "Solicitar cotización",
     ctaWhatsapp: "Chatear por WhatsApp",
     quoteText:
-      "Hola BD Hats, vi su video de fábrica y quisiera una cotización de gorras personalizadas. Estilo: [ ], cantidad: [ ], destino: [ ].",
+      "Hola JUNYANG, vi su video de fábrica y quisiera una cotización de gorras personalizadas. Estilo: [ ], cantidad: [ ], destino: [ ].",
   },
 };
 

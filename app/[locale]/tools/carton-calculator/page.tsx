@@ -48,8 +48,8 @@ export default function CartonCalculatorPage() {
       label: "Carton Calculator Page Hero CTA",
     });
     const greeting = isEs
-      ? "¡Hola BD Hats! He utilizado su Calculadora de Embalaje y CBM. Quisiera confirmar especificaciones de embalaje y solicitar cotización FOB China en 2 horas."
-      : "Hi BD Hats, I used your carton calculator. Please confirm export packing specifications and quote FOB China within 2 hours.";
+      ? "¡Hola JUNYANG! He utilizado su Calculadora de Embalaje y CBM. Quisiera confirmar especificaciones de embalaje y solicitar cotización FOB China en 2 horas."
+      : "Hi JUNYANG, I used your carton calculator. Please confirm export packing specifications and quote FOB China within 2 hours.";
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(greeting)}`, "_blank");
   };
 
@@ -60,7 +60,7 @@ export default function CartonCalculatorPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
           <Link href={`/${lang}`} className="flex items-center gap-2 group">
             <span className="text-xl sm:text-2xl font-black tracking-tight text-slate-900 group-hover:text-blue-600 transition">
-              BD HATS
+              JUNYANG
             </span>
             <span className="hidden sm:inline-block px-2 py-0.5 text-[10px] font-black uppercase tracking-wider bg-slate-100 text-slate-600 rounded">
               Baoding Junyang

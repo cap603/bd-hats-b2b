@@ -22,7 +22,7 @@ const CONTENT = {
     heroTitlePre: "The Sourcing & Quality Partner Behind",
     heroTitleAccent: "300+ Brands",
     heroSub:
-      "Baoding Junyang Import and Export Trade Co., Ltd. (BD Hats / 保定骏阳进出口贸易有限公司) — bridging global streetwear labels, sports brands and corporate buyers with vetted headwear makers in China's premium hat belt since 2014.",
+      "Baoding Junyang Import and Export Trade Co., Ltd. (JUNYANG / 保定骏阳进出口贸易有限公司) — bridging global streetwear labels, sports brands and corporate buyers with vetted headwear makers in China's premium hat belt since 2014.",
     missionTitle: "Our Mission",
     missionBody:
       "To make premium custom headwear sourcing transparent, reliable and accessible. We act as your single point of responsibility — vetting partner factories, managing sampling, running pre-shipment QC, and handling export documentation so you get direct supply pricing without operational risk.",
@@ -104,7 +104,7 @@ const CONTENT = {
     heroTitlePre: "El socio de abastecimiento y calidad detrás de",
     heroTitleAccent: "más de 300 marcas",
     heroSub:
-      "Baoding Junyang Import and Export Trade Co., Ltd. (BD Hats / 保定骏阳进出口贸易有限公司): conectamos marcas globales de streetwear, equipos deportivos y compradores corporativos con fabricantes seleccionados en el cinturón de headwear de China desde 2014.",
+      "Baoding Junyang Import and Export Trade Co., Ltd. (JUNYANG / 保定骏阳进出口贸易有限公司): conectamos marcas globales de streetwear, equipos deportivos y compradores corporativos con fabricantes seleccionados en el cinturón de headwear de China desde 2014.",
     missionTitle: "Nuestra Misión",
     missionBody:
       "Hacer que el abastecimiento de gorras de alta gama sea transparente, confiable y accesible. Operamos como un único punto de responsabilidad: seleccionamos fábricas asociadas, gestionamos muestras, aplicamos controles de calidad antes del envío y tramitamos la exportación directa sin intermediarios ocultos.",

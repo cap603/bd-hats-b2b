@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorras de Pana Personalizadas al por Mayor | BD Hats"
-          : "Custom Corduroy Caps & Wholesale | BD Hats",
+          ? "Gorras de Pana Personalizadas al por Mayor | JUNYANG"
+          : "Custom Corduroy Caps & Wholesale | JUNYANG",
     },
     description:
       locale === "es"
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     openGraph: {
       type: "website",
       url: canonical,
-      title: "Custom Corduroy Caps | BD Hats",
+      title: "Custom Corduroy Caps | JUNYANG",
       description: "Direct-sourced custom corduroy hats. 8W, 14W & 21W wale options with 3D puff embroidery. MOQ 200 pcs.",
     },
   };

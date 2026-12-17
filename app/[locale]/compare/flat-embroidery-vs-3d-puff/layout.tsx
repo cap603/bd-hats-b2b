@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Bordado Plano vs 3D Puff: Cuál Elegir (2026) | BD Hats"
-          : "Flat vs 3D Puff Embroidery: Which to Choose (2026) | BD Hats",
+          ? "Bordado Plano vs 3D Puff: Cuál Elegir (2026) | JUNYANG"
+          : "Flat vs 3D Puff Embroidery: Which to Choose (2026) | JUNYANG",
     },
     description:
       locale === "es"
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     openGraph: {
       type: "article",
       url: canonical,
-      siteName: "BD Hats",
+      siteName: "JUNYANG",
       title:
         locale === "es"
           ? "Bordado Plano vs Bordado 3D Puff — Comparativa B2B"
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       images: [
         {
           url: "/images/brand/junyang-logo.png",
-          alt: "BD Hats · JUNYANG custom caps",
+          alt: "JUNYANG custom caps",
         },
       ],
     },

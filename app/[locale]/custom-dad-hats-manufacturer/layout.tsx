@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorras Dad Personalizadas | Fabricante y Sourcing | BD Hats"
-          : "Custom Dad Hats Manufacturer & Sourcing Partner | BD Hats",
+          ? "Gorras Dad Personalizadas | Fabricante y Sourcing | JUNYANG"
+          : "Custom Dad Hats Manufacturer & Sourcing Partner | JUNYANG",
     },
     description:
       locale === "es"
@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Gorras Dad Personalizadas al por Mayor — Sourcing Directo | BD Hats"
-          : "Custom Dad Hats Wholesale — Direct Sourcing | BD Hats",
+          ? "Gorras Dad Personalizadas al por Mayor — Sourcing Directo | JUNYANG"
+          : "Custom Dad Hats Wholesale — Direct Sourcing | JUNYANG",
       description:
         locale === "es"
           ? "Gorras dad sin estructura, lavado vintage y parches de cuero. Bordado personalizado, MOQ 200 uds, garantía comercial Trade Assurance."

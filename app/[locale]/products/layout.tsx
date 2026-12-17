@@ -9,8 +9,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
   const title =
     locale === "es"
-      ? "Catálogo de Gorras Personalizadas al Por Mayor | BD Hats"
-      : "Custom Hat Catalog — All Wholesale Styles | BD Hats";
+      ? "Catálogo de Gorras Personalizadas al Por Mayor | JUNYANG"
+      : "Custom Hat Catalog — All Wholesale Styles | JUNYANG";
   const description =
     locale === "es"
       ? "Explora las 20 gorras personalizadas: gorras de 5 paneles, dad hats, snapbacks, trucker, beanies y más. MOQ 200 uds, cotización escrita en 2 horas."

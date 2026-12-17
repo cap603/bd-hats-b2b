@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorras de 5 vs 6 Paneles: Cuál Elegir | BD Hats"
-          : "5-Panel vs 6-Panel Caps: Which to Choose (2026) | BD Hats",
+          ? "Gorras de 5 vs 6 Paneles: Cuál Elegir | JUNYANG"
+          : "5-Panel vs 6-Panel Caps: Which to Choose (2026) | JUNYANG",
     },
     description:
       locale === "es"
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     openGraph: {
       type: "article",
       url: canonical,
-      siteName: "BD Hats",
+      siteName: "JUNYANG",
       title:
         locale === "es"
           ? "Gorras de 5 Paneles vs 6 Paneles — Comparativa B2B"

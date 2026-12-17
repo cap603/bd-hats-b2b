@@ -162,8 +162,8 @@ export default function PricingPage() {
         ctaLabel={lang === "es" ? "Cotizar por WhatsApp · 2h" : "Chat on WhatsApp · 2h quote"}
         whatsappPrefill={
           lang === "es"
-            ? "¡Hola BD Hats! Quiero una cotización para gorras personalizadas. Cantidad: [ ], modelo: [ ], bordado: [ ], destino: [ ]."
-            : "Hi BD Hats, I'd like a quote for custom caps. Qty: [ ], style: [ ], embroidery: [ ], destination: [ ]."
+            ? "¡Hola JUNYANG! Quiero una cotización para gorras personalizadas. Cantidad: [ ], modelo: [ ], bordado: [ ], destino: [ ]."
+            : "Hi JUNYANG, I'd like a quote for custom caps. Qty: [ ], style: [ ], embroidery: [ ], destination: [ ]."
         }
         ctaPosition="pricing_direct_answer"
       />

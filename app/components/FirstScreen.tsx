@@ -155,8 +155,8 @@ export function ProductPriceBlock({
   const tiers = tiersProp?.length ? tiersProp : PLACEHOLDER_PRICES.tiers;
   const whatsappPrefill =
     lang === "es"
-      ? `Hola BD Hats, me interesa ${name}. Cantidad: [ ], destino: [ ], bordado: [ ]. ¿Me envían una cotización en 2h?`
-      : `Hi BD Hats, I'm interested in ${name}. Qty: [ ], destination: [ ], artwork: [ ]. Could you send a 2h quote?`;
+      ? `Hola JUNYANG, me interesa ${name}. Cantidad: [ ], destino: [ ], bordado: [ ]. ¿Me envían una cotización en 2h?`
+      : `Hi JUNYANG, I'm interested in ${name}. Qty: [ ], destination: [ ], artwork: [ ]. Could you send a 2h quote?`;
 
   return (
     <section className="scroll-mt-32 rounded-2xl border border-slate-200 bg-white p-5 md:p-7">

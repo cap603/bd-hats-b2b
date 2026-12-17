@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorras de 5 Paneles A-Frame Personalizadas | Fabricante y Sourcing | BD Hats"
-          : "Custom 5-Panel A-Frame Caps Manufacturer & Sourcing Partner | BD Hats",
+          ? "Gorras de 5 Paneles A-Frame Personalizadas | Fabricante y Sourcing | JUNYANG"
+          : "Custom 5-Panel A-Frame Caps Manufacturer & Sourcing Partner | JUNYANG",
     },
     description:
       locale === "es"
@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Gorras de 5 Paneles A-Frame al por Mayor — Sourcing Directo | BD Hats"
-          : "Custom 5-Panel A-Frame Caps Wholesale — Direct Sourcing | BD Hats",
+          ? "Gorras de 5 Paneles A-Frame al por Mayor — Sourcing Directo | JUNYANG"
+          : "Custom 5-Panel A-Frame Caps Wholesale — Direct Sourcing | JUNYANG",
       description:
         locale === "es"
           ? "A-frame de 5 paneles con frente sin costura para bordado 3D puff. MOQ 200 uds, muestras en 7 días, garantía comercial Trade Assurance."

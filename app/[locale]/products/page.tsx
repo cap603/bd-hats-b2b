@@ -28,7 +28,7 @@ const COPY = {
     ctaPrimary: "Request a quote",
     ctaWhatsapp: "Chat on WhatsApp",
     quoteText:
-      "Hi BD Hats, I browsed your full catalog and would like a custom cap quote. Style: [ ], quantity: [ ], destination: [ ].",
+      "Hi JUNYANG, I browsed your full catalog and would like a custom cap quote. Style: [ ], quantity: [ ], destination: [ ].",
   },
   es: {
     nav: { cost: "Índice de Costes 2026", guide: "Guía", about: "Nosotros" },
@@ -45,7 +45,7 @@ const COPY = {
     ctaPrimary: "Solicitar cotización",
     ctaWhatsapp: "Chatear por WhatsApp",
     quoteText:
-      "Hola BD Hats, revisé vuestro catálogo completo y me gustaría una cotización de gorras personalizadas. Estilo: [ ], cantidad: [ ], destino: [ ].",
+      "Hola JUNYANG, revisé vuestro catálogo completo y me gustaría una cotización de gorras personalizadas. Estilo: [ ], cantidad: [ ], destino: [ ].",
   },
 };
 

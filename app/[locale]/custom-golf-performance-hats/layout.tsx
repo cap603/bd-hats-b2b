@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorras de Golf de Rendimiento al por Mayor | BD Hats"
-          : "Custom Performance Golf Hats | BD Hats",
+          ? "Gorras de Golf de Rendimiento al por Mayor | JUNYANG"
+          : "Custom Performance Golf Hats | JUNYANG",
     },
     description:
       locale === "es"
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     openGraph: {
       type: "website",
       url: canonical,
-      title: "Custom Performance Golf Hats | BD Hats",
+      title: "Custom Performance Golf Hats | JUNYANG",
       description: "Tour-grade laser-perforated waterproof performance golf hats direct sourcing. MOQ 200 pcs.",
     },
   };

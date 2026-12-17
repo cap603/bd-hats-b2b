@@ -1,5 +1,5 @@
 /**
- * Minimal Google API client for the BD Hats metrics workbench.
+ * Minimal Google API client for the JUNYANG metrics workbench.
  *
  * Uses a Google service account (JSON or email + private key env vars) to sign
  * an OAuth2 JWT and call:

@@ -30,7 +30,6 @@ type Copy = {
   cta: string;
   nav: string[];
   navQuote: string;
-  stats: [string, string][];
 };
 
 const COPY: Record<"en" | "es", Copy> = {
@@ -54,11 +53,6 @@ const COPY: Record<"en" | "es", Copy> = {
     cta: "Request a quote →",
     nav: ["Products", "Advantage", "Guide", "Resources", "About us"],
     navQuote: "Request a quote",
-    stats: [
-      ["12+", "Years · Est. 2014"],
-      ["200", "MOQ / style"],
-      ["2h", "Written quote"],
-    ],
   },
   es: {
     eyebrow: "Socio de Sourcing y Calidad en Gorras Personalizadas · Desde 2014",
@@ -80,11 +74,6 @@ const COPY: Record<"en" | "es", Copy> = {
     cta: "Solicitar cotización →",
     nav: ["Productos", "Ventajas", "Guía", "Recursos", "Nosotros"],
     navQuote: "Solicitar cotización",
-    stats: [
-      ["12+", "Años · Desde 2014"],
-      ["200", "MOQ / estilo"],
-      ["2h", "Cotización escrita"],
-    ],
   },
 };
 
@@ -242,18 +231,6 @@ export function HeroV2() {
             </div>
           </div>
         </div>
-      </section>
-
-      {/* 3-metric stat bar (7d sample removed, enlarged type) */}
-      <section id="advantages" className="relative z-10 grid grid-cols-3 border-t border-white/10 bg-[#0b1620] scroll-mt-20">
-        {c.stats.map(([value, label]) => (
-          <div key={label} className="border-r border-white/10 px-2.5 py-5 text-center text-white last:border-r-0">
-            <b className="block text-[27px] font-black text-[#ffd166] md:text-[34px]">{value}</b>
-            <span className="mt-1 block text-[10.5px] font-bold uppercase tracking-[.08em] text-[#9fb4bf] md:text-[13px]">
-              {label}
-            </span>
-          </div>
-        ))}
       </section>
     </>
   );

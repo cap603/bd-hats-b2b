@@ -8,13 +8,13 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   const languages = getAlternateLanguages(path);
 
   return {
-    // absolute: avoid the root layout's "| BD Hats" template duplicating the
-    // brand suffix (was rendering "… | BD Hats | BD Hats").
+    // absolute: avoid the root layout's "| JUNYANG" template duplicating the
+    // brand suffix (was rendering "… | JUNYANG | JUNYANG").
     title: {
       absolute:
         locale === "es"
-          ? "Precios y MOQ de Gorras Personalizadas | BD Hats"
-          : "Custom Hat Pricing & MOQ Guide | BD Hats",
+          ? "Precios y MOQ de Gorras Personalizadas | JUNYANG"
+          : "Custom Hat Pricing & MOQ Guide | JUNYANG",
     },
     description:
       locale === "es"
@@ -26,8 +26,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Guía de Precios y Envío de Gorras Personalizadas | BD Hats"
-          : "Custom Hat Pricing & Shipping Guide | BD Hats",
+          ? "Guía de Precios y Envío de Gorras Personalizadas | JUNYANG"
+          : "Custom Hat Pricing & Shipping Guide | JUNYANG",
       description:
         locale === "es"
           ? "Desglose completo de costos para pedidos de gorras personalizadas: precios al por mayor, MOQ, métodos de envío, costos de muestras y descuentos por volumen."

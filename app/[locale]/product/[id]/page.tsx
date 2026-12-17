@@ -127,7 +127,7 @@ export default function ProductDetail() {
     "mpn": getProductSku(String(hat.id)),
     "brand": {
       "@type": "Brand",
-      "name": "BD Hats"
+      "name": "JUNYANG"
     },
     ...(priceBand
       ? {

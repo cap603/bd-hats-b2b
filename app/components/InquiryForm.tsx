@@ -130,7 +130,7 @@ export function InquiryForm({ productName, sku }: { productName?: string; sku?: 
     // Prepare WhatsApp fast follow-up message
     const lines = isEs
       ? [
-          `Nueva Consulta B2B (${generatedId}) — BD Hats`,
+          `Nueva Consulta B2B (${generatedId}) — JUNYANG`,
           "----------------------------------",
           `Nombre: ${name}`,
           `Correo: ${email}`,
@@ -146,7 +146,7 @@ export function InquiryForm({ productName, sku }: { productName?: string; sku?: 
           ...attrLines,
         ]
       : [
-          `New B2B RFQ (${generatedId}) — BD Hats`,
+          `New B2B RFQ (${generatedId}) — JUNYANG`,
           "----------------------------------",
           ...(productName ? [`Product: ${productName}${sku ? ` (SKU: ${sku})` : ""}`] : []),
           `Name: ${name}`,
@@ -262,7 +262,7 @@ export function InquiryForm({ productName, sku }: { productName?: string; sku?: 
       <div className="bg-slate-50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 text-left shadow-2xs">
         <h4 className="text-xs sm:text-sm font-black text-slate-900 tracking-tight flex items-center gap-2 mb-3">
           <ShieldCheck size={16} className="text-blue-600 shrink-0" />
-          <span>{isEs ? "¿Es Baoding Junyang el socio adecuado para su pedido?" : "Is BD Hats the right sourcing partner for your order?"}</span>
+          <span>{isEs ? "¿Es Baoding Junyang el socio adecuado para su pedido?" : "Is JUNYANG the right sourcing partner for your order?"}</span>
         </h4>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs leading-relaxed">
           <div className="bg-white p-3.5 rounded-xl border border-emerald-200/80 shadow-2xs">
@@ -406,7 +406,7 @@ export function InquiryForm({ productName, sku }: { productName?: string; sku?: 
                 : "Our server did not confirm receipt. Please try again, or send via WhatsApp."}
             </p>
             <a
-              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi BD Hats! My website inquiry failed to submit. I would like a wholesale quote for custom caps (MOQ 200 pcs).")}`}
+              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi JUNYANG! My website inquiry failed to submit. I would like a wholesale quote for custom caps (MOQ 200 pcs).")}`}
               target="_blank"
               rel="nofollow noopener noreferrer"
               onClick={() => trackWhatsAppClick({ button: "form_error_fallback", label: "Inquiry Form Error WhatsApp Fallback" })}

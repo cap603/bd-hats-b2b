@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "OEM de Gorras en China: Marca Propia | BD Hats"
-          : "OEM Hat Manufacturing China — Private Label Programs | BD Hats",
+          ? "OEM de Gorras en China: Marca Propia | JUNYANG"
+          : "OEM Hat Manufacturing China — Private Label Programs | JUNYANG",
       description:
         locale === "es"
           ? "Fabricación OEM/ODM completa de gorras: diseño, muestra, producción, control de calidad y empaque. Más de 300 marcas atendidas en más de 50 países. Sourcing directo desde 2014."

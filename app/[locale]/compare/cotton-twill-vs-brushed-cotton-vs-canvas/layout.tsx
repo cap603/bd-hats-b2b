@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Sarga vs Algodón Cepillado vs Lona: Cuál Elegir (2026) | BD Hats"
-          : "Cotton Twill vs Brushed vs Canvas: Which to Choose (2026) | BD Hats",
+          ? "Sarga vs Algodón Cepillado vs Lona: Cuál Elegir (2026) | JUNYANG"
+          : "Cotton Twill vs Brushed vs Canvas: Which to Choose (2026) | JUNYANG",
     },
     description:
       locale === "es"
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     openGraph: {
       type: "article",
       url: canonical,
-      siteName: "BD Hats",
+      siteName: "JUNYANG",
       title:
         locale === "es"
           ? "Sarga de Algodón vs Algodón Cepillado vs Canvas — Comparativa B2B"
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       images: [
         {
           url: "/images/brand/junyang-logo.png",
-          alt: "BD Hats · JUNYANG custom caps",
+          alt: "JUNYANG custom caps",
         },
       ],
     },

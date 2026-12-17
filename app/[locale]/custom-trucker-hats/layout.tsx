@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Gorras Trucker Personalizadas: Mayorista de Espalda de Malla | BD Hats"
-          : "Custom Trucker Hats — Mesh Back Wholesale | BD Hats",
+          ? "Gorras Trucker Personalizadas: Mayorista de Espalda de Malla | JUNYANG"
+          : "Custom Trucker Hats — Mesh Back Wholesale | JUNYANG",
       description:
         locale === "es"
           ? "Gorras trucker personalizadas con frente de espuma y espalda de malla transpirable. Ideales para marcas promocionales, de bebidas y outdoor. MOQ 200uds, producción en 15 días."

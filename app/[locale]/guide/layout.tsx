@@ -8,13 +8,13 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   const languages = getAlternateLanguages(path);
 
   return {
-    // absolute: the root layout appends "| BD Hats" via title.template, which
+    // absolute: the root layout appends "| JUNYANG" via title.template, which
     // duplicated the brand suffix when this page used a plain title string.
     title: {
       absolute:
         locale === "es"
-          ? "Guía B2B de Gorras Personalizadas | BD Hats"
-          : "Custom Hat Sourcing Guide for B2B Buyers | BD Hats",
+          ? "Guía B2B de Gorras Personalizadas | JUNYANG"
+          : "Custom Hat Sourcing Guide for B2B Buyers | JUNYANG",
     },
     description:
       locale === "es"
@@ -26,8 +26,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Guía de Gorras Personalizadas para Compradores B2B | BD Hats"
-          : "Custom Hat Sourcing Guide for B2B Buyers | BD Hats",
+          ? "Guía de Gorras Personalizadas para Compradores B2B | JUNYANG"
+          : "Custom Hat Sourcing Guide for B2B Buyers | JUNYANG",
       description:
         locale === "es"
           ? "Todo lo que necesitas saber antes de pedir gorras personalizadas desde China: selección de fábrica, tipos de bordado, control de calidad y envío."

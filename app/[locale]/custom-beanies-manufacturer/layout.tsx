@@ -10,8 +10,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   return {
     title:
       locale === "es"
-        ? "Gorros y Beanies Personalizados | Fabricante y Sourcing | BD Hats"
-        : "Custom Beanies Manufacturer & Sourcing Partner | BD Hats",
+        ? "Gorros y Beanies Personalizados | Fabricante y Sourcing | JUNYANG"
+        : "Custom Beanies Manufacturer & Sourcing Partner | JUNYANG",
     description:
       locale === "es"
         ? "Gorros de punto personalizados: estilos con vuelta, acrílico suave, bordado y parches tejidos. MOQ 200 uds, muestras en 7 días, cotización en 2h. Trade Assurance."
@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Gorros de Punto Personalizados al por Mayor | BD Hats"
-          : "Custom Beanies Wholesale — Direct Sourcing | BD Hats",
+          ? "Gorros de Punto Personalizados al por Mayor | JUNYANG"
+          : "Custom Beanies Wholesale — Direct Sourcing | JUNYANG",
       description:
         locale === "es"
           ? "Gorros de invierno con tu marca: tejido acrílico suave, bordado y parches tejidos. MOQ 200 uds, garantía comercial Trade Assurance."

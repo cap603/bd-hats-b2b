@@ -9,8 +9,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
   const title =
     locale === "es"
-      ? "Vídeos de Fábrica de Gorras Personalizadas | BD Hats"
-      : "Custom Cap Factory Videos & Production Tour | BD Hats";
+      ? "Vídeos de Fábrica de Gorras Personalizadas | JUNYANG"
+      : "Custom Cap Factory Videos & Production Tour | JUNYANG";
   const description =
     locale === "es"
       ? "Mira cómo fabricamos gorras personalizadas: recorrido de fábrica, bordado, control de calidad y empaque. Socio B2B de abastecimiento desde 2014."

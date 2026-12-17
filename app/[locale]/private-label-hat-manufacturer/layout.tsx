@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "Gorras de Marca Privada | BD Hats"
-          : "Private Label Hats in China | BD Hats",
+          ? "Gorras de Marca Privada | JUNYANG"
+          : "Private Label Hats in China | JUNYANG",
     },
     description:
       locale === "es"
@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Gorras de Marca Privada — Sourcing Directo | BD Hats"
-          : "Private Label Hats — Direct Sourcing | BD Hats",
+          ? "Gorras de Marca Privada — Sourcing Directo | JUNYANG"
+          : "Private Label Hats — Direct Sourcing | JUNYANG",
       description:
         locale === "es"
           ? "Etiquetas tejidas, colgantes, empaque retail y bordado para tu marca. Más de 300 marcas atendidas desde 2014."

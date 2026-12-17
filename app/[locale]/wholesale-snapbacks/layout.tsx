@@ -22,8 +22,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
       url: canonical,
       title:
         locale === "es"
-          ? "Gorras Snapback Personalizadas: Sourcing Directo | BD Hats"
-          : "Wholesale Snapback Hats — Custom Snapback Sourcing | BD Hats",
+          ? "Gorras Snapback Personalizadas: Sourcing Directo | JUNYANG"
+          : "Wholesale Snapback Hats — Custom Snapback Sourcing | JUNYANG",
       description:
         locale === "es"
           ? "Gorras snapback personalizadas a precio de fábrica. Bordado 3D puff, más de 30 colores, MOQ 200uds, producción en 15 días. Directo desde nuestras fábricas asociadas."

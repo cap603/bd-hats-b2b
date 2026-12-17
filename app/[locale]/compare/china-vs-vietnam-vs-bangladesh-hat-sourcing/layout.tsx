@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     title: {
       absolute:
         locale === "es"
-          ? "China vs Vietnam vs Bangladés: Precios y MOQ | BD Hats"
-          : "China vs Vietnam vs Bangladesh: Where to Source Hats (2026) | BD Hats",
+          ? "China vs Vietnam vs Bangladés: Precios y MOQ | JUNYANG"
+          : "China vs Vietnam vs Bangladesh: Where to Source Hats (2026) | JUNYANG",
     },
     description:
       locale === "es"
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
     openGraph: {
       type: "article",
       url: canonical,
-      siteName: "BD Hats",
+      siteName: "JUNYANG",
       title:
         locale === "es"
           ? "China vs Vietnam vs Bangladés — Comparativa de Abastecimiento de Gorras"

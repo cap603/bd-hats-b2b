@@ -46,8 +46,8 @@ export function QuickAnswer({
     });
     const prefill =
       lang === "es"
-        ? `¡Hola BD Hats! Estoy comparando ${crumb}. Cantidad: [ ], destino: [ ], bordado: [ ]. ¿Me ayudan a elegir y envían una cotización en 2h?`
-        : `Hi BD Hats, I'm comparing ${crumb}. Qty: [ ], destination: [ ], embroidery: [ ]. Could you help me choose and send a 2h quote?`;
+        ? `¡Hola JUNYANG! Estoy comparando ${crumb}. Cantidad: [ ], destino: [ ], bordado: [ ]. ¿Me ayudan a elegir y envían una cotización en 2h?`
+        : `Hi JUNYANG, I'm comparing ${crumb}. Qty: [ ], destination: [ ], embroidery: [ ]. Could you help me choose and send a 2h quote?`;
     window.open(
       `https://wa.me/8615933930830?text=${encodeURIComponent(prefill)}`,
       "_blank"
@@ -297,7 +297,7 @@ export function ComparisonShell({
       <footer className="bg-gray-950 text-gray-400 py-12 px-4">
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
           <div>
-            <p className="text-white font-black mb-3">BD Hats · JUNYANG</p>
+            <p className="text-white font-black mb-3">JUNYANG</p>
             <p className="leading-relaxed">
               Baoding Junyang Import and Export Trade Co., Ltd. — custom headwear sourcing partner since 2014. MOQ
               200 pcs · Samples in 7 days · Pre-shipment QC.

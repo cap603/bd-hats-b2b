@@ -1,5 +1,5 @@
 /**
- * GET /api/metrics — aggregated, daily-fresh website KPIs for the BD Hats workbench.
+ * GET /api/metrics — aggregated, daily-fresh website KPIs for the JUNYANG workbench.
  *
  * Data sources (read-only service account):
  *   - GA4 Data API  : 28-day + previous-28-day totals, event counts, sources, pages, realtime

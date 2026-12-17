@@ -603,12 +603,12 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      {/* First screen (approved v4.2 preview): dark overlay nav + full-bleed video + 3-metric stat bar.
+      {/* First screen (approved v4.2 preview): dark overlay nav + full-bleed video.
           Everything from here down (tools grid, products, capabilities, process, inquiry, footer) is unchanged. */}
       <HeroV2 />
 
-      {/* Trusted By / Social Proof Section */}
-      <section className="py-8 sm:py-16 md:py-24 px-4 bg-white border-b border-gray-100">
+      {/* Trusted By / Social Proof Section — carries the #advantages anchor (2026-12-17) */}
+      <section id="advantages" className="py-8 sm:py-16 md:py-24 px-4 bg-white border-b border-gray-100 scroll-mt-20">
         <div className="max-w-7xl mx-auto text-center">
           <span className="text-[11px] sm:text-xs font-black uppercase tracking-widest text-gray-500">{t("trust.label")}</span>
           <h2 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight mt-1 mb-2 sm:mb-4">{t("trust.heading")}</h2>
