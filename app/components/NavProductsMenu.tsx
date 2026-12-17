@@ -3,20 +3,20 @@
 import { useState } from "react";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
-import { useT, useLang } from "../lib/i18n";
-import { PRODUCT_CATEGORIES } from "../lib/product-categories";
-import { HATS } from "../lib/products";
+import { useLang, useT } from "../lib/i18n";
+import { PRODUCT_NAV_ITEMS, navLabel } from "../lib/nav-data";
 
 /**
- * Top-navigation "Products" dropdown — first item in the nav bar.
+ * Top-navigation "Products" dropdown — unified 8-style menu.
  *
- * Clean, compact category menu linking directly to category landing pages
- * or catalog anchors, with style counts.
+ * Single source of truth is nav-data.ts, shared by the homepage dark nav,
+ * this white header variant, and the mobile drawer (approved 2026-12-17).
  */
 export function NavProductsMenu({ label = "Products" }: { label?: string }) {
   const lang = useLang();
   const t = useT("nav");
   const [open, setOpen] = useState(false);
+  const displayLabel = label === "Products" && lang === "es" ? "Productos" : label;
 
   return (
     <div className="relative group" onMouseLeave={() => setOpen(false)}>
@@ -27,7 +27,7 @@ export function NavProductsMenu({ label = "Products" }: { label?: string }) {
         aria-haspopup="true"
         className="flex items-center gap-1 hover:text-black transition cursor-pointer"
       >
-        {label}
+        {displayLabel}
         <ChevronDown size={14} className={`transition ${open ? "rotate-180" : ""}`} />
       </button>
 
@@ -45,27 +45,19 @@ export function NavProductsMenu({ label = "Products" }: { label?: string }) {
           </p>
 
           <div className="space-y-0.5">
-            {PRODUCT_CATEGORIES.map((cat) => {
-              const products = HATS.filter((h) =>
-                (cat.categories as readonly string[]).includes(h.category ?? "")
-              );
-
-              return (
-                <Link
-                  key={cat.href}
-                  href={`/${lang}${cat.href}`}
-                  onClick={() => setOpen(false)}
-                  className="flex items-center justify-between gap-3 px-3 py-2 rounded-xl hover:bg-gray-50 transition group/item"
-                >
-                  <span className="text-sm font-bold text-gray-800 group-hover/item:text-black">
-                    {cat.label}
-                  </span>
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-gray-400 whitespace-nowrap bg-gray-50 px-2 py-0.5 rounded-full border border-gray-100">
-                    {t("stylesCount", { count: products.length })}
-                  </span>
-                </Link>
-              );
-            })}
+            {PRODUCT_NAV_ITEMS.map((item) => (
+              <Link
+                key={item.href}
+                href={`/${lang}${item.href}`}
+                onClick={() => setOpen(false)}
+                className="flex items-center justify-between gap-3 px-3 py-2 rounded-xl hover:bg-gray-50 transition group/item"
+              >
+                <span className="text-sm font-bold text-gray-800 group-hover/item:text-black">
+                  {navLabel(item, lang)}
+                </span>
+                <ChevronDown size={13} className="-rotate-90 text-gray-300" />
+              </Link>
+            ))}
           </div>
 
           <div className="border-t border-gray-100 mt-2 pt-2 px-3 pb-1">

@@ -11,9 +11,9 @@
  */
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useState } from "react";
 import { useLang } from "../lib/i18n";
 import { MobileNav } from "./MobileNav";
+import { HeroProductsMenu, HeroResourcesMenu } from "./HeroNavMenus";
 
 type Copy = {
   eyebrow: string;
@@ -31,8 +31,6 @@ type Copy = {
   nav: string[];
   navQuote: string;
   stats: [string, string][];
-  soundOff: string;
-  soundOn: string;
 };
 
 const COPY: Record<"en" | "es", Copy> = {
@@ -61,8 +59,6 @@ const COPY: Record<"en" | "es", Copy> = {
       ["200", "MOQ / style"],
       ["2h", "Written quote"],
     ],
-    soundOff: "Sound off",
-    soundOn: "Sound on",
   },
   es: {
     eyebrow: "Socio de Sourcing y Calidad en Gorras Personalizadas · Desde 2014",
@@ -89,8 +85,6 @@ const COPY: Record<"en" | "es", Copy> = {
       ["200", "MOQ / estilo"],
       ["2h", "Cotización escrita"],
     ],
-    soundOff: "Silenciar",
-    soundOn: "Con sonido",
   },
 };
 
@@ -120,8 +114,6 @@ function LangToggle({ lang }: { lang: "en" | "es" }) {
 export function HeroV2() {
   const lang = useLang() === "es" ? "es" : "en";
   const c = COPY[lang];
-  const [muted, setMuted] = useState(true);
-  const navHrefs = ["#catalog", "#advantages", `/${lang}/guide`, `/${lang}/blog`, `/${lang}/about`];
 
   return (
     <>
@@ -132,7 +124,7 @@ export function HeroV2() {
             className="absolute inset-0 hidden h-full w-full object-cover md:block"
             poster="/video/hero-factory-poster.webp"
             autoPlay
-            muted={muted}
+            muted
             loop
             playsInline
             preload="metadata"
@@ -144,7 +136,7 @@ export function HeroV2() {
             className="absolute inset-0 block h-full w-full object-cover md:hidden"
             poster="/video/hero-factory-poster.webp"
             autoPlay
-            muted={muted}
+            muted
             loop
             playsInline
             preload="metadata"
@@ -177,11 +169,17 @@ export function HeroV2() {
               <span className="text-[19px] font-black tracking-[.14em]">JUNYANG</span>
             </Link>
             <div className="hidden items-center gap-[26px] text-[13.5px] font-semibold md:flex">
-              {c.nav.map((label, i) => (
-                <Link key={label} href={navHrefs[i]} className="text-[#e8eef2] transition hover:text-white">
-                  {label}
-                </Link>
-              ))}
+              <HeroProductsMenu label={c.nav[0]} lang={lang} />
+              <Link href="#advantages" className="text-[#e8eef2] transition hover:text-white">
+                {c.nav[1]}
+              </Link>
+              <Link href={`/${lang}/guide`} className="text-[#e8eef2] transition hover:text-white">
+                {c.nav[2]}
+              </Link>
+              <HeroResourcesMenu label={c.nav[3]} lang={lang} />
+              <Link href={`/${lang}/about`} className="text-[#e8eef2] transition hover:text-white">
+                {c.nav[4]}
+              </Link>
             </div>
             <div className="flex items-center gap-3.5">
               <LangToggle lang={lang} />
@@ -243,16 +241,6 @@ export function HeroV2() {
               </a>
             </div>
           </div>
-
-          {/* Sound toggle (controls the vertical/mobile track audio) */}
-          <button
-            type="button"
-            onClick={() => setMuted((m) => !m)}
-            aria-label={muted ? c.soundOff : c.soundOn}
-            className="absolute bottom-5 right-5 z-20 hidden rounded-[20px] border border-white/35 bg-black/45 px-[13px] py-[7px] text-[11.5px] font-bold text-white backdrop-blur-sm md:block"
-          >
-            {muted ? `🔇 ${c.soundOff}` : `🔊 ${c.soundOn}`}
-          </button>
         </div>
       </section>
 

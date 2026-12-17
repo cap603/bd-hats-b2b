@@ -114,6 +114,12 @@ export const CONTENT_UPDATED: Record<string, string> = {
   "/es/blog/5-panel-a-frame-caps-seam-free-3d-puff-engineering": "2026-12-14",
   "/en/blog/woven-patches-vs-debossed-leather-beanies": "2026-12-17",
   "/es/blog/woven-patches-vs-debossed-leather-beanies": "2026-12-17",
+  // New factory-videos page (navigation unification 2026-12-17)
+  "/en/videos": "2026-12-17",
+  "/es/videos": "2026-12-17",
+  // Dedicated full catalog page (homepage product module trimmed to 5, 2026-12-17)
+  "/en/products": "2026-12-17",
+  "/es/products": "2026-12-17",
 };
 
 const CORE_PAGES: Array<{
@@ -123,6 +129,8 @@ const CORE_PAGES: Array<{
 }> = [
   { path: "/about", priority: 0.8, freq: "monthly" },
   { path: "/guide", priority: 0.8, freq: "monthly" },
+  { path: "/videos", priority: 0.7, freq: "monthly" },
+  { path: "/products", priority: 0.8, freq: "weekly" },
   { path: "/materials", priority: 0.7, freq: "monthly" },
   { path: "/pricing", priority: 0.7, freq: "monthly" },
   { path: "/wholesale-snapbacks", priority: 0.8, freq: "monthly" },

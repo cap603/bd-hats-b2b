@@ -5,6 +5,7 @@ import { Breadcrumb } from "../../components/Breadcrumb";
 import { useLang } from "../../lib/i18n";
 import { NavGuideMenu } from "../../components/NavGuideMenu";
 import { NavProductsMenu } from "../../components/NavProductsMenu";
+import { NavResourcesMenu } from "../../components/NavResourcesMenu";
 
 /**
  * About page copy lives here (en/es) instead of the shared messages JSON so the
@@ -215,6 +216,7 @@ export default function AboutPage() {
             <NavProductsMenu />
             <a href={`/${lang}/about`} className="text-black border-b-2 border-black pb-1">{c.nav.about}</a>
             <NavGuideMenu />
+            <NavResourcesMenu />
             <a href={`/${lang}#inquiry`} className="hover:text-black transition">{c.nav.inquiry}</a>
           </nav>
           <a

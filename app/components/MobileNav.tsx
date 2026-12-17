@@ -8,15 +8,14 @@ import { Menu, X, ChevronRight, MessageCircle, Layers, Tag, BookOpen, ShieldChec
 import { useLang, useT } from "../lib/i18n";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { trackWhatsAppClick } from "../lib/tracking";
-
-const CORE_CATEGORIES = [
-  { href: "/custom-5-panel-caps-manufacturer", label: "5-Panel Caps", tag: "High Demand" },
-  { href: "/custom-trucker-hats", label: "Trucker Hats", tag: "Promo & Mesh" },
-  { href: "/wholesale-snapbacks", label: "Snapback Caps", tag: "Streetwear" },
-  { href: "/custom-dad-hats-manufacturer", label: "Dad Hats", tag: "Washed Cotton" },
-  { href: "/custom-beanies-manufacturer", label: "Knit Beanies", tag: "Winter" },
-  { href: "/custom-bucket-hats-manufacturer", label: "Bucket Hats", tag: "Outdoor" },
-];
+import {
+  PRODUCT_NAV_ITEMS,
+  RESOURCE_BLOG,
+  RESOURCE_VIDEOS,
+  RESOURCE_COMPARE_LABEL,
+  RESOURCE_COMPARE_ITEMS,
+  navLabel,
+} from "../lib/nav-data";
 
 export function MobileNav() {
   const [isOpen, setIsOpen] = useState(false);
@@ -147,17 +146,15 @@ export function MobileNav() {
               <span>Headwear Lines</span>
             </div>
             <div className="grid grid-cols-1 gap-1.5">
-              {CORE_CATEGORIES.map((cat) => (
+              {PRODUCT_NAV_ITEMS.map((item) => (
                 <Link
-                  key={cat.href}
-                  href={`/${lang}${cat.href}`}
+                  key={item.href}
+                  href={`/${lang}${item.href}`}
                   onClick={() => setIsOpen(false)}
                   className="flex items-center justify-between p-2.5 rounded-lg text-slate-800 hover:bg-slate-50 font-bold text-xs group transition"
                 >
-                  <span>{cat.label}</span>
-                  <span className="text-[10px] text-slate-400 group-hover:text-slate-700 font-semibold flex items-center gap-1">
-                    {cat.tag} <ChevronRight size={12} />
-                  </span>
+                  <span>{navLabel(item, lang)}</span>
+                  <ChevronRight size={14} className="text-slate-300" />
                 </Link>
               ))}
               <Link
@@ -202,17 +199,6 @@ export function MobileNav() {
                 <ChevronRight size={14} className="text-slate-300" />
               </Link>
               <Link
-                href={`/${lang}/blog`}
-                onClick={() => setIsOpen(false)}
-                className="flex items-center justify-between p-2.5 rounded-lg text-slate-800 hover:bg-slate-50 font-bold text-xs transition"
-              >
-                <span className="flex items-center gap-2.5">
-                  <BookOpen size={14} className="text-yellow-600" />
-                  <span>Blog & Factory Journal</span>
-                </span>
-                <ChevronRight size={14} className="text-slate-300" />
-              </Link>
-              <Link
                 href={`/${lang}/about`}
                 onClick={() => setIsOpen(false)}
                 className="flex items-center justify-between p-2.5 rounded-lg text-slate-800 hover:bg-slate-50 font-bold text-xs transition"
@@ -223,17 +209,55 @@ export function MobileNav() {
                 </span>
                 <ChevronRight size={14} className="text-slate-300" />
               </Link>
+            </div>
+          </div>
+
+          {/* Resources — Blog / Videos / Compare (unified 2026-12-17) */}
+          <div>
+            <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-slate-400 mb-3">
+              <BookOpen size={14} />
+              <span>{lang === "es" ? "Recursos" : "Resources"}</span>
+            </div>
+            <div className="space-y-1">
               <Link
-                href={`/${lang}/compare/5-panel-vs-6-panel-caps`}
+                href={`/${lang}${RESOURCE_BLOG.href}`}
                 onClick={() => setIsOpen(false)}
                 className="flex items-center justify-between p-2.5 rounded-lg text-slate-800 hover:bg-slate-50 font-bold text-xs transition"
               >
                 <span className="flex items-center gap-2.5">
-                  <ShieldCheck size={14} className="text-purple-600" />
-                  <span>Cap Comparison Hub</span>
+                  <BookOpen size={14} className="text-yellow-600" />
+                  <span>{navLabel(RESOURCE_BLOG, lang)}</span>
                 </span>
                 <ChevronRight size={14} className="text-slate-300" />
               </Link>
+              <Link
+                href={`/${lang}${RESOURCE_VIDEOS.href}`}
+                onClick={() => setIsOpen(false)}
+                className="flex items-center justify-between p-2.5 rounded-lg text-slate-800 hover:bg-slate-50 font-bold text-xs transition"
+              >
+                <span className="flex items-center gap-2.5">
+                  <BookOpen size={14} className="text-red-500" />
+                  <span>{navLabel(RESOURCE_VIDEOS, lang)}</span>
+                </span>
+                <ChevronRight size={14} className="text-slate-300" />
+              </Link>
+              <p className="px-2.5 pt-3 pb-1 text-[10px] font-black uppercase tracking-widest text-slate-400">
+                {navLabel(RESOURCE_COMPARE_LABEL, lang)}
+              </p>
+              {RESOURCE_COMPARE_ITEMS.map((item) => (
+                <Link
+                  key={item.href}
+                  href={`/${lang}${item.href}`}
+                  onClick={() => setIsOpen(false)}
+                  className="flex items-center justify-between p-2.5 rounded-lg text-slate-700 hover:bg-slate-50 font-medium text-xs transition"
+                >
+                  <span className="flex items-center gap-2.5">
+                    <ShieldCheck size={14} className="text-purple-600" />
+                    <span>{navLabel(item, lang)}</span>
+                  </span>
+                  <ChevronRight size={14} className="text-slate-300" />
+                </Link>
+              ))}
             </div>
           </div>
         </div>

@@ -607,67 +607,6 @@ export default function Home() {
           Everything from here down (tools grid, products, capabilities, process, inquiry, footer) is unchanged. */}
       <HeroV2 />
 
-      {/* B2B Procurement Assets & Decision Tools Grid (was inside the old Trust Stats section) */}
-      <section className="bg-white py-6 sm:py-10 md:py-16 border-b border-gray-100">
-        {/* B2B Procurement Assets & Decision Tools Grid */}
-        <div className="max-w-6xl mx-auto mt-4 sm:mt-8 px-4 grid grid-cols-1 gap-4">
-          {/* Asset 2: Export Carton & CBM Calculator Tool */}
-          <div className="bg-slate-900 rounded-2xl p-4 sm:p-6 border border-slate-800 shadow-xl flex flex-col justify-between text-white">
-            <div className="flex items-start gap-3.5 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center shrink-0 mt-0.5">
-                <Package size={20} />
-              </div>
-              <div>
-                <div className="inline-flex items-center gap-1.5 text-blue-400 text-[10px] font-black uppercase tracking-widest mb-1">
-                  <span>{t("assets.badge2a")}</span>
-                  <span>•</span>
-                  <span>{t("assets.badge2b")}</span>
-                </div>
-                <h3 className="text-base sm:text-lg font-black tracking-tight text-white mb-1">
-                  {t("assets.title2")}
-                </h3>
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  {t("assets.desc2")}
-                </p>
-              </div>
-            </div>
-            <Link
-              href={`/${lang}/tools/carton-calculator`}
-              className="inline-flex items-center justify-center gap-2 bg-blue-500 hover:bg-blue-400 text-white font-black text-xs px-4 py-2.5 rounded-xl transition shadow-md whitespace-nowrap self-start"
-            >
-              <span>{t("assets.cta2")}</span>
-              <ArrowRight size={14} />
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Global Markets & Compliance */}
-      <section className="bg-gray-50 py-4 sm:py-8 md:py-12 border-b border-gray-100">
-        <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 md:gap-12 text-slate-700">
-           <div className="flex flex-col items-center">
-              <span className="text-[10px] font-black uppercase tracking-widest mb-2 sm:mb-3 text-slate-600">{t("compliance.title")}</span>
-               <div className="flex items-center gap-3 sm:gap-6 flex-wrap justify-center">
-                  <span className="font-black text-lg sm:text-xl italic text-slate-700">{t("compliance.a")}</span>
-                  <div className="bg-black text-white px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg flex items-center gap-1.5 sm:gap-2 transform -rotate-2">
-                     <span className="font-black text-sm sm:text-base italic tracking-tight">{t("compliance.b")}</span>
-                     <span className="text-[7px] sm:text-[8px] font-bold uppercase leading-tight">{t("compliance.certified")}</span>
-                  </div>
-                  <span className="font-black text-lg sm:text-xl italic text-slate-700">{t("compliance.c")}</span>
-               </div>
-           </div>
-           <div className="h-6 sm:h-8 w-px bg-gray-300 hidden sm:block"></div>
-           <div className="flex flex-col items-center">
-              <span className="text-[10px] font-black uppercase tracking-widest mb-2 sm:mb-3 text-slate-600">{t("compliance.markets")}</span>
-              <div className="flex gap-4 sm:gap-8">
-                 <span className="font-bold text-xs sm:text-sm tracking-tight text-slate-900">{t("compliance.na")}</span>
-                 <span className="font-bold text-xs sm:text-sm tracking-tight text-slate-900">{t("compliance.eu")}</span>
-              </div>
-           </div>
-        </div>
-      </section>
-
-
       {/* Trusted By / Social Proof Section */}
       <section className="py-8 sm:py-16 md:py-24 px-4 bg-white border-b border-gray-100">
         <div className="max-w-7xl mx-auto text-center">
@@ -738,7 +677,40 @@ export default function Home() {
               {t("catalog.sub")}
             </p>
           </div>
-          <HatCatalog />
+          <HatCatalog featured />
+        </div>
+      </section>
+
+      {/* Export Carton & CBM Calculator Tool — moved below the product catalog (2026-12-17) */}
+      <section className="bg-white py-6 sm:py-10 md:py-16 border-b border-gray-100">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="bg-slate-900 rounded-2xl p-4 sm:p-6 border border-slate-800 shadow-xl flex flex-col justify-between text-white">
+            <div className="flex items-start gap-3.5 mb-4">
+              <div className="w-10 h-10 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center shrink-0 mt-0.5">
+                <Package size={20} />
+              </div>
+              <div>
+                <div className="inline-flex items-center gap-1.5 text-blue-400 text-[10px] font-black uppercase tracking-widest mb-1">
+                  <span>{t("assets.badge2a")}</span>
+                  <span>•</span>
+                  <span>{t("assets.badge2b")}</span>
+                </div>
+                <h3 className="text-base sm:text-lg font-black tracking-tight text-white mb-1">
+                  {t("assets.title2")}
+                </h3>
+                <p className="text-xs text-slate-400 leading-relaxed">
+                  {t("assets.desc2")}
+                </p>
+              </div>
+            </div>
+            <Link
+              href={`/${lang}/tools/carton-calculator`}
+              className="inline-flex items-center justify-center gap-2 bg-blue-500 hover:bg-blue-400 text-white font-black text-xs px-4 py-2.5 rounded-xl transition shadow-md whitespace-nowrap self-start"
+            >
+              <span>{t("assets.cta2")}</span>
+              <ArrowRight size={14} />
+            </Link>
+          </div>
         </div>
       </section>
 

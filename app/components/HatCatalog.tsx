@@ -53,6 +53,7 @@ function getProductSku(id: string, index: number): string {
     "personalised-two-tone-a-frame-cap": "JY-105",
     "breathable-custom-embroidered-6-panel": "JY-106",
     "vintage-acid-wash-6-panel-dad-hat": "JY-201",
+    "custom-foam-front-trucker-hat": "JY-112",
     "custom-foam-front-5-panel-trucker-hat": "JY-112",
     "cotton-front-5-panel-mesh-trucker-cap": "JY-113",
     "curved-brim-6-panel-mesh-trucker-cap": "JY-114",
@@ -68,7 +69,17 @@ function getProductSku(id: string, index: number): string {
   return map[id] || `JY-${100 + index}`;
 }
 
-export function HatCatalog() {
+// Five flagship styles shown on the homepage. Order follows the agreed lineup:
+// 5-Panel Baseball → Vintage Dad → Snapback → Beanie → Trucker.
+const FEATURED_IDS = [
+  "custom-3d-embroidered-5-panel-gorras",
+  "vintage-acid-wash-6-panel-dad-hat",
+  "vintage-flat-brim-snapback-cap",
+  "custom-embroidery-knitted-beanie",
+  "custom-foam-front-trucker-hat",
+];
+
+export function HatCatalog({ featured = false }: { featured?: boolean }) {
   const t = useT("catalog");
   const lang = useLang();
   const [activeCategory, setActiveCategory] = useState("All");
@@ -76,6 +87,11 @@ export function HatCatalog() {
   const [sortBy, setSortBy] = useState<SortBy>("default");
 
   const filteredHats = useMemo(() => {
+    if (featured) {
+      return FEATURED_IDS
+        .map((id) => HATS.find((h) => h.id === id))
+        .filter((h): h is (typeof HATS)[number] => Boolean(h));
+    }
     let result = activeCategory === "All"
       ? [...HATS]
       : HATS.filter(h => h.category === activeCategory);
@@ -91,7 +107,7 @@ export function HatCatalog() {
     }
 
     return result;
-  }, [activeCategory, activePanel, sortBy]);
+  }, [activeCategory, activePanel, sortBy, featured]);
 
   const handleWhatsAppClick = (e: React.MouseEvent, hatName: string, sku: string) => {
     e.preventDefault();
@@ -113,6 +129,8 @@ export function HatCatalog() {
 
   return (
     <div>
+      {!featured && (
+      <>
       {/* Category Filter Bar (Modern B2B Clean Pills — Horizontal Swipe on Mobile) */}
       <div className="flex items-center sm:justify-center gap-2 md:gap-2.5 mb-6 sm:mb-8 overflow-x-auto no-scrollbar pb-2 px-1">
         {CATEGORIES.map((cat) => (
@@ -176,9 +194,11 @@ export function HatCatalog() {
           </select>
         </div>
       </div>
+      </>
+      )}
 
       {/* Product Grid — Mobile 2-column, Desktop 4-column fluid layout */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 xl:gap-7">
+      <div className={`grid grid-cols-2 ${featured ? "md:grid-cols-3 lg:grid-cols-5" : "lg:grid-cols-4"} gap-3 sm:gap-6 xl:gap-7`}>
         {filteredHats.map((hat, idx) => {
           const sku = getProductSku(hat.id, idx);
           return (
@@ -305,7 +325,21 @@ export function HatCatalog() {
         })}
       </div>
 
-      {/* Showing counter / Empty state */}
+      {/* Featured mode: single "view all" entry to the dedicated catalog page. */}
+      {featured && (
+        <div className="text-center mt-8 sm:mt-10">
+          <Link
+            href={`/${lang}/products`}
+            className="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-black text-white font-bold text-sm px-7 py-3.5 rounded-xl transition shadow-md hover:shadow-lg"
+          >
+            <span>{lang === "es" ? "Ver los 20 estilos" : "View all 20 styles"}</span>
+            <ArrowRight size={16} />
+          </Link>
+        </div>
+      )}
+
+      {/* Showing counter / Empty state (full catalog only) */}
+      {!featured && (
       <div className="text-center mt-12">
         {filteredHats.length === 0 ? (
           <p className="text-slate-500 text-sm">
@@ -323,6 +357,7 @@ export function HatCatalog() {
           </p>
         )}
       </div>
+      )}
     </div>
   );
 }

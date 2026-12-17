@@ -1,6 +1,6 @@
 export interface ResourceArticle {
   slug: string;
-  category: "Sampling" | "Factory Sourcing" | "MOQ & Pricing" | "Compliance & Logistics" | "Payment Security";
+  category: "Sampling" | "Factory Sourcing" | "MOQ & Pricing" | "Compliance & Logistics" | "Payment Security" | "Construction";
   readTime: string;
   published: string;
   updated: string;
@@ -2427,7 +2427,7 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
       },
       "5-panel-a-frame-caps-seam-free-3d-puff-engineering": {
         slug: "5-panel-a-frame-caps-seam-free-3d-puff-engineering",
-        category: "Confección",
+        category: "Construction",
         readTime: "12 min de lectura",
         published: "2026-12-14",
         updated: "2026-12-14",
