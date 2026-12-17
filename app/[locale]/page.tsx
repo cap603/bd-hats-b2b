@@ -1,18 +1,14 @@
 "use client";
 
-import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useT, useLang } from "../lib/i18n";
 import { attributionTag } from "../lib/attribution";
 import { trackWhatsAppClick } from "../lib/tracking";
-import { NavGuideMenu } from "../components/NavGuideMenu";
-import { NavProductsMenu } from "../components/NavProductsMenu";
-import { MobileNav } from "../components/MobileNav";
+import { HeroV2 } from "../components/HeroV2";
 import { HatCatalog } from "../components/HatCatalog";
 import { InquiryForm } from "../components/InquiryForm";
-import { LanguageSwitcher } from "../components/LanguageSwitcher";
 import { MobileStickyBar } from "../components/MobileStickyBar";
-import { MessageCircle, ShieldCheck, Globe, Cpu, ChevronLeft, ChevronRight, ArrowRight, ChevronDown, CheckCircle2, Facebook, Linkedin, FileCheck, Sparkles, Package } from "lucide-react";
+import { MessageCircle, ShieldCheck, ArrowRight, ChevronDown, CheckCircle2, Facebook, Linkedin, FileCheck, Sparkles, Package } from "lucide-react";
 
 // Program card copy lives in messages/*.json under home.programs ("0".."11");
 // only the link targets are language-neutral and stay in code.
@@ -532,31 +528,8 @@ const SOURCING_GUIDE = {
 
 export default function Home() {
   const t = useT("home");
-  const n = useT("nav");
   const ft = useT("footer");
   const lang = useLang();
-  const [currentBanner, setCurrentBanner] = useState(0);
-
-  const BANNERS = [
-    {
-      image: "/images/site/banner-2-customize-detail.webp",
-      mobileImage: "/images/site/banner-2-customize-detail-mobile.webp",
-      title: t("banners.0.title"),
-      sub: t("banners.0.sub"),
-      cta: t("banners.0.cta"),
-      label: t("banners.0.label"),
-      link: "whatsapp"
-    },
-    {
-      image: "/images/site/banner-3-trusted-supplier.webp",
-      mobileImage: "/images/site/banner-3-trusted-supplier-mobile.webp",
-      title: t("banners.2.title"),
-      sub: t("banners.2.sub"),
-      cta: t("banners.2.cta"),
-      label: t("banners.2.label"),
-      link: "#inquiry?intent=bulk"
-    }
-  ];
 
   const FAQS = [
     { q: t("faq.q0"), a: t("faq.a0") },
@@ -564,16 +537,6 @@ export default function Home() {
     { q: t("faq.q2"), a: t("faq.a2") },
     { q: t("faq.q3"), a: t("faq.a3") },
   ];
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setCurrentBanner((prev) => (prev + 1) % BANNERS.length);
-    }, 6000);
-    return () => clearInterval(timer);
-  }, []);
-
-  const nextBanner = () => setCurrentBanner((prev) => (prev + 1) % BANNERS.length);
-  const prevBanner = () => setCurrentBanner((prev) => (prev - 1 + BANNERS.length) % BANNERS.length);
 
   const localBusinessSchema = {
     "@context": "https://schema.org",
@@ -640,132 +603,12 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      {/* Trust Banner / Top Bar */}
-      <div className="bg-black text-white text-center py-2 px-4 text-xs font-semibold tracking-wider uppercase flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
-        <span>{t("topBar")}</span>
-        <span className="hidden sm:inline text-amber-400">•</span>
-          <span className="text-amber-400 font-bold">
-            {t("q4Schedule")}
-          </span>
-      </div>
+      {/* First screen (approved v4.2 preview): dark overlay nav + full-bleed video + 3-metric stat bar.
+          Everything from here down (tools grid, products, capabilities, process, inquiry, footer) is unchanged. */}
+      <HeroV2 />
 
-      {/* Header */}
-      <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 py-3.5 px-4 md:px-8">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
-          <div className="flex items-center gap-3 md:gap-4">
-            <img 
-              src="/images/brand/junyang-logo.webp" 
-              alt="JUNYANG Logo" 
-              width="48"
-              height="48"
-              className="h-10 md:h-12 w-auto object-contain" loading="lazy" />
-            <div className="hidden lg:flex flex-col">
-              <span className="text-xl font-black tracking-tighter text-black">JUNYANG</span>
-              <span className="text-[8px] text-gray-500 font-bold uppercase tracking-widest leading-none whitespace-nowrap">{t("subtitle")}</span>
-            </div>
-          </div>
-          <nav className="hidden md:flex items-center gap-8 text-sm font-semibold">
-            <NavProductsMenu />
-            <a href="#advantages" className="hover:text-black transition">{n("advantages")}</a>
-            <Link href={`/${lang}/about`} className="hover:text-black transition">{n("about")}</Link>
-            <NavGuideMenu />
-            <Link href={`/${lang}/blog`} className="hover:text-black transition">Blog</Link>
-            <a href="#inquiry" className="hover:text-black transition">{n("inquiry")}</a>
-          </nav>
-          {/* Action buttons (Desktop + Mobile) */}
-          <div className="flex items-center gap-2 sm:gap-3">
-            <div className="hidden sm:block">
-              <LanguageSwitcher />
-            </div>
-            <MobileNav />
-          </div>
-        </div>
-      </header>
-
-      {/* Hero Section (Carousel — True Full-Bleed 2560x864 Panoramic Banners) */}
-      <section className="relative w-full overflow-hidden bg-gray-950 flex items-center justify-center">
-        <div className="relative w-full aspect-[2560/864] max-h-[660px] overflow-hidden">
-          {BANNERS.map((banner, index) => (
-            <div 
-              key={index}
-              onClick={banner.link === 'whatsapp' ? () => handleWhatsApp("hero-banner") : () => window.location.hash = banner.link}
-              className={`absolute inset-0 transition-opacity duration-1000 ease-in-out cursor-pointer ${index === currentBanner ? 'opacity-100 z-10' : 'opacity-0 z-0'}`}
-            >
-              <picture className="w-full h-full block">
-                <source media="(max-width: 768px)" srcSet={banner.mobileImage} type="image/webp" />
-                <img 
-                  src={banner.image} 
-                  alt={banner.title}
-                  width="2560"
-                  height="864"
-                  loading={index === 0 ? "eager" : "lazy"}
-                  fetchPriority={index === 0 ? "high" : "auto"}
-                  className="w-full h-full object-cover"
-                />
-              </picture>
-              {/* Screen Reader & SEO semantic preservation */}
-              <div className="sr-only">
-                {index === 0 ? (
-                  <h1>{banner.title}</h1>
-                ) : (
-                  <h2>{banner.title}</h2>
-                )}
-                <p>{banner.sub}</p>
-                <span>{banner.label}</span>
-                <span>{banner.cta}</span>
-              </div>
-            </div>
-          ))}
-
-        {/* Carousel Controls */}
-        <button 
-          onClick={(e) => { e.stopPropagation(); prevBanner(); }}
-          className="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-30 p-2 sm:p-3 rounded-full bg-black/40 hover:bg-black/70 backdrop-blur-sm transition text-white shadow-lg"
-          aria-label="Previous slide"
-        >
-          <ChevronLeft className="w-6 h-6 sm:w-8 sm:h-8" />
-        </button>
-        <button 
-          onClick={(e) => { e.stopPropagation(); nextBanner(); }}
-          className="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-30 p-2 sm:p-3 rounded-full bg-black/40 hover:bg-black/70 backdrop-blur-sm transition text-white shadow-lg"
-          aria-label="Next slide"
-        >
-          <ChevronRight className="w-6 h-6 sm:w-8 sm:h-8" />
-        </button>
-
-          {/* Carousel Indicators (Accessible touch area with sleek visual bar) */}
-          <div className="absolute bottom-3 sm:bottom-6 left-1/2 -translate-x-1/2 z-30 flex gap-1 sm:gap-2 items-center">
-            {BANNERS.map((_, index) => (
-              <button
-                key={index}
-                onClick={(e) => { e.stopPropagation(); setCurrentBanner(index); }}
-                className="p-3.5 -m-1.5 flex items-center justify-center cursor-pointer"
-                aria-label={`Go to slide ${index + 1}`}
-              >
-                <span className={`block h-2 transition-all duration-300 rounded-full ${index === currentBanner ? 'w-8 bg-yellow-400' : 'w-2.5 bg-white/60 hover:bg-white/90'}`} />
-              </button>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Trust Stats Bar */}
-      <section id="advantages" className="bg-white py-6 sm:py-10 md:py-16 border-b border-gray-100 scroll-mt-20">
-        <div className="max-w-7xl mx-auto px-4 grid grid-cols-3 gap-2 sm:gap-6 md:gap-8 text-center">
-          <div className="p-1 sm:p-4">
-            <p className="text-2xl sm:text-4xl md:text-5xl font-black text-black mb-0.5 sm:mb-1">{t("stats.years")}</p>
-            <p className="text-[10px] sm:text-xs uppercase tracking-wider text-gray-500 font-bold">{t("stats.yearsLabel")}</p>
-          </div>
-          <div className="p-1 sm:p-4">
-            <p className="text-2xl sm:text-4xl md:text-5xl font-black text-black mb-0.5 sm:mb-1">{t("stats.moq")}</p>
-            <p className="text-[10px] sm:text-xs uppercase tracking-wider text-gray-500 font-bold">{t("stats.moqLabel")}</p>
-          </div>
-          <div className="p-1 sm:p-4 flex flex-col items-center justify-center">
-            <ShieldCheck size={28} strokeWidth={1.5} className="mb-1 text-gray-400 sm:w-10 sm:h-10" />
-            <p className="text-[10px] sm:text-xs uppercase tracking-wider text-gray-500 font-bold">{t("stats.sgs")}</p>
-          </div>
-        </div>
-
+      {/* B2B Procurement Assets & Decision Tools Grid (was inside the old Trust Stats section) */}
+      <section className="bg-white py-6 sm:py-10 md:py-16 border-b border-gray-100">
         {/* B2B Procurement Assets & Decision Tools Grid */}
         <div className="max-w-6xl mx-auto mt-4 sm:mt-8 px-4 grid grid-cols-1 gap-4">
           {/* Asset 2: Export Carton & CBM Calculator Tool */}
