@@ -112,6 +112,8 @@ export const CONTENT_UPDATED: Record<string, string> = {
   "/es/blog/verify-bsci-sedex-audit-reports-china-supplier": "2026-12-11",
   "/en/blog/5-panel-a-frame-caps-seam-free-3d-puff-engineering": "2026-12-14",
   "/es/blog/5-panel-a-frame-caps-seam-free-3d-puff-engineering": "2026-12-14",
+  "/en/blog/woven-patches-vs-debossed-leather-beanies": "2026-12-17",
+  "/es/blog/woven-patches-vs-debossed-leather-beanies": "2026-12-17",
 };
 
 const CORE_PAGES: Array<{
@@ -161,6 +163,7 @@ const CORE_PAGES: Array<{
   { path: "/blog/structured-vs-unstructured-caps-buckram-embroidery", priority: 0.85, freq: "monthly" },
   { path: "/blog/verify-bsci-sedex-audit-reports-china-supplier", priority: 0.85, freq: "monthly" },
   { path: "/blog/5-panel-a-frame-caps-seam-free-3d-puff-engineering", priority: 0.85, freq: "monthly" },
+  { path: "/blog/woven-patches-vs-debossed-leather-beanies", priority: 0.85, freq: "monthly" },
   // Linked from 25 pages per locale but previously missing from the sitemap.
   { path: "/tools/carton-calculator", priority: 0.7, freq: "monthly" },
   { path: "/privacy", priority: 0.3, freq: "monthly" },
