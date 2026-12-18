@@ -1325,6 +1325,102 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
           { href: "/blog/hat-sample-approval-guide", label: "Hat Sample Approval Guide", desc: "The sign-off protocol a patch programme sits inside, from stabilised panel to export carton." },
         ],
       },
+      "fob-vs-ddp-demurrage-fees-us-ports": {
+        slug: "fob-vs-ddp-demurrage-fees-us-ports",
+        category: "Compliance & Logistics",
+        readTime: "10 min read",
+        published: "2026-12-18",
+        updated: "2026-12-18",
+        heroBadge: "Logistics Risk Engineering · FMC Part 541",
+        title: "FOB vs DDP: Cutting Demurrage Fees at US Ports",
+        subtitle:
+          "Where demurrage and detention risk actually sits on an FOB shipment, which invoice defects void the charge under 46 CFR Part 541, and the volume band where door-to-door duty-paid beats air freight.",
+        metaDesc:
+          "FOB vs DDP for apparel buyers: who receives the demurrage invoice, the 30-day FMC Part 541 rules that void a charge, and the air vs sea-truck crossover.",
+        serpDesc:
+          "FOB vs DDP: who receives the demurrage invoice, the 30-day FMC Part 541 rules that void a charge, and where air beats sea-truck.",
+        takeawaysTitle: "Demurrage Risk Benchmarks",
+        takeaways: [
+          "On FOB terms the consignee — you — is the billed party. On DDP the invoice goes to the forwarder we appoint, and absorbing it is part of the quoted landed price.",
+          "Under 46 CFR 541.7(a) a demurrage or detention invoice must be issued within 30 calendar days of the charge last being incurred; after that the billed party is not required to pay it.",
+          "Under 46 CFR 541.5 a single missing required field eliminates the payment obligation entirely, so a defective invoice is a rejection ground rather than a negotiation opening.",
+          "A 300-cap order ships as 3 master cartons at 0.108 CBM each — small enough for LCL co-loading, which is exactly where free time expires before the CFS releases the cargo.",
+          "Air freight bills the same carton at 18.0 kg volumetric against 12.0 kg actual, a 50% volume penalty, so the air-versus-sea-truck decision turns on launch date, not on rate per kilo."
+        ],
+        tableTitle: "FOB vs DDP: Who Absorbs Each Cost Line, and Under What Parameter",
+        tableHead: ["Decision Variable", "FOB — Buyer Books Freight", "DDP Door-to-Door, Duty Paid", "Hard Parameter or Contract Clause"],
+        tableRows: [
+          ["Importer of record", "The buyer, or the buyer's own customs broker", "The forwarder we appoint under the DDP programme, then us as contracting seller", "Name the party on the customs entry before the PO is signed, not after arrival"],
+          ["Who receives the D&D invoice", "The consignee — the buyer", "The appointed forwarder, then us", "46 CFR 541.6(a)(4) requires the invoice to state why the billed party is liable"],
+          ["Free time clock", "Starts at container availability; buyer tracks it", "Tracked daily by the forwarder against the terminal tariff", "541.6(b) requires allowed free time in days, plus start and end dates, on the invoice"],
+          ["Invoice issuance limit", "30 calendar days from the charge last incurred", "Same rule, enforced by us on the forwarder", "541.7(a): a late invoice removes the obligation to pay"],
+          ["Dispute window", "At least 30 calendar days from the invoice date", "Same, plus a named escalation contact agreed up front", "541.8(a) sets the minimum notice period for mitigation, refund or waiver"],
+          ["Master carton", "600 × 450 × 400 mm, 100 caps, 12.0 kg gross, 0.108 CBM", "Identical carton; DDP changes who books, not how it packs", "5-ply double-wall, outer dims held to ±5 mm"],
+          ["Shell fabric weight", "Cotton twill 210–240 g/m², or performance nylon 85–110 g/m²", "Same constructions, same carton cube", "Lighter fabric lowers gross weight but not CBM, so air stays volume-priced"],
+          ["Container fill", "260–280 cartons per 20GP; 630–680 per 40HQ", "Consolidated with other programmes, so no dedicated fill", "Floor-loaded at 52 or 104 cartons per tier"],
+          ["Volume band where it wins", "5,000+ pcs with an in-house import team and broker leverage", "200–1,000 pcs with no US entity, no bond and no broker relationship", "Below 1,000 pcs the fixed cost of being importer of record dominates"]
+        ],
+        sections: [
+          {
+            heading: "1. Who Actually Receives the Demurrage Invoice",
+            paragraphs: [
+              "Demurrage is charged for the use of marine terminal space, detention for the use of the container itself, and both are defined in 46 CFR 541.3 as charges related to the use of terminal space or shipping containers but excluding freight. They are not a single line on the freight bill, and they are not incurred by whoever pays the freight. They are incurred by whoever holds the cargo at the point the clock runs out, which is why the term of sale decides the outcome before the container even berths.",
+              "On FOB terms you are the consignee named on the bill of lading and normally the importer of record. The terminal, the carrier and the NVOCC bill you. Free time starts when the container becomes available for pickup, not when your broker gets around to filing. A late ISF, a missing entry, a trucker without an appointment or a chassis shortage each convert directly into per-diem days, and none of that shows up in the FOB unit price you negotiated. Twelve years of exporting into US ports taught us the same lesson repeatedly: the biggest demurrage losses are not caused by slow ships, they are caused by paperwork and appointment sequencing the buyer had no one to manage.",
+              "On DDP the freight forwarder we appoint is billed, and we settle it inside the landed price we quoted. The risk does not disappear, it moves to the party that has daily visibility of the container and a standing relationship with the terminal. That is the entire commercial argument for door-to-door on small orders. It is also why a DDP quote that is only marginally above FOB usually contains a hidden assumption somewhere: either the free time is being borrowed from the buyer, or the per-diem exposure is simply not modelled.",
+              "One structural check matters on every invoice regardless of terms. 46 CFR 541.6(a)(4) requires the invoice to state the basis for why the billed party is the proper party of interest and therefore liable. In FOB shipments the invoice frequently defaults to the notify party or to a forwarder who has already been paid, and the party actually receiving the bill has no relationship to the charge. That is a defect under the rule, not an administrative detail."
+            ]
+          },
+          {
+            heading: "2. The Invoice Defects That Void a Charge Under 46 CFR Part 541",
+            paragraphs: [
+              "The rule text quoted here comes from the Federal Maritime Commission regulation published at 46 CFR Part 541, sourced at 89 FR 14362 (26 February 2024) and read on the eCFR at https://www.ecfr.gov/current/title-46/chapter-IV/subchapter-B/part-541. It is the single most useful document a small apparel importer can keep open, because it converts demurrage from an argument about goodwill into a checklist.",
+              "Section 541.6 sets out the minimum contents in five blocks. Identifying information: bill of lading number, container number, port of discharge for imports, and the basis for the billed party's liability. Timing information: invoice date, invoice due date, allowed free time in days, the start date of free time, the end date of free time, the container availability date for imports or the earliest return date for exports, and the specific dates on which demurrage or detention were charged. Rate information: the total amount due, the applicable rule or tariff on which the daily rate is based, and the specific rate or rates. Dispute information: a contact for mitigation, refund or waiver requests, a digital means such as a URL or QR code pointing to the documentation required, and defined timeframes for both the request and the resolution. Certifications: a statement that the charges are consistent with the Commission's rules on demurrage and detention including 46 CFR 545.5 (https://www.ecfr.gov/current/title-46/section-545.5), and a statement that the billing party's own performance did not cause or contribute to the charges.",
+              "Two provisions give those contents teeth. Section 541.5 states that failure to include any of the required minimum information eliminates any obligation of the billed party to pay the applicable charge. Section 541.7(a) requires the invoice to be issued within 30 calendar days from the date the charge was last incurred, and where it is not, the billed party is not required to pay. Section 541.8(a) then requires the billing party to allow at least 30 calendar days from the invoice issuance date to request mitigation, refund or waiver.",
+              "In practice we run a four-pass audit on every D&D invoice before it is approved for payment, whether it sits with us or with a client on FOB. Pass one: is every one of the §541.6(a) to (e) elements present, since a single omission ends the obligation. Pass two: does the invoice date fall inside 30 calendar days of the last charge date, since a late invoice is unenforceable. Pass three: does the stated free time match the terminal tariff and the container availability date, because a free time that started before the container was actually available is a billing artefact. Pass four: is there a documented operational failure by the carrier or terminal — no appointment slots, no chassis, a rolled vessel — which the §541.6(e)(2) certification says the billing party must confirm did not cause the charge. Any of those four failing means the invoice goes back rather than into the payment run."
+            ]
+          },
+          {
+            heading: "3. Why 200–1,000 Piece Orders Absorb the Worst of It",
+            paragraphs: [
+              "Carton geometry explains the exposure better than any rate table. A 300-cap order is three master cartons at 600 × 450 × 400 mm, 0.108 CBM each, 12.0 kg gross, so 0.324 CBM and 36 kg in total. That is not a container, it is a corner of somebody else's container. It moves as LCL groupage through a CFS, and the CFS is where free time quietly dies: the box has to be devanned, sorted and released before your trucker can even book a slot, and every one of those steps sits between container availability and the gate-out that stops the clock.",
+              "The fixed cost of being importer of record is the second half of the problem. A customs bond, an ISF filing, an entry, a broker minimum and the compliance overhead of holding an importer number are per-shipment and per-year costs, not per-unit costs. Spread across 300 caps they are a material fraction of unit cost. Spread across a 20GP carrying 260–280 cartons, or 26,000–28,000 caps, they nearly vanish. This is the arithmetic that makes FOB look cheap at quoting stage and expensive at landed-cost stage on small programmes, and it is the reason a 1,000-piece reorder priced on FOB terms can end up above a 500-piece order shipped door-to-door.",
+              "Fabric weight does not rescue the small order either. A performance nylon shell at 85–110 g/m² produces a lighter carton than a 210–240 g/m² cotton twill, but the carton still measures 600 × 450 × 400 mm and still occupies 0.108 CBM. Ocean and air both price the cube, so a lighter cap saves gross weight and saves almost nothing on volume. Buyers who switch to a lighter fabric expecting freight relief are usually looking at the wrong lever; the lever is carton count and consolidation.",
+              "Where door-to-door earns its place is exactly this band. From 200 to 1,000 pieces, the cost of the buyer acting as importer of record — bond, broker, CFS, appointment management and the per-diem lottery — exceeds the margin a forwarder needs to take the position. Above roughly 5,000 pieces the calculation inverts: a buyer with an in-house import team, a broker relationship and volume leverage should be booking their own freight and keeping the spread. A supplier quoting DDP on a 40HQ is usually quoting a number that contains your own money plus a margin."
+            ]
+          },
+          {
+            heading: "4. Air vs Sea-Truck: The Crossover and the Four Clauses",
+            paragraphs: [
+              "The air-versus-ocean decision is a volumetric argument before it is a rate argument. Air freight bills at a 167 kg per CBM convention, so a 0.108 CBM carton is charged at 18.0 kg volumetric against 12.0 kg actual — a 50% penalty that applies to every carton flown, before the per-kilo rate is applied. Three cartons of caps therefore bill as 54 kg, not 36 kg. Multiply the gap by the air rate and the premium stops looking like a rounding error, which is why partial air shipments of headwear are usually the most expensive way to solve a launch-date problem.",
+              "The planning bands we quote are door-to-door: air express or air freight lands in roughly 5–8 days from ex-works, ocean plus truck to a US inland address runs roughly 30–35 days depending on sailing, port pair and rail leg. Those are planning ranges confirmed per sailing, not guarantees, and the demurrage question only exists on the ocean leg. The decision rule we apply with clients is a date rule rather than a cost rule: if the required in-store or contract delivery date is fewer than about 40 days from ex-works, air is the only route that can hit it and the premium has to be covered by first sell-through margin; if there is more than 45 days of runway, ocean plus truck is the default and air is a failure of planning rather than a strategy.",
+              "On a DDP booking we write four clauses, because the terms FOB and DDP describe who pays, not who behaves. First, the importer of record is named with the bond and the entry filer identified, so the §541.6(a)(4) liability basis is settled before any invoice exists. Second, free time is stated in days with the terminal tariff referenced, and the forwarder must report the container availability date on the day it occurs rather than at invoice stage. Third, per-diem is not passable to the buyer unless the delay is documented as arising from the buyer's own instruction, a customs hold on the buyer's documentation, or a consignee refusal. Fourth, every D&D invoice must arrive with the §541.6(e) certifications attached and is subject to the four-pass audit in section two, with the §541.8(a) 30-day window used as a working tool rather than a last resort.",
+              "What we do not do is operate ships or terminals, and no sourcing partner does. What a sourcing partner can do is hold the forwarder contract, own the daily container status, and refuse to pay invoices that the regulation already says are unenforceable. That is a smaller promise than full logistics control and a far more useful one, because the money in this article is not lost at sea, it is lost on a form."
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "Can I refuse to pay a demurrage invoice that arrived late?",
+            a: "Under 46 CFR 541.7(a) a demurrage or detention invoice must be issued within 30 calendar days from the date the charge was last incurred, and if it is not, the billed party is not required to pay the charge. Keep the charge dates and the invoice receipt date, because the burden of showing the dates is practical rather than theoretical. Separately, 46 CFR 541.5 eliminates the obligation to pay entirely where any required minimum element is missing. Neither provision is a substitute for reading the terminal tariff, and neither is legal advice; for a disputed charge above a few thousand dollars, an FMC complaint process exists and a freight lawyer is cheaper than the loss."
+          },
+          {
+            q: "Is DDP always more expensive than FOB?",
+            a: "No, and on small orders it frequently is not. The FOB unit price excludes the fixed cost of being importer of record: bond, ISF filing, entry, broker minimum, CFS handling and appointment management. Across 200 to 1,000 pieces those costs are a meaningful fraction of unit cost, and a single per-diem event can exceed the entire spread. Above roughly 5,000 pieces, or a full 40HQ of 630–680 cartons, a buyer with an in-house import team and broker leverage should book FOB and keep the margin."
+          },
+          {
+            q: "Who is importer of record under DDP, and does that shift product liability?",
+            a: "The party named on the customs entry is the importer of record, and under a DDP programme that is normally the forwarder we appoint or a US importer entity contracted for the purpose. That shifts customs responsibility and the duty liability, not product safety responsibility. CPSIA testing and children's product rules, care and content labelling, and consumer-facing claims still attach to the manufacturer, importer and retailer in their respective roles, so a brand selling into the US remains in scope regardless of who files the entry. DDP is a freight and duty arrangement, not a compliance transfer."
+          }
+        ],
+        interlinks: [
+          { href: "/custom-5-panel-caps-manufacturer", label: "Custom 5-Panel A-Frame Caps", desc: "Woven cap programmes that ship as 100-piece master cartons at 0.108 CBM, the unit this freight maths is built on." },
+          { href: "/custom-dad-hats-manufacturer", label: "Custom Dad Hats", desc: "Washed unstructured caps, where fabric weight moves carton gross weight but never the cube." },
+          { href: "/custom-beanies-manufacturer", label: "Custom Knitted Beanies", desc: "Knit headwear at 200 pieces per carton, with its own loading maths for small programmes." },
+          { href: "/tools/carton-calculator", label: "Carton & Container Calculator", desc: "Enter unit quantity and carton spec to get CBM, gross weight and container fill before you request a rate." },
+          { href: "/guide/importing-custom-hats-from-china", label: "Importing Custom Hats from China", desc: "The full import sequence: documentation, duty, inspection and delivery terms, from a 12-year exporter's side of the desk." },
+          { href: "/blog/hat-master-carton-specs-20gp-40hq-freight", label: "Master Carton Specs & Container Loading", desc: "The carton geometry and 20GP versus 40HQ loading math referenced throughout this article." }
+        ],
+      },
 
     },
     es: {
@@ -2609,6 +2705,102 @@ export const RESOURCES: Record<"en" | "es", Record<string, ResourceArticle>> = {
           { href: "/compare/merino-wool-vs-acrylic-beanies", label: "Merino vs Acrílico en Gorros", desc: "Elección de hilo, abrigo, lavabilidad y bandas FOB para programas de punto." },
           { href: "/materials", label: "Tejidos y Materiales", desc: "Galgas de punto, gramajes de entretela, grados de piel e hilos usados en nuestros programas." },
           { href: "/blog/hat-sample-approval-guide", label: "Guía de Aprobación de Muestra", desc: "El protocolo de aprobación en el que encaja un programa de parches, del panel estabilizado al cartón de exportación." },
+        ],
+      },
+      "fob-vs-ddp-demurrage-fees-us-ports": {
+        slug: "fob-vs-ddp-demurrage-fees-us-ports",
+        category: "Compliance & Logistics",
+        readTime: "10 min de lectura",
+        published: "2026-12-18",
+        updated: "2026-12-18",
+        heroBadge: "Ingeniería de Riesgo Logístico · FMC Parte 541",
+        title: "FOB vs DDP: Demurrage en Puertos de EE. UU.",
+        subtitle:
+          "Dónde recae realmente el riesgo de demurrage y detention en un embarque FOB, qué defectos de factura anulan el cobro según 46 CFR Parte 541, y en qué volumen el puerta a puerta con impuestos pagados supera al flete aéreo.",
+        metaDesc:
+          "FOB vs DDP para compradores de ropa: quién recibe la factura de demurrage, las reglas de 30 días de la FMC Parte 541 y el cruce aéreo-marítimo.",
+        serpDesc:
+          "FOB vs DDP: quién recibe la factura de demurrage, las reglas de 30 días de la FMC Parte 541 y cuándo el aéreo gana al marítimo.",
+        takeawaysTitle: "Referencias de Riesgo por Demurrage",
+        takeaways: [
+          "En condiciones FOB el consignatario — usted — es la parte facturada. En DDP la factura llega al transitario que nosotros designamos, y absorberla forma parte del precio de destino cotizado.",
+          "Según 46 CFR 541.7(a), la factura de demurrage o detention debe emitirse dentro de los 30 días naturales siguientes a la fecha en que el cargo se generó por última vez; pasado ese plazo, la parte facturada no está obligada a pagar.",
+          "Según 46 CFR 541.5, la falta de un solo campo obligatorio elimina por completo la obligación de pago, así que una factura defectuosa es un motivo de rechazo y no el inicio de una negociación.",
+          "Un pedido de 300 gorras viaja como 3 cajas máster de 0,108 CBM cada una — lo bastante pequeño para consolidarse como LCL, que es justo donde el tiempo libre caduca antes de que el CFS libere la carga.",
+          "El flete aéreo factura esa misma caja a 18,0 kg volumétricos frente a 12,0 kg reales, una penalización del 50% por volumen, así que la decisión aéreo frente a marítimo depende de la fecha de lanzamiento y no de la tarifa por kilo."
+        ],
+        tableTitle: "FOB vs DDP: Quién Absorbe Cada Línea de Coste y Bajo Qué Parámetro",
+        tableHead: ["Variable de Decisión", "FOB — el Comprador Contrata el Flete", "DDP Puerta a Puerta con Impuestos", "Parámetro Duro o Cláusula Contractual"],
+        tableRows: [
+          ["Importador de registro", "El comprador, o su propio agente aduanal", "El transitario que designamos en el programa DDP y después nosotros como vendedor contratante", "Nombrar la parte en la declaración aduanera antes de firmar la orden, no a la llegada"],
+          ["Quién recibe la factura de D&D", "El consignatario — el comprador", "El transitario designado y después nosotros", "46 CFR 541.6(a)(4) exige que la factura indique por qué la parte facturada es responsable"],
+          ["Reloj del tiempo libre", "Empieza con la disponibilidad del contenedor; lo controla el comprador", "El transitario lo controla a diario contra la tarifa de la terminal", "541.6(b) exige los días de tiempo libre permitidos y las fechas de inicio y fin en la factura"],
+          ["Límite de emisión", "30 días naturales desde el último cargo generado", "La misma regla, exigida por nosotros al transitario", "541.7(a): una factura tardía elimina la obligación de pago"],
+          ["Plazo de disputa", "Al menos 30 días naturales desde la fecha de factura", "Igual, más un contacto de escalado acordado por adelantado", "541.8(a) fija el plazo mínimo para mitigación, reembolso o exención"],
+          ["Caja máster", "600 × 450 × 400 mm, 100 gorras, 12,0 kg brutos, 0,108 CBM", "Caja idéntica; el DDP cambia quién contrata, no cómo se embala", "Doble pared de 5 capas, dimensiones exteriores con tolerancia de ±5 mm"],
+          ["Gramaje de la tela", "Sarga de algodón 210–240 g/m², o nailon técnico 85–110 g/m²", "Mismas construcciones, mismo cubicaje de caja", "Una tela más ligera baja el peso bruto pero no el CBM, así que el aéreo sigue facturando volumen"],
+          ["Llenado del contenedor", "260–280 cajas por 20GP; 630–680 por 40HQ", "Consolidado con otros programas, sin llenado dedicado", "Carga de piso a 52 o 104 cajas por nivel"],
+          ["Banda de volumen donde conviene", "5.000+ piezas con equipo de importación propio y poder de negociación con el agente", "200–1.000 piezas sin entidad en EE. UU., sin fianza y sin relación con un agente aduanal", "Por debajo de 1.000 piezas domina el coste fijo de ser importador de registro"]
+        ],
+        sections: [
+          {
+            heading: "1. Quién Recibe Realmente la Factura de Demurrage",
+            paragraphs: [
+              "El demurrage se cobra por el uso del espacio en la terminal marítima y el detention por el uso del propio contenedor; 46 CFR 541.3 define ambos como cargos relacionados con el uso de espacio de terminal o de contenedores, excluyendo el flete. No son una línea única en la factura de flete y no los genera quien paga el flete, sino quien tiene la carga en el momento en que el reloj se agota. Por eso la condición de venta decide el resultado antes de que el buque atraque.",
+              "En condiciones FOB usted es el consignatario nombrado en el conocimiento de embarque y normalmente el importador de registro. La terminal, la naviera y el NVOCC le facturan a usted. El tiempo libre empieza cuando el contenedor queda disponible para retirada, no cuando su agente decide presentar la declaración. Un ISF tardío, una declaración ausente, un transportista sin cita o la falta de chasis se convierten directamente en días de per diem, y nada de eso aparece en el precio unitario FOB que negoció. Doce años exportando a puertos estadounidenses nos enseñaron la misma lección: las mayores pérdidas por demurrage no las causan los barcos lentos, las causan la documentación y la secuencia de citas que el comprador no tenía a nadie gestionando.",
+              "En DDP la factura llega al transitario que designamos y la liquidamos dentro del precio de destino cotizado. El riesgo no desaparece, se traslada a la parte que ve el contenedor a diario y tiene relación establecida con la terminal. Ese es todo el argumento comercial del puerta a puerta en pedidos pequeños. También es la razón por la que una cotización DDP apenas superior al FOB suele esconder un supuesto en algún punto: o el tiempo libre se está tomando prestado del comprador, o la exposición al per diem simplemente no está modelada.",
+              "Hay una verificación estructural que importa en toda factura, sea cual sea la condición. 46 CFR 541.6(a)(4) exige que la factura indique la base por la que la parte facturada es la parte de interés correcta y por tanto responsable. En embarques FOB la factura suele dirigirse por defecto al notify party o a un transitario que ya cobró, y quien la recibe no tiene relación alguna con el cargo. Eso es un defecto según la norma, no un detalle administrativo."
+            ]
+          },
+          {
+            heading: "2. Los Defectos de Factura que Anulan un Cargo Según 46 CFR Parte 541",
+            paragraphs: [
+              "El texto normativo citado aquí proviene del reglamento de la Comisión Marítima Federal publicado en 46 CFR Parte 541, con fuente en 89 FR 14362 (26 de febrero de 2024), consultado en el eCFR en https://www.ecfr.gov/current/title-46/chapter-IV/subchapter-B/part-541. Es el documento más útil que un pequeño importador de ropa puede mantener abierto, porque convierte el demurrage de una discusión sobre buena voluntad en una lista de verificación.",
+              "La sección 541.6 establece los contenidos mínimos en cinco bloques. Información identificativa: número de conocimiento de embarque, número de contenedor, puerto de descarga en importaciones y la base de la responsabilidad de la parte facturada. Información temporal: fecha de factura, fecha de vencimiento, días de tiempo libre permitidos, fecha de inicio del tiempo libre, fecha de fin del tiempo libre, fecha de disponibilidad del contenedor en importaciones o fecha de devolución más temprana en exportaciones, y las fechas concretas en que se generaron demurrage o detention. Información de tarifas: importe total adeudado, la regla o tarifa aplicable sobre la que se calcula la tarifa diaria y la tarifa o tarifas concretas. Información de disputa: un contacto para solicitudes de mitigación, reembolso o exención, un medio digital como una URL o código QR que lleve a la documentación exigida, y plazos definidos tanto para la solicitud como para la resolución. Certificaciones: una declaración de que los cargos son coherentes con las reglas de la Comisión sobre demurrage y detention, incluida 46 CFR 545.5 (https://www.ecfr.gov/current/title-46/section-545.5), y una declaración de que la actuación de la propia parte facturante no causó ni contribuyó a los cargos.",
+              "Dos disposiciones dan fuerza a ese contenido. La sección 541.5 establece que la falta de cualquiera de los elementos mínimos exigidos elimina toda obligación de la parte facturada de pagar el cargo correspondiente. La sección 541.7(a) exige que la factura se emita dentro de los 30 días naturales siguientes a la fecha en que el cargo se generó por última vez, y si no se hace, la parte facturada no está obligada a pagar. La sección 541.8(a) exige además que la parte facturante conceda al menos 30 días naturales desde la fecha de emisión para solicitar mitigación, reembolso o exención.",
+              "En la práctica aplicamos una auditoría de cuatro pasadas a toda factura de D&D antes de aprobar su pago, tanto si está con nosotros como si está con un cliente en FOB. Primera: ¿están presentes todos los elementos de §541.6(a) a (e), dado que una sola omisión extingue la obligación? Segunda: ¿la fecha de factura cae dentro de los 30 días naturales siguientes a la última fecha de cargo, dado que una factura tardía es inejecutable? Tercera: ¿el tiempo libre indicado coincide con la tarifa de la terminal y con la fecha de disponibilidad del contenedor, porque un tiempo libre iniciado antes de que el contenedor estuviera realmente disponible es un artefacto de facturación? Cuarta: ¿existe un fallo operativo documentado de la naviera o la terminal — sin franjas de cita, sin chasis, buque omitido — que la certificación de §541.6(e)(2) afirma que la parte facturante no causó? Si falla cualquiera de las cuatro, la factura vuelve en lugar de entrar en el circuito de pago."
+            ]
+          },
+          {
+            heading: "3. Por Qué los Pedidos de 200 a 1.000 Piezas Absorben lo Peor",
+            paragraphs: [
+              "La geometría de la caja explica la exposición mejor que cualquier tabla de tarifas. Un pedido de 300 gorras son tres cajas máster de 600 × 450 × 400 mm, 0,108 CBM cada una y 12,0 kg brutos, es decir 0,324 CBM y 36 kg en total. Eso no es un contenedor, es una esquina del contenedor de otro. Viaja como grupaje LCL por un CFS, y el CFS es donde el tiempo libre muere en silencio: la caja debe desconsolidarse, clasificarse y liberarse antes de que su transportista pueda reservar una cita, y cada uno de esos pasos se interpone entre la disponibilidad del contenedor y la salida por puerta que detiene el reloj.",
+              "El coste fijo de ser importador de registro es la otra mitad del problema. Una fianza aduanera, una presentación ISF, una declaración, un mínimo de agente aduanal y la carga de cumplimiento de mantener un número de importador son costes por embarque y por año, no por unidad. Repartidos entre 300 gorras son una fracción relevante del coste unitario. Repartidos en un 20GP con 260–280 cajas, es decir 26.000–28.000 gorras, casi desaparecen. Esa es la aritmética que hace que el FOB parezca barato al cotizar y caro al calcular el coste de destino en programas pequeños, y la razón por la que una reposición de 1.000 piezas en FOB puede terminar por encima de un pedido de 500 piezas enviado puerta a puerta.",
+              "El gramaje de la tela tampoco rescata el pedido pequeño. Una capa de nailon técnico de 85–110 g/m² produce una caja más ligera que una sarga de algodón de 210–240 g/m², pero la caja sigue midiendo 600 × 450 × 400 mm y sigue ocupando 0,108 CBM. Marítimo y aéreo facturan el cubicaje, así que una gorra más ligera ahorra peso bruto y prácticamente nada de volumen. Los compradores que cambian a una tela más ligera esperando un alivio de flete suelen estar mirando la palanca equivocada; la palanca es el número de cajas y la consolidación.",
+              "Donde el puerta a puerta se gana su lugar es exactamente en esta banda. De 200 a 1.000 piezas, el coste de que el comprador actúe como importador de registro — fianza, agente, CFS, gestión de citas y la lotería del per diem — supera el margen que un transitario necesita para asumir la posición. Por encima de unas 5.000 piezas el cálculo se invierte: un comprador con equipo de importación propio, relación con su agente y poder de volumen debería contratar su propio flete y quedarse el diferencial. Un proveedor que cotiza DDP para un 40HQ normalmente está cotizando un número que contiene su propio dinero más un margen."
+            ]
+          },
+          {
+            heading: "4. Aéreo frente a Marítimo: el Punto de Cruce y las Cuatro Cláusulas",
+            paragraphs: [
+              "La decisión entre aéreo y marítimo es un argumento volumétrico antes que un argumento de tarifa. El flete aéreo factura con la convención de 167 kg por CBM, así que una caja de 0,108 CBM se cobra a 18,0 kg volumétricos frente a 12,0 kg reales: una penalización del 50% que se aplica a cada caja volada antes de aplicar la tarifa por kilo. Tres cajas de gorras se facturan por tanto como 54 kg, no como 36 kg. Multiplique la diferencia por la tarifa aérea y la prima deja de parecer un redondeo, que es la razón por la que los embarques aéreos parciales de sombrerería son habitualmente la forma más cara de resolver un problema de fecha de lanzamiento.",
+              "Las bandas de planificación que cotizamos son puerta a puerta: el aéreo express o de carga aterriza en unos 5–8 días desde la salida de fábrica, y el marítimo más camión hasta una dirección interior de EE. UU. ronda los 30–35 días según escalas, par de puertos y tramo ferroviario. Son rangos de planificación confirmados por viaje, no garantías, y la cuestión del demurrage solo existe en el tramo marítimo. La regla de decisión que aplicamos con clientes es una regla de fecha y no de coste: si la fecha de entrega requerida en tienda o por contrato está a menos de unos 40 días desde la salida de fábrica, el aéreo es la única vía que puede cumplirla y la prima debe cubrirla el margen de la primera venta; si hay más de 45 días de margen, el marítimo más camión es la opción por defecto y el aéreo es un fallo de planificación, no una estrategia.",
+              "En una reserva DDP redactamos cuatro cláusulas, porque las condiciones FOB y DDP describen quién paga, no quién se comporta bien. Primera, se nombra al importador de registro con la fianza y el presentador de la declaración identificados, de modo que la base de responsabilidad de §541.6(a)(4) queda resuelta antes de que exista factura alguna. Segunda, el tiempo libre se indica en días con referencia a la tarifa de la terminal, y el transitario debe informar la fecha de disponibilidad del contenedor el mismo día en que ocurre y no en fase de facturación. Tercera, el per diem no es repercutible al comprador salvo que el retraso esté documentado como derivado de una instrucción del propio comprador, de una retención aduanera sobre su documentación o de un rechazo del consignatario. Cuarta, toda factura de D&D debe llegar con las certificaciones de §541.6(e) adjuntas y queda sujeta a la auditoría de cuatro pasadas de la sección dos, usando el plazo de 30 días de §541.8(a) como herramienta de trabajo y no como último recurso.",
+              "Lo que no hacemos es operar buques ni terminales, y ningún socio de abastecimiento lo hace. Lo que un socio de abastecimiento sí puede hacer es mantener el contrato con el transitario, asumir el estado diario del contenedor y negarse a pagar facturas que la propia norma ya declara inejecutables. Es una promesa más pequeña que el control logístico total y mucho más útil, porque el dinero del que habla este artículo no se pierde en el mar, se pierde en un formulario."
+            ]
+          }
+        ],
+        faqs: [
+          {
+            q: "¿Puedo negarme a pagar una factura de demurrage que llegó tarde?",
+            a: "Según 46 CFR 541.7(a), la factura de demurrage o detention debe emitirse dentro de los 30 días naturales siguientes a la fecha en que el cargo se generó por última vez, y si no se emite así, la parte facturada no está obligada a pagar. Conserve las fechas de los cargos y la fecha de recepción de la factura, porque la carga de demostrar las fechas es práctica y no teórica. Por separado, 46 CFR 541.5 elimina por completo la obligación de pago cuando falta cualquier elemento mínimo exigido. Ninguna de las dos disposiciones sustituye la lectura de la tarifa de la terminal y ninguna constituye asesoramiento jurídico; para un cargo disputado de varios miles de dólares existe el proceso de reclamación ante la FMC y un abogado de flete sale más barato que la pérdida."
+          },
+          {
+            q: "¿Es el DDP siempre más caro que el FOB?",
+            a: "No, y en pedidos pequeños con frecuencia no lo es. El precio unitario FOB excluye el coste fijo de ser importador de registro: fianza, presentación ISF, declaración, mínimo de agente aduanal, manipulación en CFS y gestión de citas. Entre 200 y 1.000 piezas esos costes son una fracción relevante del coste unitario, y un solo evento de per diem puede superar todo el diferencial. Por encima de unas 5.000 piezas, o de un 40HQ completo de 630–680 cajas, un comprador con equipo de importación propio y poder con su agente debería contratar en FOB y quedarse el margen."
+          },
+          {
+            q: "¿Quién es el importador de registro en DDP y eso traslada la responsabilidad de producto?",
+            a: "La parte nombrada en la declaración aduanera es el importador de registro y, en un programa DDP, normalmente es el transitario que designamos o una entidad importadora estadounidense contratada para ello. Eso traslada la responsabilidad aduanera y la obligación del pago de aranceles, no la responsabilidad de seguridad del producto. Los ensayos CPSIA y las reglas de productos infantiles, el etiquetado de cuidado y composición y las declaraciones dirigidas al consumidor siguen recayendo en el fabricante, el importador y el minorista en sus respectivos roles, así que una marca que vende en EE. UU. sigue en el ámbito de aplicación sea quien sea que presente la declaración. El DDP es un acuerdo de flete y aranceles, no una cesión de cumplimiento."
+          }
+        ],
+        interlinks: [
+          { href: "/custom-5-panel-caps-manufacturer", label: "Gorras A-Frame de 5 Paneles", desc: "Programas de gorras tejidas que viajan en cajas máster de 100 piezas a 0,108 CBM, la unidad sobre la que se construye este cálculo de flete." },
+          { href: "/custom-dad-hats-manufacturer", label: "Gorras Dad Personalizadas", desc: "Gorras lavadas sin estructura, donde el gramaje de la tela mueve el peso bruto de la caja pero nunca el cubicaje." },
+          { href: "/custom-beanies-manufacturer", label: "Gorros de Punto Personalizados", desc: "Sombrerería de punto con 200 piezas por caja, con su propio cálculo de carga para programas pequeños." },
+          { href: "/tools/carton-calculator", label: "Calculadora de Cajas y Contenedores", desc: "Introduzca cantidad y especificación de caja para obtener CBM, peso bruto y llenado del contenedor antes de pedir tarifa." },
+          { href: "/guide/importing-custom-hats-from-china", label: "Importar Gorras de China", desc: "La secuencia completa de importación: documentación, aranceles, inspección y condiciones de entrega, desde el lado de un exportador con 12 años de experiencia." },
+          { href: "/blog/hat-master-carton-specs-20gp-40hq-freight", label: "Especificaciones de Caja Máster y Carga", desc: "La geometría de caja y el cálculo de carga 20GP frente a 40HQ referenciados en este artículo." }
         ],
       },
 
